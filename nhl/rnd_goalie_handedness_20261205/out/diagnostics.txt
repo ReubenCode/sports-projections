@@ -1,0 +1,9 @@
+test shots 336353, baseline log loss 0.224788
+  wing only: factors fit on 2017-22 -> {'center': 0.968, 'off-wing': 1.071, 'strong': 0.967}
+  wing only            log loss change -8.80e-05 [-1.36e-04, -3.72e-05]  by season -1.47e-06 / -8.07e-05 / -1.84e-04  | per shot, catch-L goalies -8.70e-05, catch-R -1.04e-04
+  shooter x side: factors fit on 2017-22 -> {('L', 'C'): 0.971, ('L', 'L'): 0.956, ('L', 'R'): 1.058, ('R', 'C'): 0.963, ('R', 'L'): 1.093, ('R', 'R'): 0.985}
+  shooter x side       log loss change -1.05e-04 [-1.56e-04, -5.53e-05]  by season -2.30e-05 / -8.97e-05 / -2.06e-04  | per shot, catch-L goalies -1.04e-04, catch-R -1.33e-04
+  catch x side: factors fit on 2017-22 -> {('L', 'blocker'): 1.002, ('L', 'center'): 0.967, ('L', 'glove'): 1.025, ('R', 'blocker'): 1.086, ('R', 'center'): 0.99, ('R', 'glove'): 1.027}
+  catch x side         log loss change -9.43e-05 [-1.27e-04, -6.31e-05]  by season -3.59e-05 / -4.58e-05 / -2.03e-04  | per shot, catch-L goalies -1.07e-04, catch-R +8.64e-05
+  G1 (preregistered): factors fit on 2017-22 -> {('L', 'blocker', 'opposite'): 1.093, ('L', 'blocker', 'same'): 0.955, ('L', 'center', 'opposite'): 0.96, ('L', 'center', 'same'): 0.971, ('L', 'glove', 'opposite'): 0.98, ('L', 'glove', 'same'): 1.057, ('R', 'blocker', 'opposite'): 1.067, ('R', 'blocker', 'same'): 1.097, ('R', 'center', 'opposite'): 0.968, ('R', 'center', 'same'): 1.027, ('R', 'glove', 'opposite'): 0.997, ('R', 'glove', 'same'): 1.074}
+  G1 (preregistered)   log loss change -9.51e-05 [-1.49e-04, -4.21e-05]  by season -2.38e-05 / -7.05e-05 / -1.93e-04  | per shot, catch-L goalies -1.03e-04, catch-R +2.65e-05

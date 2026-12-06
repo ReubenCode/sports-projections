@@ -1,0 +1,33 @@
+{
+ "derived_on": "2025-26 skater-games (nhl/data boxscores), prior = 2025-26 preseason projection (data <= 2024-25)",
+ "grid": "0..300 games",
+ "derived": {
+  "shots": {
+   "F": 16,
+   "D": 13
+  },
+  "goals": {
+   "F": 58,
+   "D": 63
+  },
+  "points": {
+   "F": 30,
+   "D": 31
+  }
+ },
+ "used": {
+  "shots": {
+   "F": 15,
+   "D": 14
+  },
+  "goals": {
+   "F": 58,
+   "D": 63
+  },
+  "points": {
+   "F": 30,
+   "D": 31
+  }
+ },
+ "note": "shots use the 15 F / 14 D of nhl/rnd_marcel_vs_model_20261205 (Marcel prior); the shots row here, with the combined-model prior, is a check only"
+}

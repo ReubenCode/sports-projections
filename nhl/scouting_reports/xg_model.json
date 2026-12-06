@@ -1,0 +1,48 @@
+{
+ "source": "nhl/rnd_season_improvements_20261205/xg_fit.json (12/5 model, fit 2017-18..2022-23)",
+ "coef": {
+  "dist": -0.04596,
+  "logdist": -0.2311,
+  "ang": -0.01238,
+  "st_snap": 0.41365,
+  "st_slap": 0.5149,
+  "st_backhand": -0.40456,
+  "st_tip-in": -0.43193,
+  "st_deflected": -0.40435,
+  "st_wrap-around": -0.92055,
+  "st_other": -0.26126,
+  "rebound": 0.60353,
+  "rush": 0.50659,
+  "str_PP": 0.37686,
+  "str_SH": 0.2754,
+  "str_other": 0.32537
+ },
+ "goal_rate_fit": 0.06646146083834062,
+ "checks": {
+  "2022": {
+   "files": 1312,
+   "n": 113300,
+   "n_stored": 113300,
+   "goals": 7795,
+   "goals_stored": 7795,
+   "xg": 8096.362817589905,
+   "xg_stored": 8096.362817589905,
+   "auc": 0.7392039088462378,
+   "auc_stored": 0.7392042395809226,
+   "logloss": 0.22745761544630194,
+   "logloss_stored": 0.2274577219843748
+  },
+  "2021": {
+   "files": 1312,
+   "n": 112527,
+   "n_stored": 112527,
+   "xg": 7635.8653270640825,
+   "xg_stored": 7635.8573262102655,
+   "auc": 0.7475891363800691,
+   "auc_stored": 0.7475894237419582,
+   "logloss": 0.22355845996022794,
+   "logloss_stored": 0.22355848462529257
+  }
+ },
+ "intercept_raw": -0.4759641714712386
+}

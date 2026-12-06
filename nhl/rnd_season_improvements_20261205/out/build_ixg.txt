@@ -1,0 +1,105 @@
+files per season: {20172018: 1271, 20182019: 1271, 20192020: 1082, 20202021: 868, 20212022: 1312, 20222023: 1312, 20232024: 1312, 20242025: 1312, 20252026: 1312}
+parse counters by season:
+      side_agree  side_both  side_majority  side_none
+2017           0          0         149693         22
+2018           0          0         146480         14
+2019       92940      93140              0          0
+2020       71310      71311              0          0
+2021      113276     113290              0          0
+2022      114073     114088              0          0
+2023      114798     114839              0          0
+2024      112237     112237              0          0
+2025      112065     112091              0          0
+majority-side rule agrees with the official side on unblocked attempts: 2019: 0.9979, 2020: 1.0000, 2021: 0.9999, 2022: 0.9999, 2023: 0.9996, 2024: 1.0000, 2025: 0.9998
+xG fit on [2017, 2018, 2019, 2020, 2021, 2022] {
+"2017": {
+"n": 111676,
+"goals": 7080,
+"xg": 7175.974998848364,
+"auc": 0.7522166037071775,
+"logloss": 0.21203070550670775,
+"no_coords": 3,
+"in_fit": true
+},
+"2018": {
+"n": 109538,
+"goals": 7153,
+"xg": 7023.320324248369,
+"auc": 0.7509160690603345,
+"logloss": 0.21666608783151753,
+"no_coords": 3,
+"in_fit": true
+},
+"2019": {
+"n": 92543,
+"goals": 6117,
+"xg": 5976.974856221086,
+"auc": 0.7605633775242944,
+"logloss": 0.2164934288242833,
+"no_coords": 0,
+"in_fit": true
+},
+"2020": {
+"n": 70860,
+"goals": 4760,
+"xg": 4638.545076794264,
+"auc": 0.7632165867860004,
+"logloss": 0.21803674309043655,
+"no_coords": 0,
+"in_fit": true
+},
+"2021": {
+"n": 112527,
+"goals": 7666,
+"xg": 7635.8573262102655,
+"auc": 0.7475894237419582,
+"logloss": 0.22355848462529257,
+"no_coords": 0,
+"in_fit": true
+},
+"2022": {
+"n": 113300,
+"goals": 7795,
+"xg": 8096.362817589905,
+"auc": 0.7392042395809226,
+"logloss": 0.2274577219843748,
+"no_coords": 0,
+"in_fit": true
+},
+"2023": {
+"n": 114013,
+"goals": 7623,
+"xg": 7922.440820962491,
+"auc": 0.7457264727257635,
+"logloss": 0.2224322073114466,
+"no_coords": 0,
+"in_fit": false
+},
+"2024": {
+"n": 111274,
+"goals": 7370,
+"xg": 7689.732991170059,
+"auc": 0.7407959985712728,
+"logloss": 0.22218758744012182,
+"no_coords": 0,
+"in_fit": false
+},
+"2025": {
+"n": 111066,
+"goals": 7572,
+"xg": 8318.682191853899,
+"auc": 0.7263440182128353,
+"logloss": 0.23055957542563338,
+"no_coords": 0,
+"in_fit": false
+}
+}
+  2017: season-line shots 81211, pbp SOG matched 81230; goals 7449 vs 7449; skaters with shots but no pbp row 0; |shots - pbp SOG| > 3: 0
+  2018: season-line shots 79939, pbp SOG matched 79952; goals 7577 vs 7577; skaters with shots but no pbp row 0; |shots - pbp SOG| > 3: 0
+  2019: season-line shots 67960, pbp SOG matched 67978; goals 6447 vs 6447; skaters with shots but no pbp row 0; |shots - pbp SOG| > 3: 0
+  2020: season-line shots 52016, pbp SOG matched 52027; goals 5031 vs 5031; skaters with shots but no pbp row 0; |shots - pbp SOG| > 3: 0
+  2021: season-line shots 82978, pbp SOG matched 82998; goals 8150 vs 8150; skaters with shots but no pbp row 0; |shots - pbp SOG| > 3: 0
+  2022: season-line shots 81965, pbp SOG matched 81986; goals 8247 vs 8247; skaters with shots but no pbp row 0; |shots - pbp SOG| > 3: 0
+  2023: season-line shots 79463, pbp SOG matched 79477; goals 8085 vs 8085; skaters with shots but no pbp row 0; |shots - pbp SOG| > 3: 0
+  2024: season-line shots 74179, pbp SOG matched 74202; goals 7898 vs 7898; skaters with shots but no pbp row 0; |shots - pbp SOG| > 3: 0
+  2025: season-line shots 73022, pbp SOG matched 73052; goals 8086 vs 8086; skaters with shots but no pbp row 0; |shots - pbp SOG| > 3: 0

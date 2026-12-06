@@ -1,0 +1,95 @@
+# Sports projections research
+
+Author: Reuben Ortiz
+
+Public sports-analytics research on player projections, written up with the code, the pre-registered rules and the
+audit notes behind every number. The central question in most studies: **can a modern model beat Marcel**, the
+deliberately simple projection system (three seasons of weighted history, regressed toward the league average, plus an
+age adjustment), and if so by how much, for which players, and is the gain skill or just a shift in the league level?
+Failures and nulls are reported as plainly as wins.
+
+> Built with AI-assisted coding; designed, specified, reviewed and run by the author.
+
+Data is public (NHL web and stats APIs, MLB Stats API, Baseball Savant). No data files of any size are checked in apart
+from small results tables; the fetchers below rebuild everything.
+
+## How the studies are run
+
+1. **Preregistration.** Each study starts with `PREREG.md`: the question, the candidate ideas, the data, the tuning
+   seasons, the single test window, the metrics and the pass rule. The file is hashed (`PREREG.sha256`) before any
+   test-season data is read. Anything chosen after the test is labelled exploratory.
+2. **Reproduce the baseline exactly** (Marcel, or the existing model) before testing anything new.
+3. **Tune on older seasons only; read the test seasons once.** Results are reported pooled and per season, with
+   bias-removed gains (how much of a gain is just getting the league level right) and bootstrap intervals. Each
+   RESULTS file says what the intervals do not cover (for example season-to-season swings with only three test seasons).
+4. **Blind recomputation audit.** A separate reviewer, given only the study folder and the data paths, recomputes the
+   headline numbers with its own code, hunts for leakage, and checks the preregistration hash and commit order. Its
+   notes are in each study's `audit/` folder or at the end of RESULTS.md, and wording fixes are applied back.
+
+## Studies
+
+Error is RMSE or MAE against Marcel unless noted; "better" means lower error. All intervals are 95%.
+
+| Study | Folder | Result |
+|---|---|---|
+| NHL Marcel at the season level | `nhl/rnd_marcel_vs_model_20261205` | Marcel beats "last season only" by 7% (shots), 22% (goals) and 12% (points) per game on 2023-26; splitting goals into shots x regressed shooting % ties plain Marcel. (Season-level part only; the game-level part used private code and is not included.) |
+| Can NHL season-level projections beat Marcel? | `nhl/rnd_season_improvements_20261205` | Shots/game 6.1% better as measured, about 3.3% once league-level shift is removed; goals/game 4.0% better; points/game 1.3% better but not clearly (interval crosses zero), fails the rule. Hockey's own aging curve and ice time did most of the work. |
+| Points: role and teammates | `nhl/rnd_points_role_20261205` | Points can beat Marcel by about 2-2.7%, mostly ice time and aging already found. New role ideas add only 0.25-0.7%; teammate-quality and team-context ideas show no signal. Below the 3-8% yardstick from baseball. |
+| Points: real linemates from shift charts | `nhl/rnd_linemates_points_20261205` | Forwards: an on-ice decomposition is 3.5-3.75% better than Marcel and 1.5-1.8% better than the role model; real linemate information is worth only about 0.4-0.6%. A simple linemate multiplier fails. Defensemen: nothing passes. |
+| Goalie save-percentage projection | `nhl/rnd_goalie_projection_20261205` | Barely: Marcel is 1.5% better than calling every goalie league average (interval crosses zero). A season is half signal only at about 4,500 shots. Nothing beat Marcel at ranking goalies. |
+| Goalie handedness: glove side, catch hand, shooter hand | `nhl/rnd_goalie_handedness_20261205` | No goalie effect: glove and blocker sides allow goals at the same rate vs expected, right-catching goalies match left-catching ones, and a goalie's own weak side is mostly luck. The real finding is about shooters: off-wing shots beat expected goals by about 8%. |
+| Goalie height, weight and AHL record | `nhl/rnd_goalie_size_20261205` | Goalies grew from 5'11" (1990-91) to 6'3" (2025-26), but inside today's NHL height barely relates to save % (about +.0003 per inch, interval includes zero) and does not help projection, even for rookies. The AHL prior passes only by lowering every projection. |
+| Goalie reflexes, fatigue and team change | `nhl/rnd_goalie_reflex_fatigue_team_20261206` | No lasting goalie trait. An apparent reflex skill was a change in how play-by-play timestamps rebounds; back-to-back goalies were no worse; part of a season's save % is shared with the team (r about 0.13) but adds nothing to projection. Cross-crease rebounds go in 21% of the time vs 12% same-side (2023-26). |
+| MLB hitters: Marcel and five ways to beat it | `mlb_projections/rnd_mlb_marcel_statcast_20261205` | Marcel's wOBA error is 29% below "last season". The preregistered combined model beats it by 6.0% [4.0, 8.0], mostly from part-time and fringe hitters; for established regulars the gain is small (-1.7% to -2.9%). Minor-league translation, Statcast xwOBA and fitted aging pass; two ideas fail. |
+| MLB pitchers: Marcel and five ways to beat it | `mlb_projections/rnd_mlb_pitcher_marcel_20261205` | Combined model beats Marcel on ERA by 2.0% [1.1, 2.9], carried by projecting from FIP and the Statcast xwOBA gap. K% sticks, HR and BABIP do not. Fitted aging and starter/reliever targets fail. |
+| Sprint speed and the wOBA-xwOBA gap | `mlb_projections/rnd_speed_xwoba_gap_20261205` | **Preregistered test fails.** Speed explains about 3% of the gap and the effect is fading (r from about -0.3 in 2015-19 to about -0.06 in 2025-26); adding it changes error by +0.06% [-0.18, +0.29]. |
+| Skill vs luck in MLB hitting stats (Rays focus) | `mlb_projections/rays_skill_luck_20261205` | Exploratory, audited. Year-to-year correlations at 300+ PA: K% 0.83, BB% 0.71, xwOBA 0.67, wOBA 0.49, BABIP 0.40. Includes a table of Rays hitters whose wOBA ran furthest from xwOBA. |
+| Lightning shooting above/below normal | `mlb_projections/nhl_lightning_shooting_20261205` | Exploration, not audited. Forward shooting % carries over only at r 0.36 (D 0.23); a regression constant of about 300 shots tested best out of sample. |
+
+Research notes behind this work (a survey of public projection systems and the scouting-report design research) are
+available on request.
+
+## Generators
+
+- `nhl/research/` builds rest-of-season NHL skater projections and goalie save-percentage estimates
+  (`build_projections.py`, `build_goalies.py`, `inseason.py`).
+- `mlb_projections/research/` builds 2027 hitter and pitcher projections and the Rays roster tables.
+- `nhl/scouting_reports/` builds a two-page print opponent scouting report from public play-by-play and shift
+  charts (`build_report.py --team TBL --opp CBJ --date 2026-12-07 --template P`). A sample output is in `reports/`.
+  Rendering uses `render.mjs` and a headless Chrome. Every figure is a fact about this season, not a forecast.
+
+## Fetching data
+
+All sources are free and public. Raw data stays out of the repository.
+
+```
+export DATA_DIR=~/sql_practice            # where season tables are written/read (default shown)
+export REPO_DATA_ROOT=~/sports-projections  # root for play-by-play and shift-chart caches (nhl/cache_*)
+
+python mlb_projections/fetch_data.py            # MLB hitting + Savant expected stats -> $DATA_DIR/mlb
+python mlb_projections/fetch_pitching.py        # MLB pitching seasons
+python mlb_projections/fetch_sprint_speed.py    # Savant sprint speed
+python mlb_projections/fetch_statcast.py 2025-03-27 2025-11-02   # pitch-level Statcast, one gz file per day
+python mlb_projections/fetch_nhl.py             # NHL skater and goalie seasons -> $DATA_DIR/nhl
+python nhl/scripts/fetch_shiftcharts.py         # NHL shift charts (who was on the ice)
+```
+
+Play-by-play caches used by the NHL studies are fetched by the study folders' own fetch scripts (for example
+`nhl/rnd_season_improvements_20261205/fetch_pbp_old.py`). The first run takes a while; the fetchers are polite and
+resumable. Studies are run from inside their folder (see the "Reproduce" section of each RESULTS.md).
+
+## Requirements
+
+Python 3.10+; `pip install -r requirements.txt`. Node and a headless Chrome are only needed to render scouting reports.
+
+## Notes on this public copy
+
+- Some scripts import helper modules from a larger private codebase (`sog_features`, `train_nhl_sog_rnd`,
+  `predict_nhl_sog`). Those studies' committed tables and write-ups can be read and checked, but the affected steps will
+  not rerun from this repository alone.
+- Documents refer to "the author"; paths in code are relative or set through `DATA_DIR` / `REPO_DATA_ROOT`.
+- Preregistration files are kept byte-identical to their hashes.
+
+## License
+
+MIT, see `LICENSE`.

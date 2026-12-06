@@ -1,0 +1,38 @@
+== 1. Self-check: target 2025-26 reproduces the audited studies ==
+  self-check shots: 27 Lightning 2025-26 rows vs the season study's committed table, max |diff| 2.22e-16
+  self-check goals: 27 Lightning 2025-26 rows vs the season study's committed table, max |diff| 8.33e-17
+  self-check points: 7 Lightning 2025-26 rows vs the linemates study's committed L3, max |diff| 2.22e-16
+
+== 2. In-season weights (derived on 2025-26) ==
+  derive shots F: 31370 skater-games 2025-26, best m 16 games (RMSE 1.3922; m 0 1.4122; m 15 1.3922; m 300 1.4067)
+  derive shots D: 15861 skater-games 2025-26, best m 13 games (RMSE 1.1705; m 0 1.1868; m 15 1.1705; m 300 1.1877)
+  derive goals F: 31370 skater-games 2025-26, best m 58 games (RMSE 0.4685; m 0 0.4785; m 15 0.4695; m 300 0.4691)
+  derive goals D: 15861 skater-games 2025-26, best m 63 games (RMSE 0.2800; m 0 0.2854; m 15 0.2806; m 300 0.2803)
+  derive points F: 31370 skater-games 2025-26, best m 30 games (RMSE 0.7200; m 0 0.7328; m 15 0.7206; m 300 0.7230)
+  derive points D: 15861 skater-games 2025-26, best m 31 games (RMSE 0.5878; m 0 0.5983; m 15 0.5883; m 300 0.5903)
+  in-season weight m (games): {'shots': {'F': 15, 'D': 14}, 'goals': {'F': 58, 'D': 63}, 'points': {'F': 30, 'D': 31}}
+
+== 3. 2026-27 games through 2026-12-04 (play-by-play) ==
+  463 games 2026-09-29..2026-12-04; teams 32, team games 26-32
+  check vs the practice CSV's 2026-27 lines (803 players in both; the CSV is a snapshot, so a later cut-off differs): gp equal 0.9988, goals 1.0000, assists 1.0000, shots 0.9900
+
+== 4. Preseason 2026-27 (data <= 2025-26) and the in-season blend ==
+  players 803 (rookie rule: 49); league start F {'shots': 1.6843699193471262, 'goals': 0.21868723899391118, 'points': 0.5178679588128408}, D {'shots': 1.2726183721076856, 'goals': 0.07729651346068975, 'points': 0.34651030830338564}
+  shots: preseason mean 1.515, now mean 1.465, so far per game 1.518
+  goals: preseason mean 0.168, now mean 0.166, so far per game 0.174
+  points: preseason mean 0.428, now mean 0.429, so far per game 0.469
+             name team pos  gp  points  pre_points  now_points  left
+   Connor McDavid  EDM   C  31      67       1.515       1.844    51
+   Leon Draisaitl  EDM   C  31      53       1.266       1.491    51
+ Nathan MacKinnon  COL   C  20      30       1.352       1.411    54
+  Kirill Kaprizov  MIN   L  31      51       1.128       1.391    51
+  Nikita Kucherov  TBL   R  26      33       1.390       1.334    55
+    Evan Bouchard  EDM   D  31      48       0.983       1.266    51
+      Jack Hughes  NJD   C  29      38       1.182       1.245    53
+Macklin Celebrini  SJS   C  30      39       1.142       1.221    50
+   David Pastrnak  BOS   R  25      32       1.131       1.199    55
+     Quinn Hughes  MIN   D  25      35       1.007       1.182    51
+      Jack Eichel  VGK   C  30      38       1.047       1.157    52
+  Jason Robertson  DAL   L  28      35       1.057       1.150    54
+
+wrote mlb-app/src/data/research/nhl/skater_projections.json: 803 players, 114 KB

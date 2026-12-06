@@ -1,0 +1,16 @@
+files per season: {20172018: 1271, 20182019: 1271, 20192020: 1082, 20202021: 868, 20212022: 1312, 20222023: 1312, 20232024: 1312, 20242025: 1312, 20252026: 1312}
+~/MLB2026_venv311/lib/python3.11/site-packages/sklearn/linear_model/_logistic.py:1135: FutureWarning: 'penalty' was deprecated in version 1.8 and will be removed in 1.10. To avoid this warning, leave 'penalty' set to its default value and use 'l1_ratio' or 'C' instead. Use l1_ratio=0 instead of penalty='l2', l1_ratio=1 instead of penalty='l1', and C=np.inf instead of penalty=None.
+  warnings.warn(
+xG refit on [2017, 2018, 2019, 2020, 2021, 2022]: n_fit 610444 (12/5: 610444); goal rate 0.06646 (12/5: 0.06646); max abs coef diff vs xg_fit.json 0.00e+00
+unblocked non-EN non-PS attempts with coordinates, per season (counts only):
+              attempts  with_goalie  games
+season_start                              
+2017            111676       111675   1271
+2018            109538       109537   1271
+2019             92543        92517   1082
+2020             70860        70860    868
+2021            112527       112527   1312
+2022            113300       113300   1312
+2023            114013       114013   1312
+2024            111274       111274   1312
+2025            111066       111066   1312

@@ -1,0 +1,8 @@
+wOBA 2027: Marcel, model, then each part's contribution (model minus model-without-that-part)
+Junior Caminero    Marcel 0.3648  model 0.3439  diff -0.0209 | Statcast -0.0016  fitted aging -0.0128  minor leagues -0.0054
+Chandler Simpson   Marcel 0.3079  model 0.2985  diff -0.0094 | Statcast -0.0035  fitted aging -0.0129  minor leagues -0.0006
+Jonny DeLuca       Marcel 0.3054  model 0.2808  diff -0.0246 | Statcast -0.0041  fitted aging -0.0096  minor leagues -0.0036
+Victor Mesa Jr.    Marcel 0.3382  model 0.3058  diff -0.0324 | Statcast -0.0014  fitted aging -0.0109  minor leagues -0.0250
+Liam Hicks         Marcel 0.3325  model 0.3158  diff -0.0168 | Statcast -0.0026  fitted aging -0.0089  minor leagues -0.0142
+Taylor Walls       Marcel 0.2760  model 0.2692  diff -0.0068 | Statcast -0.0017  fitted aging -0.0060  minor leagues -0.0001
+Yandy Diaz         Marcel 0.3371  model 0.3256  diff -0.0115 | Statcast -0.0005  fitted aging -0.0093  minor leagues +0.0000

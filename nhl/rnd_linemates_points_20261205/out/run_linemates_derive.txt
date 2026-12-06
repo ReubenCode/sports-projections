@@ -1,0 +1,59 @@
+== 0. Data checks ==
+  2017: skaters 890, with shift rows 1.0000, pbp points = season points 1.0000 (|diff|>1: 0), games-with-chart / gp 1.0000, 5v5 share of TOI 0.814, 5v5 share of points 0.656
+  2018: skaters 906, with shift rows 1.0000, pbp points = season points 1.0000 (|diff|>1: 0), games-with-chart / gp 1.0000, 5v5 share of TOI 0.817, 5v5 share of points 0.672
+  2019: skaters 883, with shift rows 1.0000, pbp points = season points 1.0000 (|diff|>1: 0), games-with-chart / gp 1.0000, 5v5 share of TOI 0.808, 5v5 share of points 0.670
+  2020: skaters 913, with shift rows 1.0000, pbp points = season points 1.0000 (|diff|>1: 0), games-with-chart / gp 1.0000, 5v5 share of TOI 0.817, 5v5 share of points 0.670
+  2021: skaters 1004, with shift rows 1.0000, pbp points = season points 1.0000 (|diff|>1: 0), games-with-chart / gp 1.0000, 5v5 share of TOI 0.818, 5v5 share of points 0.669
+  2022: skaters 951, with shift rows 1.0000, pbp points = season points 1.0000 (|diff|>1: 0), games-with-chart / gp 1.0000, 5v5 share of TOI 0.812, 5v5 share of points 0.658
+  2023: skaters 924, with shift rows 1.0000, pbp points = season points 1.0000 (|diff|>1: 0), games-with-chart / gp 1.0000, 5v5 share of TOI 0.814, 5v5 share of points 0.659
+  2024: skaters 920, with shift rows 1.0000, pbp points = season points 1.0000 (|diff|>1: 0), games-with-chart / gp 1.0000, 5v5 share of TOI 0.827, 5v5 share of points 0.661
+  2025: skaters 940, with shift rows 1.0000, pbp points = season points 1.0000 (|diff|>1: 0), games-with-chart / gp 1.0000, 5v5 share of TOI 0.817, 5v5 share of points 0.662
+  league 5v5 goals per xG by season: 2017: 0.978, 2018: 1.011, 2019: 1.026, 2020: 1.023, 2021: 1.012, 2022: 0.968, 2023: 0.979, 2024: 0.967, 2025: 0.938
+  R corrected derive check is in the points study (2013-22 RMSE 0.14239); here R on targets 2018-22: 0.15028, Marcel 0.15486
+
+== 1. Linemate quality ==
+  q_new missing 0.0000, q_hist missing 0.0000
+  q_new: mean 0.958, sd 0.114, 5-95% 0.790..1.166
+  q_hist: mean 0.987, sd 0.092, 5-95% 0.851..1.148
+  q_new/q_hist sd 0.069; corr(q_new, R per-minute rate) 0.352
+
+  Stickiness (year s -> s+1, Pearson r; n pairs):
+split                                                      all  same team  changed team
+feature                                             grp                                
+IPP (5v5 pts / on-ice GF)                           F    0.270      0.286         0.150
+                                                    D    0.296      0.303         0.227
+on-ice GF/60                                        F    0.474      0.483         0.365
+                                                    D    0.264      0.276         0.171
+on-ice xGF/60                                       F    0.602      0.628         0.443
+                                                    D    0.475      0.530         0.226
+linemate quality LQ                                 F    0.701      0.753         0.374
+                                                    D    0.572      0.663         0.147
+share of linemate time w/ top-6F/top-4D             F    0.552      0.555         0.453
+                                                    D    0.343      0.366         0.185
+individual 5v5 pts/60                               F    0.524      0.527         0.438
+                                                    D    0.404      0.418         0.285
+top linemate is the same player next season (share) F    0.222        NaN           NaN
+                                                    D    0.264        NaN           NaN
+  n (all): IPP (5v5 pts / on-/F 2085, IPP (5v5 pts / on-/D 1303, on-ice GF/60/F 2826, on-ice GF/60/D 1543, on-ice xGF/60/F 2826, on-ice xGF/60/D 1543, linemate quality L/F 2458, linemate quality L/D 1342, share of linemate /F 2826, share of linemate /D 1543, individual 5v5 pts/F 2826, individual 5v5 pts/D 1543, top linemate is th/F 2826, top linemate is th/D 1543
+
+== 2. Tuning on targets 2018-19..2022-23 ==
+  TOI5/game K: {'F': {'Kt': 25}, 'D': {'Kt': 30}}; tune RMSE 1.238 min
+  L1r: {'F': {'beta': 0.0}, 'D': {'beta': -0.4}}
+  L1a: {'F': {'beta': 0.3}, 'D': {'beta': -0.1}}
+  L2_0: {'F': {'omega': 0.25, 'Kg': 500, 'Ki': 65, 'Kn': 100}, 'D': {'omega': 0.5, 'Kg': 500, 'Ki': 110, 'Kn': 100}}
+  L2: {'F': {'omega': 0.25, 'Kg': 1250, 'rho': 1.5, 'Ki': 55, 'Kn': 100}, 'D': {'omega': 0.75, 'Kg': 500, 'rho': 1.5, 'Ki': 110, 'Kn': 100}}
+  L3: {'F': {'omega': 0.25, 'Kg': 1250, 'rho': 1.5, 'Ki': 55, 'Ko': 100}, 'D': {'omega': 0.5, 'Kg': 750, 'rho': 1.5, 'Ki': 95, 'Ko': 100}}
+  F tuning rows: mean TOI5 proj 11.99 min, GF5/60 proj 2.384, IPP proj 0.660
+  D tuning rows: mean TOI5 proj 15.81 min, GF5/60 proj 2.426, IPP proj 0.332
+
+  Tuning-season points RMSE (what tuning saw):
+method  tune_rmse_2018_22   vs_M_%   vs_R_%                                                                                                                                 params
+     M            0.15486  0.00000  3.04293                                                                                                                                     {}
+     R            0.15028 -2.95307  0.00000                                                                                                                                     {}
+     C            0.14940 -3.52230 -0.58654                                                                                                                                     {}
+   L1r            0.15018 -3.01942 -0.06836                                                                                              {"F": {"beta": 0.0}, "D": {"beta": -0.4}}
+   L1a            0.14938 -3.53738 -0.60209                                                                                              {"F": {"beta": 0.3}, "D": {"beta": -0.1}}
+  L2_0            0.14955 -3.42449 -0.48576                           {"F": {"omega": 0.25, "Kg": 500, "Ki": 65, "Kn": 100}, "D": {"omega": 0.5, "Kg": 500, "Ki": 110, "Kn": 100}}
+    L2            0.14838 -4.18000 -1.26426 {"F": {"omega": 0.25, "Kg": 1250, "rho": 1.5, "Ki": 55, "Kn": 100}, "D": {"omega": 0.75, "Kg": 500, "rho": 1.5, "Ki": 110, "Kn": 100}}
+    L3            0.14843 -4.14797 -1.23126   {"F": {"omega": 0.25, "Kg": 1250, "rho": 1.5, "Ki": 55, "Ko": 100}, "D": {"omega": 0.5, "Kg": 750, "rho": 1.5, "Ki": 95, "Ko": 100}}
+--derive-only: stopping before the test seasons

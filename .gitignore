@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+cache*/
+**/cache_pbp/
+**/cache_shiftcharts/
+nhl/data/
+*.duckdb
+.env

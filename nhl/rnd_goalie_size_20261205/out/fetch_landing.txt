@@ -1,0 +1,11 @@
+317 goalie ids in the CSV (all seasons incl. 2026-27)
+  50/317
+  100/317
+  150/317
+  200/317
+  250/317
+  300/317
+landing fetched 317/317; failed []; missing height []; missing weight []
+positions: {'G': 317}
+bios by season: 3068 goalie-seasons, 35 seasons; missing height 0, weight 0
+goalies whose bios height/weight differ across seasons: 0 / 0 of 561 (0 = one listing, no history)

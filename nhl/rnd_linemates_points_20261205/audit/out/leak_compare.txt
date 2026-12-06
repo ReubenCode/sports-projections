@@ -1,0 +1,6 @@
+2023 rows 782 782 max |diff| of projections with all data >= Y scrambled: {'q_new': 0.0, 'q_hist': 0.0, 'M': 0.0, 'R': 0.0, 'C': 0.0, 'L2_0': 0.0, 'L2': 0.0, 'L3': 0.0}
+   (act_points should differ, proves the scramble bit): 132.0
+2024 rows 778 778 max |diff| of projections with all data >= Y scrambled: {'q_new': 0.0, 'q_hist': 0.0, 'M': 0.0, 'R': 0.0, 'C': 0.0, 'L2_0': 0.0, 'L2': 0.0, 'L3': 0.0}
+   (act_points should differ, proves the scramble bit): 59.0
+2025 rows 791 791 max |diff| of projections with all data >= Y scrambled: {'q_new': 0.0, 'q_hist': 0.0, 'M': 0.0, 'R': 0.0, 'C': 0.0, 'L2_0': 0.0, 'L2': 0.0, 'L3': 0.0}
+   (act_points should differ, proves the scramble bit): 68.0

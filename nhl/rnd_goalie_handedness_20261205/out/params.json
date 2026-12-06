@@ -1,0 +1,20 @@
+{
+ "AL": 1,
+ "AL_ok": [
+  2017,
+  2018,
+  2019,
+  2020,
+  2021,
+  2022,
+  2023,
+  2024,
+  2025
+ ],
+ "mu_R": -0.005,
+ "KD_side": Infinity,
+ "KD_hand": Infinity,
+ "K_R": 1280,
+ "KS_side": Infinity,
+ "KS_hand": Infinity
+}

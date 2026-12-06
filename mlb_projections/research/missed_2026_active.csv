@@ -1,0 +1,68 @@
+group,player_id,name,pa_or_outs_2025,active,current_team
+hitting,666158,Gavin Lux,503,True,Louisville Bats
+hitting,676059,Jordan Westburg,352,True,Baltimore Orioles
+hitting,643565,Mike Tauchman,385,True,Syracuse Mets
+hitting,595777,Jurickson Profar,371,True,Atlanta Braves
+hitting,671221,Drew Waters,219,True,St. Paul Saints
+hitting,527038,Wilmer Flores,463,True,Toros de Tijuana
+hitting,681460,Brooks Baldwin,328,True,Chicago White Sox
+hitting,647351,Abraham Toro,284,True,Indios de Mayaguez
+hitting,657077,Alex Verdugo,213,True,ACL Padres
+hitting,805373,Nacho Alvarez Jr.,208,True,Los Angeles Angels
+hitting,578428,Jose Iglesias,343,False,San Diego Padres
+hitting,657557,Paul DeJong,208,True,Toledo Mud Hens
+hitting,690987,Robert Hassell III,206,True,Indianapolis Indians
+hitting,692225,Kristian Campbell,263,True,Boston Red Sox
+hitting,672744,Alexander Canario,234,True,Leones del Escogido
+hitting,666149,Tyler Fitzgerald,243,True,Oklahoma City Comets
+hitting,666134,Nolan Jones,403,True,Sugar Land Space Cowboys
+hitting,572191,Michael A. Taylor,325,False,Chicago White Sox
+hitting,700242,Trey Sweeney,326,True,Toledo Mud Hens
+hitting,645444,Jose Herrera,204,True,Bravos de Margarita
+hitting,656180,Riley Adams,286,True,Worcester Red Sox
+hitting,623993,Anthony Santander,221,True,Toronto Blue Jays
+hitting,669261,Jack Suwinski,178,True,Tampa Bay Rays
+pitching,678495,Randy Rodríguez,152,True,San Francisco Giants
+pitching,678692,Ronny Henriquez,219,True,Miami Marlins
+pitching,678024,Mike Vasil,303,True,Chicago White Sox
+pitching,641154,Pablo López,227,True,Minnesota Twins
+pitching,571946,Shelby Miller,138,True,Chicago Cubs
+pitching,680885,Spencer Schwellenbach,332,True,Atlanta Braves
+pitching,623167,Chris Flexen,131,False,Chicago Cubs
+pitching,681857,Reese Olson,206,True,Detroit Tigers
+pitching,594902,Ben Lively,134,True,Columbus Clippers
+pitching,661403,Emmanuel Clase,142,True,Cleveland Guardians
+pitching,682990,Quinn Priester,472,True,Milwaukee Brewers
+pitching,458677,Justin Wilson,145,False,Boston Red Sox
+pitching,687888,Brandon Walter,161,True,Houston Astros
+pitching,477132,Clayton Kershaw,338,False,Los Angeles Dodgers
+pitching,621051,Steven Wilson,166,True,Omaha Storm Chasers
+pitching,686701,Ryan Bergert,229,True,Kansas City Royals
+pitching,670955,Edwin Uceta,228,True,Tampa Bay Rays
+pitching,686752,Ryan Pepiot,503,True,Tampa Bay Rays
+pitching,657585,Reed Garrett,166,True,New York Mets
+pitching,656731,Tylor Megill,205,True,New York Mets
+pitching,592426,Luke Jackson,153,True,Omaha Storm Chasers
+pitching,621244,José Berríos,498,True,Toronto Blue Jays
+pitching,688138,Logan Evans,244,True,Kansas City Royals
+pitching,519151,Ryan Pressly,124,False,Chicago Cubs
+pitching,682847,Luis Ortiz,266,True,Cleveland Guardians
+pitching,606160,Rafael Montero,181,True,Aguilas Cibaenas
+pitching,542881,Tyler Anderson,409,False,Los Angeles Angels
+pitching,570632,José Ureña,165,True,Toros del Este
+pitching,543294,Kyle Hendricks,494,False,Los Angeles Angels
+pitching,806185,Hayden Birdsong,197,True,San Francisco Giants
+pitching,672391,Kaleb Ort,138,True,Salt Lake Bees
+pitching,690916,Richard Fitts,135,True,St. Louis Cardinals
+pitching,669674,Sam Long,121,False,Omaha Storm Chasers
+pitching,506433,Yu Darvish,216,True,San Diego Padres
+pitching,701581,David Festa,160,True,Minnesota Twins
+pitching,571760,Andrew Heaney,367,False,Los Angeles Dodgers
+pitching,643338,Chad Green,131,False,Toronto Blue Jays
+pitching,666214,Joey Wentz,294,True,Atlanta Braves
+pitching,450203,Charlie Morton,426,False,Atlanta Braves
+pitching,676961,Caleb Boushley,130,False,Tampa Bay Rays
+pitching,670102,Bowden Francis,192,True,Toronto Blue Jays
+pitching,660896,Jorge Alcala,165,True,Tiburones de La Guaira
+pitching,650893,Génesis Cabrera,128,True,Aguilas Cibaenas
+pitching,596295,Austin Gomber,173,True,Toledo Mud Hens

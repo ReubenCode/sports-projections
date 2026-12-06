@@ -1,0 +1,39 @@
+feature,grp,split,r,n
+IPP (5v5 pts / on-ice GF),F,all,0.2696694023358096,2085
+IPP (5v5 pts / on-ice GF),F,same team,0.2861862895467371,1772
+IPP (5v5 pts / on-ice GF),F,changed team,0.15009517211218024,313
+IPP (5v5 pts / on-ice GF),D,all,0.296317711023755,1303
+IPP (5v5 pts / on-ice GF),D,same team,0.30290310817295135,1088
+IPP (5v5 pts / on-ice GF),D,changed team,0.22662250419626587,215
+on-ice GF/60,F,all,0.4739838860230162,2826
+on-ice GF/60,F,same team,0.48310997796968186,2308
+on-ice GF/60,F,changed team,0.3652569719053628,518
+on-ice GF/60,D,all,0.2639481695584554,1543
+on-ice GF/60,D,same team,0.27622981683532516,1261
+on-ice GF/60,D,changed team,0.17084546723026758,282
+on-ice xGF/60,F,all,0.6022947741880524,2826
+on-ice xGF/60,F,same team,0.6280165158981914,2308
+on-ice xGF/60,F,changed team,0.4434835109997712,518
+on-ice xGF/60,D,all,0.47541703213860215,1543
+on-ice xGF/60,D,same team,0.5296973595221348,1261
+on-ice xGF/60,D,changed team,0.225749367972288,282
+linemate quality LQ,F,all,0.7008750749084893,2458
+linemate quality LQ,F,same team,0.753076589722306,2000
+linemate quality LQ,F,changed team,0.3739138990889872,458
+linemate quality LQ,D,all,0.5717744918834016,1342
+linemate quality LQ,D,same team,0.6626998942260107,1085
+linemate quality LQ,D,changed team,0.14734003674968715,257
+share of linemate time w/ top-6F/top-4D,F,all,0.552015527874651,2826
+share of linemate time w/ top-6F/top-4D,F,same team,0.5552073703652078,2308
+share of linemate time w/ top-6F/top-4D,F,changed team,0.4534118895548436,518
+share of linemate time w/ top-6F/top-4D,D,all,0.3429519470258614,1543
+share of linemate time w/ top-6F/top-4D,D,same team,0.3663000139514151,1261
+share of linemate time w/ top-6F/top-4D,D,changed team,0.1848200421779227,282
+individual 5v5 pts/60,F,all,0.5243538269465867,2826
+individual 5v5 pts/60,F,same team,0.5271022297413983,2308
+individual 5v5 pts/60,F,changed team,0.437651705460609,518
+individual 5v5 pts/60,D,all,0.4043402329672442,1543
+individual 5v5 pts/60,D,same team,0.4176870807143388,1261
+individual 5v5 pts/60,D,changed team,0.2849586749099483,282
+top linemate is the same player next season (share),F,all,0.22151450813871196,2826
+top linemate is the same player next season (share),D,all,0.26377187297472454,1543

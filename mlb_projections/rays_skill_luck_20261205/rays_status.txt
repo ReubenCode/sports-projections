@@ -1,0 +1,78 @@
+802415 Chandler Simpson bornAge=26 currentTeam=Tampa Bay Rays active=True
+650490 Yandy Díaz bornAge=35 currentTeam=Tampa Bay Rays active=True
+691406 Junior Caminero bornAge=23 currentTeam=Tampa Bay Rays active=True
+666018 Jonathan Aranda bornAge=28 currentTeam=Tampa Bay Rays active=True
+676356 Jonny DeLuca bornAge=28 currentTeam=Tampa Bay Rays active=True
+683748 Victor Mesa Jr. bornAge=25 currentTeam=Tampa Bay Rays active=True
+663743 Nick Fortes bornAge=30 currentTeam=Boston Red Sox active=True
+668723 Ryan Vilade bornAge=27 currentTeam=Tampa Bay Rays active=True
+810938 Ben Williamson bornAge=26 currentTeam=Tampa Bay Rays active=True
+680700 Richie Palacios bornAge=29 currentTeam=Tampa Bay Rays active=True
+700652 Kenny Piper bornAge=28 currentTeam=Tampa Bay Rays active=True
+670764 Taylor Walls bornAge=30 currentTeam=Tampa Bay Rays active=True
+641584 Jake Fraley bornAge=31 currentTeam=Tampa Bay Rays active=True
+656775 Cedric Mullins bornAge=32 currentTeam=Texas Rangers active=True
+700246 Carson Williams bornAge=23 currentTeam=Tampa Bay Rays active=True
+686554 Oliver Dunn bornAge=29 currentTeam=Charlotte Knights active=True
+689414 Liam Hicks bornAge=27 currentTeam=Tampa Bay Rays active=True
+676439 Hunter Feduccia bornAge=29 currentTeam=Los Angeles Dodgers active=True
+663611 Nick Madrigal bornAge=29 currentTeam=Tampa Bay Rays active=True
+596103 Austin Slater bornAge=33 currentTeam=Durham Bulls active=True
+622761 Jorge Mateo bornAge=31 currentTeam=Estrellas Orientales active=True
+--- Rays transactions 2026-10-01..2026-12-05
+2026-10-03 Status Change: RHP Casey Legumina roster status changed by Tampa Bay Rays.
+2026-10-03 Status Change: RHP Mason Englert roster status changed by Tampa Bay Rays.
+2026-10-03 Status Change: RHP Manuel Rodríguez roster status changed by Tampa Bay Rays.
+2026-10-03 Status Change: RHP Ty Johnson roster status changed by Tampa Bay Rays.
+2026-10-08 Recalled: Tampa Bay Rays recalled RHP Alex Cook from Durham Bulls.
+2026-10-12 Status Change: Tampa Bay Rays activated RHP Brody Hopkins.
+2026-10-12 Status Change: LHP Garrett Cleavinger roster status changed by Tampa Bay Rays.
+2026-10-22 Signed as Free Agent: Tampa Bay Rays signed free agent LHP Zair Tromp to a minor league contract.
+2026-10-23 Status Change: Tampa Bay Rays activated LHP Garrett Cleavinger.
+2026-10-23 Status Change: RHP Brody Hopkins roster status changed by Tampa Bay Rays.
+2026-10-29 Declared Free Agency: SS Jorge Mateo elected free agency.
+2026-10-29 Declared Free Agency: RHP Freddy Peralta elected free agency.
+2026-10-29 Declared Free Agency: LF Gavin Lux elected free agency.
+2026-11-02 Status Change: Tampa Bay Rays activated SS Carson Williams.
+2026-11-02 Status Change: Tampa Bay Rays activated RHP Edwin Uceta from the 60-day injured list.
+2026-11-02 Declared Free Agency: RHP Nick Martinez elected free agency.
+2026-11-02 Declared Free Agency: CF Cedric Mullins elected free agency.
+2026-11-02 Status Change: Tampa Bay Rays activated RHP Alex Cook.
+2026-11-02 Status Change: Tampa Bay Rays activated C Kenny Piper.
+2026-11-02 Status Change: Tampa Bay Rays activated RHP Mason Englert.
+2026-11-02 Status Change: Tampa Bay Rays activated LF Jacob Melton from the 60-day injured list.
+2026-11-02 Status Change: Tampa Bay Rays activated RHP Joe Boyle.
+2026-11-02 Status Change: Tampa Bay Rays activated RHP Brody Hopkins.
+2026-11-02 Status Change: Tampa Bay Rays activated RHP Casey Legumina.
+2026-11-02 Status Change: Tampa Bay Rays activated LHP Shane McClanahan.
+2026-11-02 Status Change: Tampa Bay Rays activated 2B Jadher Areinamo.
+2026-11-02 Status Change: Tampa Bay Rays activated RHP Ryan Pepiot from the 60-day injured list.
+2026-11-02 Status Change: Tampa Bay Rays activated RHP Ty Johnson.
+2026-11-02 Declared Free Agency: 3B Nick Madrigal elected free agency.
+2026-11-02 Status Change: Tampa Bay Rays activated RHP Manuel Rodríguez.
+2026-11-02 Status Change: Tampa Bay Rays activated RHP Jesse Scholtens.
+2026-11-02 Trade: Tampa Bay Rays traded RHP Evan Reifert to Houston Astros for cash.
+2026-11-02 Selected: Tampa Bay Rays selected the contract of RF Jack Suwinski from Durham Bulls.
+2026-11-02 Selected: Tampa Bay Rays selected the contract of RHP Alexander Alberto from Durham Bulls.
+2026-11-02 Trade: Tampa Bay Rays traded RHP Evan Reifert to Houston Astros for cash.
+2026-11-02 Outrighted: Tampa Bay Rays sent RHP Jonathan Heasley outright to Durham Bulls.
+2026-11-17 Signed as Free Agent: Tampa Bay Rays signed free agent LHP Julio Robaina to a minor league contract.
+2026-11-17 Signed as Free Agent: Tampa Bay Rays signed free agent RHP Eric Vasquez to a minor league contract.
+2026-11-17 Signed as Free Agent: Tampa Bay Rays signed free agent RHP Levi Stoudt to a minor league contract.
+2026-11-17 Selected: Tampa Bay Rays selected the contract of 1B Xavier Isaac from Durham Bulls.
+2026-11-18 Trade: Tampa Bay Rays traded C Nick Fortes to Boston Red Sox for RHP Angel Roa.
+2026-11-18 Trade: Tampa Bay Rays traded C Nick Fortes to Boston Red Sox for RHP Angel Roa.
+2026-11-19 Released: Tampa Bay Rays released RHP Jesse Scholtens.
+2026-11-19 Signed as Free Agent: Tampa Bay Rays signed free agent RHP Adisyn Coffey to a minor league contract.
+2026-11-20 Status Change: Tampa Bay Rays activated SS Christian Koss.
+2026-11-20 Declared Free Agency: RHP Cole Sulser elected free agency.
+2026-11-20 Trade: San Francisco Giants traded SS Christian Koss to Tampa Bay Rays for RHP Cole Stokes.
+2026-11-20 Trade: San Francisco Giants traded SS Christian Koss to Tampa Bay Rays for RHP Cole Stokes.
+2026-11-24 Signed as Free Agent: Tampa Bay Rays signed free agent RHP Alexander Cornielle to a minor league contract.
+2026-11-25 Signed as Free Agent: Tampa Bay Rays signed free agent LHP Ranses Vasquez to a minor league contract.
+2026-12-01 Status Change: Tampa Bay Rays activated LHP Jeffrey Springs.
+2026-12-01 Signed as Free Agent: Tampa Bay Rays signed free agent LHP Matthew Boyd.
+2026-12-01 Signed as Free Agent: Tampa Bay Rays signed free agent LHP Jake Eder to a minor league contract.
+2026-12-01 Signed as Free Agent: Tampa Bay Rays signed free agent RHP Albert Suárez to a minor league contract.
+2026-12-01 Signed as Free Agent: Tampa Bay Rays signed free agent RHP Zack Littell to a minor league contract.
+2026-12-01 Signed as Free Agent: Tampa Bay Rays signed free agent LHP Jeffrey Springs.

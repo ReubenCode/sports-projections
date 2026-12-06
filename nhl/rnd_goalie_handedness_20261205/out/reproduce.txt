@@ -1,0 +1,2 @@
+reproduce 12/5 Marcel (K 22400): derive 2013-22 RMSE 0.01169 (753 rows); TEST RMSE 0.01308 (246 rows, 215538 shots)
+reproduced: matches the published .01308 on the same 246 goalie-seasons

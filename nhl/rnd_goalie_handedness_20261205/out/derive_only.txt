@@ -1,0 +1,110 @@
+study shots 2017-26: 946769; goalie hand missing 0, shooter hand missing 0
+season xG scale (goals / xG), derive seasons: {2017: 0.986, 2018: 1.018, 2019: 1.021, 2020: 1.026, 2021: 1.004, 2022: 0.963}
+
+== orientation: share of defensemen point shots (x_norm < 55) with y_norm > 0 ==
+  derive 2017-22: left-shot D 0.732 (n 71786), right-shot D 0.217 (n 59730)
+  2017: left-shot D on attacker-left 0.719, right-shot D 0.205 -> ok
+  2018: left-shot D on attacker-left 0.735, right-shot D 0.203 -> ok
+  2019: left-shot D on attacker-left 0.730, right-shot D 0.237 -> ok
+  2020: left-shot D on attacker-left 0.731, right-shot D 0.222 -> ok
+  2021: left-shot D on attacker-left 0.736, right-shot D 0.214 -> ok
+  2022: left-shot D on attacker-left 0.742, right-shot D 0.223 -> ok
+  2023: left-shot D on attacker-left 0.731, right-shot D 0.212 -> ok
+  2024: left-shot D on attacker-left 0.739, right-shot D 0.193 -> ok
+  2025: left-shot D on attacker-left 0.720, right-shot D 0.212 -> ok
+  AL = +1. Ovechkin (right shot): share of unblocked attempts from attacker-left (y_al > 3) 0.630, attacker-right 0.245 (n 3672)
+  seasons passing the orientation check: [2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025]
+
+== PART C tuning, season level (targets 2018-19..2022-23, 390 goalie-seasons) ==
+  Marcel K 22400: RMSE 0.01265
+  catch-R goalies among graded rows: 22 ; hand missing: 0
+  C1 catch-hand prior: mu_R -0.0050, RMSE 0.01263
+  C2s side adjustment: K_D inf, RMSE 0.01265; adj sd at that K 0.00000; |Delta_next - Delta_past| mean 0.032
+  C2h hand adjustment: K_D inf, RMSE 0.01265; adj sd 0.00000; |Delta_next - Delta_past| mean 0.047
+  C2 RMSE by K_D (side / hand): 0: 0.01272/0.01278, 1000: 0.01268/0.01268, 2000: 0.01267/0.01266, 5000: 0.01266/0.01266, 10000: 0.01266/0.01265, 20000: 0.01266/0.01265, 50000: 0.01265/0.01265, 100000: 0.01265/0.01265, 200000: 0.01265/0.01265, 500000: 0.01265/0.01265, 1e+06: 0.01265/0.01265, inf: 0.01265/0.01265
+
+== PART C tuning, shot level (targets 2018-19..2022-23, 498741 shots) ==
+  baseline log loss by K_R: 0: 0.221759, 10: 0.221054, 20: 0.220995, 40: 0.220927, 80: 0.220858, 160: 0.220793, 320: 0.220740, 640: 0.220705, 1280: 0.220690, inf: 0.220725 -> K_R 1280
+  G1 league cells: log loss 0.220635 (baseline 0.220690)
+  G2 side K_S: 5: 0.221382, 10: 0.221232, 20: 0.221100, 40: 0.220984, 80: 0.220883, 160: 0.220799, 320: 0.220739, 640: 0.220705, 1280: 0.220691, inf: 0.220690 -> inf
+  G3 hand K_S: 5: 0.221009, 10: 0.220948, 20: 0.220890, 40: 0.220837, 80: 0.220789, 160: 0.220749, 320: 0.220719, 640: 0.220701, 1280: 0.220692, inf: 0.220690 -> inf
+  params: {'AL': 1, 'AL_ok': [2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025], 'mu_R': -0.005, 'KD_side': inf, 'KD_hand': inf, 'K_R': 1280, 'KS_side': inf, 'KS_hand': inf}
+
+== PART A (derive seasons 2017-18..2022-23): 610416 unblocked attempts, 443699 SOG, 186 goalies ==
+   goals/xG = goals / season-scaled xG (1.00 = league); 95% CI goalie-cluster bootstrap (2,000, seed 7)
+  share of SOG by goalie catch hand: {'L': 0.964, 'R': 0.036} | goalie-seasons (100+ SOG) by catch hand: {'L': 465, 'R': 25}
+  share of attempts by shooter hand: {'L': 0.609, 'R': 0.391}
+  A1 goalie catch hand               L         goalies 175  SOG  427699  save% 0.9088 [0.9073, 0.9101]  goals/xG 0.999 [0.983, 1.014]
+  A1 goalie catch hand               R         goalies  11  SOG   16000  save% 0.9042 [0.8985, 0.9115]  goals/xG 1.039 [0.988, 1.100]
+                                     R - L: save% -0.0045 [-0.0106, +0.0029]  goals/xG +0.040 [-0.013, +0.104]
+  A2 shooter vs goalie hand          same      goalies 186  SOG  266937  save% 0.9067 [0.9052, 0.9081]  goals/xG 0.995 [0.980, 1.011]
+  A2 shooter vs goalie hand          opposite  goalies 185  SOG  176762  save% 0.9115 [0.9095, 0.9135]  goals/xG 1.009 [0.987, 1.031]
+                                     same - opposite: save% -0.0048 [-0.0066, -0.0029]  goals/xG -0.014 [-0.034, +0.006]
+  A2 shooter hand, catch-L goalies   L         goalies 175  SOG  260903  save% 0.9067 [0.9052, 0.9081]  goals/xG 0.993 [0.978, 1.009]
+  A2 shooter hand, catch-L goalies   R         goalies 174  SOG  166796  save% 0.9119 [0.9099, 0.9140]  goals/xG 1.008 [0.985, 1.031]
+                                     L - R: save% -0.0052 [-0.0070, -0.0033]  goals/xG -0.016 [-0.037, +0.004]
+  A2 shooter hand, catch-R goalies   L         goalies  11  SOG    9966  save% 0.9039 [0.8961, 0.9113]  goals/xG 1.012 [0.949, 1.087]
+  A2 shooter hand, catch-R goalies   R         goalies  11  SOG    6034  save% 0.9049 [0.8979, 0.9154]  goals/xG 1.087 [0.986, 1.177]
+                                     L - R: save% -0.0010 [-0.0113, +0.0091]  goals/xG -0.075 [-0.188, +0.042]
+  A3 origin vs goalie glove          glove     goalies 185  SOG  182240  save% 0.9225 [0.9209, 0.9240]  goals/xG 1.025 [1.008, 1.044]
+  A3 origin vs goalie glove          center    goalies 181  SOG   79913  save% 0.8390 [0.8359, 0.8420]  goals/xG 0.968 [0.949, 0.988]
+  A3 origin vs goalie glove          blocker   goalies 183  SOG  181546  save% 0.9253 [0.9235, 0.9270]  goals/xG 1.006 [0.983, 1.030]
+                                     glove - blocker: save% -0.0028 [-0.0046, -0.0008]  goals/xG +0.020 [-0.006, +0.043]
+  A3 origin vs glove, catch-L        glove     goalies 174  SOG  175723  save% 0.9225 [0.9209, 0.9240]  goals/xG 1.025 [1.008, 1.043]
+  A3 origin vs glove, catch-L        center    goalies 170  SOG   77091  save% 0.8393 [0.8361, 0.8423]  goals/xG 0.967 [0.948, 0.988]
+  A3 origin vs glove, catch-L        blocker   goalies 172  SOG  174885  save% 0.9256 [0.9238, 0.9273]  goals/xG 1.002 [0.980, 1.027]
+                                     glove - blocker: save% -0.0031 [-0.0050, -0.0012]  goals/xG +0.023 [-0.004, +0.047]
+  A3 origin vs glove, catch-R        glove     goalies  11  SOG    6517  save% 0.9234 [0.9158, 0.9327]  goals/xG 1.029 [0.927, 1.113]
+  A3 origin vs glove, catch-R        center    goalies  11  SOG    2822  save% 0.8310 [0.8129, 0.8426]  goals/xG 0.988 [0.907, 1.118]
+  A3 origin vs glove, catch-R        blocker   goalies  11  SOG    6661  save% 0.9165 [0.9091, 0.9229]  goals/xG 1.095 [1.011, 1.176]
+                                     glove - blocker: save% +0.0069 [-0.0040, +0.0168]  goals/xG -0.066 [-0.224, +0.085]
+  A4 off-wing vs strong side         off-wing  goalies 184  SOG  145851  save% 0.9069 [0.9052, 0.9087]  goals/xG 1.071 [1.052, 1.091]
+  A4 off-wing vs strong side         strong    goalies 186  SOG  217935  save% 0.9353 [0.9337, 0.9368]  goals/xG 0.967 [0.946, 0.990]
+                                     off-wing - strong: save% -0.0284 [-0.0302, -0.0263]  goals/xG +0.104 [+0.078, +0.129]
+  A4 forwards                        off-wing  goalies 184  SOG  117027  save% 0.8980 [0.8961, 0.9000]  goals/xG 1.075 [1.056, 1.095]
+  A4 forwards                        strong    goalies 185  SOG  130768  save% 0.9166 [0.9144, 0.9186]  goals/xG 0.982 [0.959, 1.008]
+                                     off-wing - strong: save% -0.0186 [-0.0209, -0.0162]  goals/xG +0.093 [+0.065, +0.119]
+  A4 defensemen                      off-wing  goalies 177  SOG   28816  save% 0.9429 [0.9401, 0.9459]  goals/xG 1.046 [0.993, 1.098]
+  A4 defensemen                      strong    goalies 182  SOG   87158  save% 0.9633 [0.9618, 0.9647]  goals/xG 0.919 [0.885, 0.957]
+                                     off-wing - strong: save% -0.0204 [-0.0233, -0.0174]  goals/xG +0.126 [+0.065, +0.183]
+  A4 off-wing, same-hand             off-wing  goalies 184  SOG   90780  save% 0.9075 [0.9056, 0.9095]  goals/xG 1.058 [1.036, 1.080]
+  A4 off-wing, same-hand             strong    goalies 183  SOG  126475  save% 0.9338 [0.9321, 0.9354]  goals/xG 0.958 [0.935, 0.983]
+                                     off-wing - strong: save% -0.0262 [-0.0287, -0.0236]  goals/xG +0.100 [+0.064, +0.131]
+  A4 off-wing, opposite-hand         off-wing  goalies 177  SOG   55071  save% 0.9058 [0.9027, 0.9089]  goals/xG 1.093 [1.056, 1.130]
+  A4 off-wing, opposite-hand         strong    goalies 183  SOG   91460  save% 0.9373 [0.9353, 0.9394]  goals/xG 0.981 [0.951, 1.009]
+                                     off-wing - strong: save% -0.0316 [-0.0348, -0.0283]  goals/xG +0.113 [+0.071, +0.151]
+  A5 5v5 shooter vs goalie hand      same      goalies 186  SOG  211043  save% 0.9159 [0.9143, 0.9173]  goals/xG 0.996 [0.979, 1.014]
+  A5 5v5 shooter vs goalie hand      opposite  goalies 183  SOG  137763  save% 0.9211 [0.9192, 0.9231]  goals/xG 1.006 [0.982, 1.030]
+                                     same - opposite: save% -0.0053 [-0.0072, -0.0033]  goals/xG -0.011 [-0.034, +0.014]
+  A5 5v5 origin vs glove             glove     goalies 185  SOG  144415  save% 0.9312 [0.9297, 0.9328]  goals/xG 1.014 [0.994, 1.035]
+  A5 5v5 origin vs glove             center    goalies 180  SOG   59983  save% 0.8460 [0.8427, 0.8492]  goals/xG 1.010 [0.988, 1.034]
+  A5 5v5 origin vs glove             blocker   goalies 183  SOG  144408  save% 0.9346 [0.9329, 0.9363]  goals/xG 0.975 [0.951, 1.001]
+                                     glove - blocker: save% -0.0034 [-0.0053, -0.0014]  goals/xG +0.039 [+0.010, +0.067]
+  A5 5v5 off-wing vs strong          off-wing  goalies 184  SOG  107173  save% 0.9172 [0.9153, 0.9193]  goals/xG 1.055 [1.029, 1.079]
+  A5 5v5 off-wing vs strong          strong    goalies 185  SOG  181650  save% 0.9422 [0.9407, 0.9437]  goals/xG 0.949 [0.927, 0.973]
+                                     off-wing - strong: save% -0.0250 [-0.0271, -0.0226]  goals/xG +0.106 [+0.073, +0.136]
+
+== PART B (derive seasons 2017-18..2022-23): is a goalie's split a lasting skill? ==
+  side split (glove - blocker), 1000+ SOG: 197 goalie-seasons (76 goalies), mean SOG in split 1173, mean D -0.0029
+    spread: sd observed 0.0167 vs chance (permutation) 0.0156 (analytic 0.0156); p(chance >= observed) 0.057
+    true-talent var 3.64e-05 (analytic 3.58e-05, goalie-bootstrap 95% [-2.08e-05, 9.02e-05]) -> sd true 0.0060; shots for signal = noise 7461 (lower bound 3012)
+    year to year: 102 pairs, r +0.020, chance 95% [-0.205, +0.197], p 0.405
+    split half (odd/even games): r +0.120 (full-season reliability +0.214), chance 95% [-0.147, +0.133], p 0.043
+  side split (glove - blocker), 500+ SOG: 362 goalie-seasons (110 goalies), mean SOG in split 914, mean D -0.0014
+    spread: sd observed 0.0186 vs chance (permutation) 0.0188 (analytic 0.0186); p(chance >= observed) 0.575
+    true-talent var -6.15e-06 (analytic -1.61e-06, goalie-bootstrap 95% [-4.51e-05, 4.00e-05]) -> sd true 0.0000; shots for signal = noise inf (lower bound 6813)
+    year to year: 233 pairs, r +0.033, chance 95% [-0.131, +0.132], p 0.312
+    split half (odd/even games): r -0.009 (full-season reliability -0.019), chance 95% [-0.102, +0.103], p 0.546
+  hand split (same - opposite), 1000+ SOG: 197 goalie-seasons (76 goalies), mean SOG in split 1430, mean D +0.0017
+    spread: sd observed 0.0163 vs chance (permutation) 0.0157 (analytic 0.0156); p(chance >= observed) 0.222
+    true-talent var 1.98e-05 (analytic 2.19e-05, goalie-bootstrap 95% [-3.05e-05, 8.09e-05]) -> sd true 0.0045; shots for signal = noise 16806 (lower bound 4117)
+    year to year: 102 pairs, r +0.253, chance 95% [-0.197, +0.202], p 0.008
+    split half (odd/even games): r +0.065 (full-season reliability +0.122), chance 95% [-0.138, +0.144], p 0.195
+  hand split (same - opposite), 500+ SOG: 362 goalie-seasons (110 goalies), mean SOG in split 1114, mean D +0.0012
+    spread: sd observed 0.0195 vs chance (permutation) 0.0189 (analytic 0.0187); p(chance >= observed) 0.194
+    true-talent var 2.42e-05 (analytic 3.21e-05, goalie-bootstrap 95% [-2.59e-05, 9.07e-05]) -> sd true 0.0049; shots for signal = noise 13843 (lower bound 3689)
+    year to year: 233 pairs, r +0.102, chance 95% [-0.122, +0.124], p 0.057
+    split half (odd/even games): r +0.054 (full-season reliability +0.103), chance 95% [-0.117, +0.117], p 0.171
+  reference overall GSAx/SOG, 1000+ SOG: 197 goalie-seasons, sd observed 0.0098, luck 0.0077, sd true 0.0062, shots for signal = noise 2098; year to year r +0.124 (102 pairs)
+
+--derive-only: stopping before any test-season outcome is read.

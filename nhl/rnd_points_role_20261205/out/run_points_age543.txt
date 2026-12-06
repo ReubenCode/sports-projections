@@ -1,0 +1,122 @@
+== 0. Data checks ==
+  2010: skaters 891, stats-API matched 1.0000, gp equal 1.0000, assists = prim+sec 1.0000, |toi csv - api| > 1 min/gp 0, teams 30, team-abbr unmatched []
+  2011: skaters 894, stats-API matched 1.0000, gp equal 1.0000, assists = prim+sec 1.0000, |toi csv - api| > 1 min/gp 0, teams 30, team-abbr unmatched []
+  2012: skaters 839, stats-API matched 1.0000, gp equal 1.0000, assists = prim+sec 1.0000, |toi csv - api| > 1 min/gp 0, teams 30, team-abbr unmatched []
+  2013: skaters 886, stats-API matched 1.0000, gp equal 1.0000, assists = prim+sec 1.0000, |toi csv - api| > 1 min/gp 0, teams 30, team-abbr unmatched []
+  2014: skaters 882, stats-API matched 1.0000, gp equal 1.0000, assists = prim+sec 1.0000, |toi csv - api| > 1 min/gp 0, teams 30, team-abbr unmatched []
+  2015: skaters 898, stats-API matched 1.0000, gp equal 1.0000, assists = prim+sec 1.0000, |toi csv - api| > 1 min/gp 0, teams 30, team-abbr unmatched []
+  2016: skaters 888, stats-API matched 1.0000, gp equal 1.0000, assists = prim+sec 1.0000, |toi csv - api| > 1 min/gp 0, teams 30, team-abbr unmatched []
+  2017: skaters 890, stats-API matched 1.0000, gp equal 1.0000, assists = prim+sec 1.0000, |toi csv - api| > 1 min/gp 0, teams 31, team-abbr unmatched []
+  2018: skaters 906, stats-API matched 1.0000, gp equal 1.0000, assists = prim+sec 1.0000, |toi csv - api| > 1 min/gp 0, teams 31, team-abbr unmatched []
+  2019: skaters 883, stats-API matched 1.0000, gp equal 1.0000, assists = prim+sec 1.0000, |toi csv - api| > 1 min/gp 0, teams 31, team-abbr unmatched []
+  2020: skaters 913, stats-API matched 1.0000, gp equal 1.0000, assists = prim+sec 1.0000, |toi csv - api| > 1 min/gp 0, teams 31, team-abbr unmatched []
+  2021: skaters 1004, stats-API matched 1.0000, gp equal 1.0000, assists = prim+sec 1.0000, |toi csv - api| > 1 min/gp 0, teams 32, team-abbr unmatched []
+  2022: skaters 951, stats-API matched 1.0000, gp equal 1.0000, assists = prim+sec 1.0000, |toi csv - api| > 1 min/gp 0, teams 32, team-abbr unmatched []
+  2023: skaters 924, stats-API matched 1.0000, gp equal 1.0000, assists = prim+sec 1.0000, |toi csv - api| > 1 min/gp 0, teams 32, team-abbr unmatched []
+  2024: skaters 920, stats-API matched 1.0000, gp equal 1.0000, assists = prim+sec 1.0000, |toi csv - api| > 1 min/gp 0, teams 32, team-abbr unmatched []
+  2025: skaters 940, stats-API matched 1.0000, gp equal 1.0000, assists = prim+sec 1.0000, |toi csv - api| > 1 min/gp 0, teams 32, team-abbr unmatched []
+  TOI projection recomputed vs season study: max |diff| 3.55e-15
+
+  reproduction on the pooled test (published: Marcel points 0.1440, S 0.1421, G goals 0.0724):
+    base_points  n 2351  RMSE 0.1440
+    COMB_points  n 2351  RMSE 0.1421
+    COMB_goals   n 2351  RMSE 0.0724
+    base_goals   n 2351  RMSE 0.0753
+
+== 1. Derive tuning ==
+  R K (min): {'F': {'K': 1000}, 'D': {'K': 1200}}
+  A0 assists K: {'F': {'K': 1500}, 'D': {'K': 2100}}; A assists Kgf/Kp/Ks: {'F': {'Kgf': 750, 'Kp': 190, 'Ks': 350}, 'D': {'Kgf': 750, 'Kp': 70, 'Ks': 480}}
+  derive assists RMSE 2013-22: A0-style 0.10236, A 0.10131
+  C PP TOI/game weights (5, 4, 3): derive RMSE 0.6175 min, K {'F': 25, 'D': 10}
+  C PP TOI/game weights (6, 3, 1): derive RMSE 0.5945 min, K {'F': 25, 'D': 15}
+  C PP TOI/game weights (3, 1, 0): derive RMSE 0.5874 min, K {'F': 10, 'D': 10}
+  C PP TOI chosen: weights 310, K {'F': {'Kpt': 10}, 'D': {'Kpt': 10}}; derive RMSE 0.5874 (5/4/3 unregressed 0.6277)
+  tq_new: missing 0.0000, mean 1.002, sd 0.078
+  tq_old: missing 0.0000, mean 1.005, sd 0.066
+  tq_new_prev: missing 0.0047, mean 1.004, sd 0.078
+  rel_hist: missing 0.0000, mean 0.998, sd 0.092
+  B ratio TQ_new/TQ_old: sd 0.078, 5-95% 0.874..1.126; changed team 0.203 of rows
+
+  Derive-season points RMSE (what tuning saw):
+method   years    rmse  marcel       R       S                                                                                                                                    params   vs_M_%   vs_R_%
+     R 2013-22 0.14239 0.14725 0.14239 0.14075                                                                                                      {"F": {"K": 1000}, "D": {"K": 1200}} -3.29939  0.00000
+     R 2020-22 0.15506 0.15828 0.15506 0.15332                                                                                                      {"F": {"K": 1000}, "D": {"K": 1200}} -2.03149  0.00000
+    A0 2020-22 0.15472 0.15828 0.15506 0.15332                                                                                                      {"F": {"K": 1500}, "D": {"K": 2100}} -2.24902 -0.22203
+     A 2020-22 0.15397 0.15828 0.15506 0.15332                                                         {"F": {"Kgf": 750, "Kp": 190, "Ks": 350}, "D": {"Kgf": 750, "Kp": 70, "Ks": 480}} -2.71792 -0.70066
+     B 2013-22 0.14239 0.14725 0.14239 0.14075                                                                                                  {"F": {"beta": 0.0}, "D": {"beta": 0.0}} -3.29939  0.00000
+     B 2020-22 0.15506 0.15828 0.15506 0.15332                                                                                                  {"F": {"beta": 0.0}, "D": {"beta": 0.0}} -2.03149  0.00000
+     C 2013-22 0.14146 0.14725 0.14239 0.14075 {"pptoi": {"W": "310", "K": {"F": {"Kpt": 10}, "D": {"Kpt": 10}}}, "rates": {"F": {"K1": 1300, "K2": 125}, "D": {"K1": 1900, "K2": 375}}} -3.93385 -0.65610
+     C 2020-22 0.15438 0.15828 0.15506 0.15332 {"pptoi": {"W": "310", "K": {"F": {"Kpt": 10}, "D": {"Kpt": 10}}}, "rates": {"F": {"K1": 1300, "K2": 125}, "D": {"K1": 1900, "K2": 375}}} -2.46360 -0.44107
+     D 2013-22 0.14238 0.14725 0.14239 0.14075                                                                          {"F": {"rho": 0.0, "beta": 0.0}, "D": {"rho": 0.8, "beta": 0.1}} -3.30327 -0.00401
+     D 2020-22 0.15505 0.15828 0.15506 0.15332                                                                          {"F": {"rho": 0.0, "beta": 0.0}, "D": {"rho": 0.8, "beta": 0.1}} -2.04011 -0.00880
+B_sens 2013-22 0.14239 0.14725 0.14239 0.14075                                                                                                  {"F": {"beta": 0.0}, "D": {"beta": 0.0}} -3.29939  0.00000
+B_sens 2020-22 0.15506 0.15828 0.15506 0.15332                                                                                                  {"F": {"beta": 0.0}, "D": {"beta": 0.0}} -2.03149  0.00000
+D_sens 2013-22 0.14239 0.14725 0.14239 0.14075                                                                          {"F": {"rho": 0.0, "beta": 0.0}, "D": {"rho": 0.0, "beta": 0.0}} -3.29939  0.00000
+D_sens 2020-22 0.15506 0.15828 0.15506 0.15332                                                                          {"F": {"rho": 0.0, "beta": 0.0}, "D": {"rho": 0.0, "beta": 0.0}} -2.03149  0.00000
+
+== 2. Combined: base by 2020-22 derive RMSE {'R': 0.1550600844586299, 'C': 0.15437616738094953, 'A': 0.15397363812791912} -> A; multipliers that lowered 2013-22 derive RMSE vs R: ['D']
+  combined = A x D; params {'F': {'rho': 1.0, 'bD': 0.2}, 'D': {'rho': 1.0, 'bD': 0.1}}; derive RMSE 0.15383
+
+== 3. Test 2023-24..2025-26 (points/game) ==
+season    2023-24  2024-25  2025-26  pooled
+method                                     
+M          0.1454   0.1418   0.1449  0.1440
+S          0.1422   0.1355   0.1485  0.1421
+R          0.1421   0.1362   0.1452  0.1412
+A0         0.1413   0.1365   0.1440  0.1406
+A          0.1417   0.1353   0.1436  0.1402
+B          0.1421   0.1362   0.1452  0.1412
+C          0.1418   0.1361   0.1445  0.1408
+D          0.1421   0.1363   0.1452  0.1412
+COMBINED   0.1426   0.1359   0.1440  0.1408
+B_sens     0.1421   0.1362   0.1452  0.1412
+D_sens     0.1421   0.1362   0.1452  0.1412
+
+  pooled, All:
+  method    n    MAE   RMSE    bias      r  RMSE_bias_removed
+       M 2351 0.1120 0.1440  0.0149 0.8705             0.1433
+       S 2351 0.1083 0.1421 -0.0033 0.8732             0.1421
+       R 2351 0.1092 0.1412 -0.0003 0.8755             0.1412
+      A0 2351 0.1092 0.1406  0.0080 0.8782             0.1404
+       A 2351 0.1086 0.1402  0.0085 0.8789             0.1399
+       B 2351 0.1092 0.1412 -0.0003 0.8755             0.1412
+       C 2351 0.1090 0.1408  0.0009 0.8765             0.1408
+       D 2351 0.1092 0.1412 -0.0003 0.8755             0.1412
+COMBINED 2351 0.1092 0.1408  0.0084 0.8775             0.1406
+  B_sens 2351 0.1092 0.1412 -0.0003 0.8755             0.1412
+  D_sens 2351 0.1092 0.1412 -0.0003 0.8755             0.1412
+  bias-removed RMSE change vs Marcel (bias-removed): M +0.00%, S -0.83%, R -1.47%, A0 -2.01%, A -2.33%, B -1.47%, C -1.72%, D -1.44%, COMBINED -1.87%, B_sens -1.47%, D_sens -1.47%
+
+  Verdicts (% RMSE change, player-bootstrap 95% CI; seasons = 2023-24 / 2024-25 / 2025-26):
+  All S         vs M -1.33% [-3.62, +1.15] (-2.2 / -4.4 / +2.5) | vs R +0.68% [-0.84, +2.70] (+0.1 / -0.5 / +2.3)  FAIL (season study, known)
+  All R         vs M -2.00% [-3.50, -0.58] (-2.3 / -4.0 / +0.2) | vs S -0.68% [-2.63, +0.85]  beats Marcel (reference, test-informed)
+  All A0        vs M -2.38% [-3.86, -0.94] (-2.8 / -3.7 / -0.6) | vs R -0.39% [-0.92, +0.16] (-0.5 / +0.3 / -0.8) | vs S -1.06% [-3.04, +0.61]  beats Marcel only through R
+  All A         vs M -2.67% [-4.18, -1.19] (-2.6 / -4.6 / -0.9) | vs R -0.69% [-1.32, -0.05] (-0.3 / -0.6 / -1.1) | vs S -1.36% [-3.34, +0.36]  PASS
+  All B         vs M -2.00% [-3.50, -0.58] (-2.3 / -4.0 / +0.2) | vs R +0.00% [+0.00, +0.00] (+0.0 / +0.0 / +0.0) | vs S -0.68% [-2.63, +0.85]  beats Marcel only through R
+  All C         vs M -2.25% [-3.81, -0.76] (-2.5 / -4.0 / -0.3) | vs R -0.25% [-0.55, +0.03] (-0.2 / -0.1 / -0.5) | vs S -0.93% [-2.79, +0.54]  beats Marcel only through R
+  All D         vs M -1.97% [-3.47, -0.53] (-2.3 / -3.9 / +0.2) | vs R +0.03% [-0.02, +0.08] (-0.0 / +0.1 / +0.0) | vs S -0.65% [-2.63, +0.88]  beats Marcel only through R
+  All COMBINED  vs M -2.23% [-3.79, -0.77] (-2.0 / -4.2 / -0.6) | vs R -0.23% [-0.95, +0.44] (+0.3 / -0.2 / -0.8) | vs S -0.91% [-2.93, +0.86]  beats Marcel only through R
+  All B_sens    vs M -2.00% [-3.50, -0.58] (-2.3 / -4.0 / +0.2) | vs R +0.00% [+0.00, +0.00] (+0.0 / +0.0 / +0.0) | vs S -0.68% [-2.63, +0.85]  beats Marcel only through R
+  All D_sens    vs M -2.00% [-3.50, -0.58] (-2.3 / -4.0 / +0.2) | vs R +0.00% [+0.00, +0.00] (+0.0 / +0.0 / +0.0) | vs S -0.68% [-2.63, +0.85]  beats Marcel only through R
+  F   S         vs M -1.46% [-4.25, +1.84] (-2.8 / -5.3 / +3.8) | vs R +0.68% [-1.24, +3.26] (-0.1 / -1.2 / +3.1)
+  F   R         vs M -2.12% [-3.97, -0.30] (-2.7 / -4.2 / +0.6) | vs S -0.67% [-3.16, +1.26]
+  F   A0        vs M -2.52% [-4.30, -0.71] (-3.1 / -3.9 / -0.5) | vs R -0.41% [-1.04, +0.24] (-0.4 / +0.3 / -1.1) | vs S -1.08% [-3.60, +1.03]
+  F   A         vs M -2.65% [-4.47, -0.80] (-2.6 / -4.6 / -0.7) | vs R -0.55% [-1.30, +0.22] (+0.1 / -0.4 / -1.3) | vs S -1.21% [-3.88, +0.95]
+  F   B         vs M -2.12% [-3.97, -0.30] (-2.7 / -4.2 / +0.6) | vs R +0.00% [+0.00, +0.00] (+0.0 / +0.0 / +0.0) | vs S -0.67% [-3.16, +1.26]
+  F   C         vs M -2.48% [-4.43, -0.58] (-3.1 / -4.5 / +0.1) | vs R -0.37% [-0.65, -0.08] (-0.4 / -0.2 / -0.5) | vs S -1.04% [-3.48, +0.81]
+  F   D         vs M -2.12% [-3.97, -0.30] (-2.7 / -4.2 / +0.6) | vs R +0.00% [+0.00, +0.00] (+0.0 / +0.0 / +0.0) | vs S -0.67% [-3.16, +1.26]
+  F   COMBINED  vs M -2.10% [-3.93, -0.28] (-1.8 / -4.2 / -0.3) | vs R +0.02% [-0.81, +0.86] (+0.9 / +0.1 / -1.0) | vs S -0.65% [-3.32, +1.58]
+  F   B_sens    vs M -2.12% [-3.97, -0.30] (-2.7 / -4.2 / +0.6) | vs R +0.00% [+0.00, +0.00] (+0.0 / +0.0 / +0.0) | vs S -0.67% [-3.16, +1.26]
+  F   D_sens    vs M -2.12% [-3.97, -0.30] (-2.7 / -4.2 / +0.6) | vs R +0.00% [+0.00, +0.00] (+0.0 / +0.0 / +0.0) | vs S -0.67% [-3.16, +1.26]
+  D   S         vs M -0.91% [-3.71, +1.94] (-0.2 / -1.1 / -1.4) | vs R +0.69% [-1.02, +2.51] (+0.8 / +2.0 / -0.4)
+  D   R         vs M -1.59% [-3.45, +0.20] (-0.9 / -3.1 / -1.0) | vs S -0.69% [-2.45, +1.03]
+  D   A0        vs M -1.92% [-4.11, +0.14] (-1.9 / -3.1 / -1.0) | vs R -0.34% [-1.35, +0.67] (-1.0 / -0.0 / -0.0) | vs S -1.03% [-2.84, +0.76]
+  D   A         vs M -2.74% [-5.08, -0.63] (-2.6 / -4.6 / -1.4) | vs R -1.17% [-2.51, +0.08] (-1.6 / -1.6 / -0.4) | vs S -1.85% [-3.84, +0.20]
+  D   B         vs M -1.59% [-3.45, +0.20] (-0.9 / -3.1 / -1.0) | vs R +0.00% [+0.00, +0.00] (+0.0 / +0.0 / +0.0) | vs S -0.69% [-2.45, +1.03]
+  D   C         vs M -1.48% [-3.63, +0.69] (-0.5 / -2.4 / -1.6) | vs R +0.12% [-0.69, +1.01] (+0.5 / +0.6 / -0.6) | vs S -0.57% [-2.13, +1.06]
+  D   D         vs M -1.47% [-3.38, +0.31] (-0.9 / -2.7 / -1.0) | vs R +0.12% [-0.10, +0.35] (-0.0 / +0.4 / +0.0) | vs S -0.57% [-2.37, +1.19]
+  D   COMBINED  vs M -2.63% [-5.00, -0.55] (-2.6 / -4.2 / -1.4) | vs R -1.06% [-2.43, +0.24] (-1.7 / -1.2 / -0.4) | vs S -1.74% [-3.80, +0.37]
+  D   B_sens    vs M -1.59% [-3.45, +0.20] (-0.9 / -3.1 / -1.0) | vs R +0.00% [+0.00, +0.00] (+0.0 / +0.0 / +0.0) | vs S -0.69% [-2.45, +1.03]
+  D   D_sens    vs M -1.59% [-3.45, +0.20] (-0.9 / -3.1 / -1.0) | vs R +0.00% [+0.00, +0.00] (+0.0 / +0.0 / +0.0) | vs S -0.69% [-2.45, +1.03]
+  test assists/game RMSE A_assists: 0.1003
+  test assists/game RMSE A0_assists: 0.1015

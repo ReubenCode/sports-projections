@@ -1,0 +1,50 @@
+
+Junior Caminero (age 23 in 2027; MLB PA 2024-26: [177, 653, 702]; MiLB PA 2024-26: AAA [236, 0, 0] AA [0, 0, 0]; Savant xwOBA-wOBA gap 5/4/3: -0.011)
+   marcel           wOBA 0.365  OBP 0.345  HR/600 35.2  K% 20.1  BB% 9.2
+   a_statcast       wOBA 0.359  OBP 0.342  HR/600 35.2  K% 20.1  BB% 9.2
+   b_compK          wOBA 0.365  OBP 0.344  HR/600 35.2  K% 19.8  BB% 8.9
+   c_era            wOBA 0.364  OBP 0.346  HR/600 34.9  K% 20.1  BB% 9.4
+   d_aging          wOBA 0.351  OBP 0.334  HR/600 33.2  K% 18.9  BB% 8.8
+   e_milb           wOBA 0.359  OBP 0.340  HR/600 34.2  K% 20.6  BB% 8.8
+   combined         wOBA 0.344  OBP 0.328  HR/600 32.3  K% 19.2  BB% 8.3
+   combined_greedy  wOBA 0.343  OBP 0.328  HR/600 32.3  K% 19.4  BB% 8.4
+
+Yandy Díaz (age 35 in 2027; MLB PA 2024-26: [621, 651, 686]; MiLB PA 2024-26: AAA [0, 0, 0] AA [0, 0, 0]; Savant xwOBA-wOBA gap 5/4/3: -0.003)
+   marcel           wOBA 0.337  OBP 0.345  HR/600 18.7  K% 15.2  BB% 8.2
+   a_statcast       wOBA 0.335  OBP 0.339  HR/600 18.7  K% 15.2  BB% 8.2
+   b_compK          wOBA 0.337  OBP 0.344  HR/600 18.7  K% 14.5  BB% 8.1
+   c_era            wOBA 0.338  OBP 0.347  HR/600 18.6  K% 15.1  BB% 8.5
+   d_aging          wOBA 0.328  OBP 0.339  HR/600 17.0  K% 15.7  BB% 8.2
+   e_milb           wOBA 0.337  OBP 0.345  HR/600 18.7  K% 15.2  BB% 8.2
+   combined         wOBA 0.326  OBP 0.337  HR/600 17.0  K% 15.4  BB% 8.1
+   combined_greedy  wOBA 0.327  OBP 0.337  HR/600 17.0  K% 15.7  BB% 8.2
+
+Jonathan Aranda (age 29 in 2027; MLB PA 2024-26: [143, 422, 668]; MiLB PA 2024-26: AAA [144, 0, 0] AA [0, 0, 0]; Savant xwOBA-wOBA gap 5/4/3: +0.000)
+   marcel           wOBA 0.346  OBP 0.356  HR/600 19.9  K% 24.1  BB% 9.8
+   a_statcast       wOBA 0.346  OBP 0.347  HR/600 19.9  K% 24.1  BB% 9.8
+   b_compK          wOBA 0.345  OBP 0.356  HR/600 19.9  K% 24.4  BB% 9.7
+   c_era            wOBA 0.346  OBP 0.358  HR/600 19.8  K% 24.1  BB% 10.0
+   d_aging          wOBA 0.342  OBP 0.353  HR/600 19.4  K% 24.1  BB% 9.8
+   e_milb           wOBA 0.341  OBP 0.352  HR/600 19.9  K% 25.0  BB% 9.8
+   combined         wOBA 0.333  OBP 0.345  HR/600 19.1  K% 25.0  BB% 9.8
+   combined_greedy  wOBA 0.333  OBP 0.343  HR/600 19.1  K% 25.0  BB% 9.8
+
+Chandler Simpson (age 26 in 2027; MLB PA 2024-26: [0, 441, 612]; MiLB PA 2024-26: AAA [0, 156, 0] AA [358, 0, 0]; Savant xwOBA-wOBA gap 5/4/3: -0.026)
+   marcel           wOBA 0.308  OBP 0.334  HR/600 3.7  K% 11.5  BB% 5.3
+   a_statcast       wOBA 0.294  OBP 0.319  HR/600 3.7  K% 11.5  BB% 5.3
+   b_compK          wOBA 0.311  OBP 0.336  HR/600 3.7  K% 9.5  BB% 5.2
+   c_era            wOBA 0.308  OBP 0.334  HR/600 3.7  K% 11.4  BB% 5.4
+   d_aging          wOBA 0.299  OBP 0.324  HR/600 3.7  K% 11.2  BB% 5.2
+   e_milb           wOBA 0.310  OBP 0.338  HR/600 3.1  K% 11.2  BB% 5.3
+   combined         wOBA 0.299  OBP 0.328  HR/600 3.1  K% 10.3  BB% 5.1
+   combined_greedy  wOBA 0.290  OBP 0.321  HR/600 3.1  K% 10.8  BB% 5.2
+
+Victor Mesa Jr. (age 25 in 2027; MLB PA 2024-26: [0, 38, 262]; MiLB PA 2024-26: AAA [355, 171, 101] AA [0, 0, 0]; Savant xwOBA-wOBA gap 5/4/3: -0.019)
+   marcel           wOBA 0.338  OBP 0.329  HR/600 25.5  K% 21.2  BB% 9.3
+   a_statcast       wOBA 0.330  OBP 0.327  HR/600 25.5  K% 21.2  BB% 9.3
+   b_compK          wOBA 0.340  OBP 0.332  HR/600 25.5  K% 20.4  BB% 9.4
+   c_era            wOBA 0.338  OBP 0.330  HR/600 25.5  K% 21.2  BB% 9.3
+   d_aging          wOBA 0.329  OBP 0.319  HR/600 25.2  K% 20.5  BB% 9.1
+   e_milb           wOBA 0.317  OBP 0.311  HR/600 21.5  K% 22.9  BB% 8.0
+   combined         wOBA 0.306  OBP 0.301  HR/600 21.4  K% 21.8  BB% 7.9
+   combined_greedy  wOBA 0.303  OBP 0.299  HR/600 21.4  K% 21.9  BB% 7.9

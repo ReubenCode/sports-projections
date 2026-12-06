@@ -1,0 +1,121 @@
+league save % by season: {2010: 0.9129, 2011: 0.9135, 2012: 0.9119, 2013: 0.9138, 2014: 0.9146, 2015: 0.9149, 2016: 0.9135, 2017: 0.9122, 2018: 0.9099, 2019: 0.9096, 2020: 0.9079, 2021: 0.907, 2022: 0.9044, 2023: 0.9035, 2024: 0.9001, 2025: 0.8958}
+xGA season scale (league GA / league xGA): {2017: 0.987, 2018: 1.019, 2019: 1.022, 2020: 1.026, 2021: 1.004, 2022: 0.963, 2023: 0.962, 2024: 0.958, 2025: 0.91, 2026: 0.941}
+goalies without a birth date: 0
+
+== signal vs noise (goalie-seasons 2010-11..2022-23) ==
+  500+ shots: n 730, sd observed 0.0110, sd luck 0.0091, sd true talent 0.0062  ->  K (signal = noise) 2125 shots
+  1000+ shots: n 408, sd observed 0.0093, sd luck 0.0076, sd true talent 0.0055  ->  K (signal = noise) 2696 shots
+  year to year, 1,000+ shots both seasons: 253 pairs, r raw save % 0.268, r vs league 0.199; persistent sd 0.0039 -> K_cov 5327
+
+== goalie aging curve (delta method, pairs <= 2022-23, 300+ shots both) ==
+         d           H  pairs     d_s       C
+a                                            
+21 -0.0044   2270.5244    3.0 -0.0069  0.0000
+22 -0.0078   5531.6381    8.0 -0.0049 -0.0049
+23 -0.0042  20901.2247   23.0 -0.0004 -0.0053
+24  0.0032  33534.4318   33.0  0.0000 -0.0053
+25 -0.0004  39678.6742   42.0  0.0012 -0.0041
+26  0.0011  64688.4313   60.0 -0.0012 -0.0052
+27 -0.0036  74500.3145   67.0 -0.0015 -0.0068
+28 -0.0019  58312.1676   51.0 -0.0020 -0.0088
+29 -0.0004  63561.0195   56.0 -0.0016 -0.0104
+30 -0.0029  54310.7611   45.0 -0.0020 -0.0125
+31 -0.0031  54063.7234   49.0 -0.0019 -0.0144
+32  0.0003  51326.4868   48.0 -0.0021 -0.0165
+33 -0.0039  41268.0480   38.0 -0.0020 -0.0185
+34 -0.0030  32773.3632   30.0 -0.0030 -0.0214
+35 -0.0015  27974.9124   26.0 -0.0030 -0.0245
+36 -0.0053  18127.7225   18.0 -0.0038 -0.0283
+37 -0.0064  14791.2482   13.0 -0.0042 -0.0324
+38 -0.0013  19118.9794   20.0 -0.0036 -0.0360
+
+== derive (targets 2013-14..2022-23, 753 goalie-seasons) ==
+  baseline Marcel: K 22400 weighted = 4480 last-season-equivalent shots, RMSE 0.01169
+  a  signal-vs-noise K 2100 shots -> 10500 weighted: RMSE 0.01174  (as written, K 2100 weighted (unit error): 0.01222)
+  b  era trend: phi 1.25, K 19200, RMSE 0.01162
+  d  aging: lambda 0.5, K 15900, RMSE 0.01153
+  c  shot quality (targets 2020-21..2022-23, 245 goalie-seasons): K_g 20200, K_q 8000, RMSE 0.01327  | baseline there: K 22400 -> 0.01329; re-tuned K 17400 -> 0.01328
+  reference league avg: RMSE 0.01190
+  reference last season: RMSE 0.01792
+  reference career: RMSE 0.01554
+  enters the combined model: {'a': False, 'b': True, 'c': True, 'd': True}
+  combined: ('sq', 12800.0, 8000), phi 1.25, lambda 0.5, derive RMSE 0.01296
+
+  K_in (talent spread around Marcel, derive, 1,000+ shots, n 320): sd talent 0.0051 -> K_in 3184 shots
+
+== TEST 2023-24..2025-26: 246 goalie-seasons, 215538 shots against ==
+        method group   n  shots     MAE    RMSE  RMSE_nobias     bias       r   floor  reducible_removed_vs_Marcel
+        Marcel   All 246 215538 0.00970 0.01308      0.01264  0.00337 0.33013 0.01014                      0.00000
+        Marcel 1000+ 104 144157 0.00772 0.00991      0.00974  0.00182 0.35243 0.00806                      0.00000
+        a K_sn   All 246 215538 0.00988 0.01321      0.01270  0.00366 0.31203 0.01014                     -0.05191
+        a K_sn 1000+ 104 144157 0.00801 0.01021      0.00992  0.00240 0.32765 0.00806                     -0.18566
+  a as written   All 246 215538 0.01064 0.01390      0.01333  0.00391 0.27819 0.01014                     -0.32353
+  a as written 1000+ 104 144157 0.00903 0.01127      0.01082  0.00317 0.28902 0.00806                     -0.87266
+   b era trend   All 246 215538 0.00941 0.01266      0.01261  0.00110 0.33103 0.01014                      0.15863
+   b era trend 1000+ 104 144157 0.00766 0.00974      0.00973 -0.00039 0.35363 0.00806                      0.09797
+c shot quality   All 246 215538 0.00974 0.01308      0.01262  0.00346 0.32927 0.01014                     -0.00154
+c shot quality 1000+ 104 144157 0.00776 0.00991      0.00971  0.00200 0.36009 0.00806                     -0.00334
+       d aging   All 246 215538 0.00954 0.01290      0.01271  0.00217 0.30484 0.01014                      0.06917
+       d aging 1000+ 104 144157 0.00771 0.00991      0.00988  0.00080 0.32225 0.00806                     -0.00361
+      Combined   All 246 215538 0.00955 0.01271      0.01270 -0.00007 0.30972 0.01014                      0.14127
+      Combined 1000+ 104 144157 0.00793 0.00998      0.00989 -0.00133 0.33217 0.00806                     -0.04428
+    league avg   All 246 215538 0.00987 0.01327      0.01302  0.00257 0.24560 0.01014                     -0.07509
+    league avg 1000+ 104 144157 0.00794 0.01008      0.01008  0.00037 0.26384 0.00806                     -0.10774
+   last season   All 246 215538 0.01472 0.02000      0.01970  0.00349 0.13263 0.01014                     -3.36013
+   last season 1000+ 104 144157 0.01218 0.01554      0.01521  0.00321 0.12749 0.00806                     -4.32177
+        career   All 246 215538 0.01285 0.01789      0.01643  0.00709 0.18493 0.01014                     -2.18809
+        career 1000+ 104 144157 0.01072 0.01365      0.01195  0.00660 0.21863 0.00806                     -2.65667
+
+  per test season, RMSE (All):
+ season  n   floor  Marcel  a K_sn  a as written  b era trend  c shot quality  d aging  Combined  league avg  last season  career
+   2023 83 0.00971 0.01114 0.01131        0.0123      0.01110         0.01118  0.01124   0.01146     0.01145      0.01859 0.01585
+   2024 80 0.01014 0.01383 0.01386        0.0142      0.01339         0.01384  0.01372   0.01349     0.01417      0.01907 0.01746
+   2025 83 0.01061 0.01425 0.01445        0.0152      0.01350         0.01421  0.01374   0.01319     0.01419      0.02231 0.02032
+
+  verdicts vs Marcel (RMSE change, goalie bootstrap 95% CI, by season 23-24/24-25/25-26):
+  a K_sn          +1.03% [-0.18%, +2.23%]  +1.50% / +0.26% / +1.44%  FAIL (worse or tied)
+  a as written    +6.25% [+2.38%, +10.22%]  +10.38% / +2.73% / +6.69%  FAIL (worse or tied)
+  b era trend     -3.21% [-5.00%, -1.40%]  -0.37% / -3.18% / -5.24%  PASS
+  c shot quality  +0.03% [-0.72%, +0.78%]  +0.33% / +0.13% / -0.27%  FAIL (worse or tied)
+  d aging         -1.39% [-2.60%, -0.14%]  +0.91% / -0.79% / -3.57%  PASS
+  Combined        -2.86% [-5.73%, +0.24%]  +2.86% / -2.43% / -7.39%  FAIL (no clear gain)
+  league avg      +1.49% [-0.69%, +3.80%]  +2.73% / +2.51% / -0.38%  reference
+  last season     +52.94% [+37.54%, +70.13%]  +66.85% / +37.94% / +56.64%  reference
+  career          +36.82% [+24.72%, +50.64%]  +42.21% / +26.27% / +42.67%  reference
+
+  test seasons, 1,000+ shots both years (76 goalies): r(last season, this season) 0.222; r(Marcel, this season) 0.450
+
+== empirical check of K_in: split each 1,000+ SOG goalie-season at 486 SOG (play-by-play) ==
+  2017-18..2022-23: 192 goalie-seasons, rest-of-season shots 178853
+    preseason Marcel (last season level)       RMSE 0.01190
+    preseason dev on league-so-far level       RMSE 0.01216
+    blend K_in 3184                            RMSE 0.01198
+    start only (raw)                           RMSE 0.01625
+    blend RMSE by K: 0: 0.01625, 250: 0.01369, 500: 0.01277, 1000: 0.01219, 1500: 0.01203, 2000: 0.01198, 3000: 0.01198, 4000: 0.01199, 6000: 0.01202, 8000: 0.01205, 12000: 0.01208, 20000: 0.01211, inf: 0.01216
+  2023-24..2025-26: 104 goalie-seasons, rest-of-season shots 91990
+    preseason Marcel (last season level)       RMSE 0.01246
+    preseason dev on league-so-far level       RMSE 0.01193
+    blend K_in 3184                            RMSE 0.01177
+    start only (raw)                           RMSE 0.01595
+    blend RMSE by K: 0: 0.01595, 250: 0.01346, 500: 0.01257, 1000: 0.01199, 1500: 0.01184, 2000: 0.01179, 3000: 0.01177, 4000: 0.01178, 6000: 0.01181, 8000: 0.01183, 12000: 0.01186, 20000: 0.01189, inf: 0.01193
+
+== Lightning 2026-27 view (first read of 2026-27 data) ==
+  2026-27 league save % so far: 0.8916 (25130 shots); 2025-26 0.8958
+
+  Andrei Vasilevskiy (age 32.5), 2026-27: 486 shots, save % 0.9012 (+0.0097 vs league so far)
+    history: 2014-15 415 sh 0.9181 (+0.0034); 2015-16 646 sh 0.9102 (-0.0046); 2016-17 1480 sh 0.9169 (+0.0034); 2017-18 2075 sh 0.9195 (+0.0073); 2018-19 1713 sh 0.9253 (+0.0154); 2019-20 1605 sh 0.9171 (+0.0076); 2020-21 1237 sh 0.9248 (+0.0169); 2021-22 1868 sh 0.9165 (+0.0095); 2022-23 1875 sh 0.9152 (+0.0108); 2023-24 1477 sh 0.8998 (-0.0037); 2024-25 1716 sh 0.9213 (+0.0212); 2025-26 1483 sh 0.9123 (+0.0165)
+    preseason projection: Marcel 0.9020 (dev +0.0061 on 2025-26 level 0.8958); used dev +0.0061
+    luck sd at 486 shots: 0.0141; start vs projection: +0.0036 = +0.25 sd
+    share of the gap to believe n/(K_in+n) = 486/(3184+486) = 13.2%
+    rest-of-season true save % estimate: 0.8982 (dev +0.0066 on the 2026-27 level 0.8916); talent sd 0.0051
+    80% range for his save % over the next 1,000 shots: 0.8842 - 0.9121 (luck alone +/-0.0123)
+    play-by-play so far (partial: 463 cached games): 486 SOG, GA 48, xGA 50.3 -> GSAx +2.3 (+0.0047/shot); shot quality faced q +0.0051
+
+  Dennis Hildeby (age 25.5), 2026-27: 177 shots, save % 0.8644 (-0.0272 vs league so far)
+    history: 2024-25 156 sh 0.8782 (-0.0219); 2025-26 548 sh 0.9142 (+0.0184)
+    preseason projection: Marcel 0.8973 (dev +0.0014 on 2025-26 level 0.8958); used dev +0.0014
+    luck sd at 177 shots: 0.0234; start vs projection: -0.0286 = -1.22 sd
+    share of the gap to believe n/(K_in+n) = 177/(3184+177) = 5.3%
+    rest-of-season true save % estimate: 0.8915 (dev -0.0001 on the 2026-27 level 0.8916); talent sd 0.0054
+    80% range for his save % over the next 1,000 shots: 0.8771 - 0.9058 (luck alone +/-0.0126)
+    play-by-play so far (partial: 463 cached games): 177 SOG, GA 24, xGA 19.2 -> GSAx -4.8 (-0.0273/shot); shot quality faced q +0.0003

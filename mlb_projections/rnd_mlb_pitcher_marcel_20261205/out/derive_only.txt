@@ -1,0 +1,41 @@
+FIP constant (2015-2023 pooled): 3.169
+League ER per BaseRuns run: {2015: np.float64(0.915), 2016: np.float64(0.918), 2017: np.float64(0.923), 2018: np.float64(0.929), 2019: np.float64(0.932), 2020: np.float64(0.952), 2021: np.float64(0.948), 2022: np.float64(0.936), 2023: np.float64(0.948), 2024: np.float64(0.95), 2025: np.float64(0.949), 2026: np.float64(0.948)}
+Fitted aging curves (log C relative to age 21; every 2 years):
+  so   21:+0.000 23:+0.040 25:+0.037 27:+0.022 29:-0.004 31:-0.054 33:-0.118 35:-0.198 37:-0.304
+  bb   21:+0.000 23:-0.143 25:-0.213 27:-0.210 29:-0.172 31:-0.123 33:-0.056 35:-0.013 37:+0.097
+  hr   21:+0.000 23:-0.052 25:-0.044 27:+0.017 29:+0.117 31:+0.221 33:+0.303 35:+0.422 37:+0.700
+  h    21:+0.000 23:+0.011 25:+0.019 27:+0.057 29:+0.099 31:+0.142 33:+0.209 35:+0.304 37:+0.407
+  er   21:+0.000 23:-0.032 25:-0.066 27:-0.008 29:+0.074 31:+0.153 33:+0.267 35:+0.430 37:+0.639
+
+TUNING (targets [2018, 2019, 2020, 2021, 2022, 2023]): Marcel RMSE era 1.5855 fip 1.0745 k 0.0462 bb 0.0262 hr 0.0140 hbp 0.0086 hbf 0.0338 babip 0.0419
+  last  era +119.8% fip +75.2% k +28.3% bb +54.4% hr +63.8% hbp +61.1% hbf +57.1% babip +70.3%  (vs Marcel)
+  three era +68.6% fip +38.8% k +13.4% bb +23.0% hr +31.5% hbp +30.4% hbf +30.8% babip +39.5%  (vs Marcel)
+
+a. tuned K (weighted IP) by component: {'bf': np.int64(600), 'so': np.int64(100), 'bb': np.int64(150), 'ibb': np.int64(400), 'hbp': np.int64(268), 'hr': np.int64(600), 'h': np.int64(268), 'd2': np.int64(900), 't3': np.int64(2700), 'er': np.int64(600), 'r': np.int64(600), 'sf': np.int64(2700), 'sh': np.int64(2700), 'ci': np.int64(2700)}
+   tuning comp RMSE change vs Marcel %: {'so': np.float64(-3.27), 'bb': np.float64(-1.1), 'ibb': np.float64(-0.15), 'hbp': np.float64(0.0), 'hr': np.float64(-0.77), 'h': np.float64(0.0), 'd2': np.float64(-1.35), 't3': np.float64(-3.58), 'er': np.float64(-0.64), 'r': np.float64(-0.75), 'sf': np.float64(-2.85), 'sh': np.float64(-4.42), 'ci': np.float64(-2.97)}
+d. tuned lambda: {'bf': np.float64(0.0), 'so': np.float64(0.0), 'bb': np.float64(0.0), 'ibb': np.float64(0.0), 'hbp': np.float64(0.0), 'hr': np.float64(0.0), 'h': np.float64(0.0), 'd2': np.float64(0.0), 't3': np.float64(0.0), 'er': np.float64(0.0), 'r': np.float64(0.0), 'sf': np.float64(0.0), 'sh': np.float64(0.0), 'ci': np.float64(0.0)}
+   tuning comp RMSE change vs Marcel %: {'so': np.float64(0.35), 'bb': np.float64(-0.32), 'hbp': np.float64(0.02), 'hr': np.float64(0.08), 'h': np.float64(0.1), 'd2': np.float64(0.01), 't3': np.float64(0.05), 'er': np.float64(0.05), 'r': np.float64(0.05)}
+b. ERA from components: {'era_mode': 'fip', 'lam_b': np.float64(1.0)} tuning ERA -1.43%
+   fip lam grid ERA %: 0.0:+0.00 0.2:-0.50 0.4:-0.90 0.6:-1.19 0.8:-1.37 1.0:-1.43
+   bsr lam grid ERA %: 0.0:+0.00 0.2:-0.03 0.4:-0.04 0.6:-0.03 0.8:-0.01 1.0:+0.03
+c. Statcast: {'sc': {'beta': 28.0, 'Ka': 1000}} tuning ERA -1.14%
+e. role rho: {'rho': 0} tuning ERA +0.00%
+   role pools 2023 per-BF K%: starters 0.221 relievers 0.237
+
+Tuning ERA / FIP RMSE change vs Marcel %:
+  a_compK       ERA -0.30%  FIP -0.94%  K -3.40%  BB -0.98%  HR -0.71%  BABIP +2.61%
+  d_aging       ERA +0.00%  FIP +0.06%  K +0.35%  BB -0.32%  HR +0.08%  BABIP -0.31%
+  b_components  ERA -1.43%  FIP +0.00%  K +0.00%  BB +0.00%  HR +0.00%  BABIP +0.00%
+  c_statcast    ERA -1.14%  FIP +0.00%  K +0.00%  BB +0.00%  HR +0.00%  BABIP +0.00%
+  e_role        ERA +0.00%  FIP +0.00%  K +0.00%  BB +0.00%  HR +0.00%  BABIP +0.00%
+
+Year-to-year r and implied regression (BF of league average, one season), pairs >= 400 BF, n=557: {'K%': (np.float64(0.749), 224), 'BB%': (np.float64(0.562), 518), 'HR%': (np.float64(0.221), 2351), 'BABIP': (np.float64(0.212), 2466), 'ERA': (np.float64(0.277), 1735)}
+  greedy step: + b_components  tuning ERA RMSE 1.5628 (-1.43% vs Marcel)
+  greedy step: + a_compK       tuning ERA RMSE 1.5553 (-1.90% vs Marcel)
+  greedy step: + c_statcast    tuning ERA RMSE 1.5538 (-2.00% vs Marcel)
+  greedy step: + d_aging       tuning ERA RMSE 1.5532 (-2.04% vs Marcel)
+  greedy step: + e_role        tuning ERA RMSE 1.5532 (-2.04% vs Marcel)
+Combined (greedy): ['b_components', 'a_compK', 'c_statcast', 'd_aging', 'e_role'] {'era_mode': 'fip', 'lam_b': np.float64(1.0), 'K': [600.0, 100.0, 150.0, 400.0, 268.0, 600.0, 268.0, 900.0, 2700.0, 600.0, 600.0, 2700.0, 2700.0, 2700.0], 'sc': {'beta': 16.0, 'Ka': 4000}, 'lam': [0.0, 0.25, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0], 'rho': 0.25}
+   tuning era -2.04% fip -0.87% k -3.25% bb -1.47% hr -0.81% hbp -0.12% hbf +0.56% babip +2.43%
+
+--derive-only: stopping before the test seasons.

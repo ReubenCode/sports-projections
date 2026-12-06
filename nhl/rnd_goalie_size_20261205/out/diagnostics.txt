@@ -1,0 +1,26 @@
+1. Bias-removed RMSE change vs Marcel, test 2023-26 (EXPLORATORY), goalie bootstrap 95% CI
+   B1      All          -0.03% [-0.34%, +0.29%]
+   B1      Low-history  +0.17% [-0.40%, +0.79%]
+   B2      All          -0.17% [-0.56%, +0.23%]
+   B2      Low-history  +0.01% [-0.71%, +0.76%]
+   B3      All          -0.14% [-0.96%, +0.65%]
+   B3      Low-history  -0.24% [-1.69%, +1.10%]
+   B3 t=0  All          +0.09% [-0.44%, +0.68%]
+   B3 t=0  Low-history  +0.14% [-0.44%, +0.73%]
+   B4      All          -0.36% [-1.15%, +0.40%]
+   B4      Low-history  -0.38% [-1.76%, +0.95%]
+
+2. Marcel miss (actual - Marcel, shot-weighted) by recent AHL shots (Y-3..Y-1)
+   derive 2013-22  recent AHL     low-history  rows  319 shots  190211  miss -0.0017
+   derive 2013-22  recent AHL     established  rows  111 shots  125950  miss -0.0006
+   derive 2013-22  no recent AHL  low-history  rows   29 shots   22575  miss +0.0006
+   derive 2013-22  no recent AHL  established  rows  294 shots  346749  miss -0.0016
+   test 2023-25    recent AHL     low-history  rows   97 shots   56628  miss -0.0030
+   test 2023-25    recent AHL     established  rows   50 shots   51733  miss -0.0042
+   test 2023-25    no recent AHL  low-history  rows    8 shots    5025  miss -0.0060
+   test 2023-25    no recent AHL  established  rows   91 shots  102152  miss -0.0031
+
+3. Low-history test rows: B1 shift and Marcel miss by height (shot-weighted)
+   <=73   rows  22 shots  12062  B1 shift -0.0006  actual - Marcel -0.0026
+   74-75  rows  36 shots  24345  B1 shift -0.0000  actual - Marcel -0.0038
+   >=76   rows  47 shots  25246  B1 shift +0.0005  actual - Marcel -0.0029

@@ -1,0 +1,16 @@
+files per season: {20172018: 1271, 20182019: 1271, 20192020: 1082, 20202021: 868, 20212022: 1312, 20222023: 1312, 20232024: 1312, 20242025: 1312, 20252026: 1312, 20262027: 463}
+venv/lib/python3.11/site-packages/sklearn/linear_model/_logistic.py:1135: FutureWarning: 'penalty' was deprecated in version 1.8 and will be removed in 1.10. To avoid this warning, leave 'penalty' set to its default value and use 'l1_ratio' or 'C' instead. Use l1_ratio=0 instead of penalty='l2', l1_ratio=1 instead of penalty='l1', and C=np.inf instead of penalty=None.
+  warnings.warn(
+xG refit on [2017, 2018, 2019, 2020, 2021, 2022]: n_fit 610444 (12/5 study: 610444); goal rate 0.06646 (12/5: 0.06646)
+coef here vs 12/5 xg_fit.json, max abs diff: 0.0
+goalie-games written: 24523
+  2017: CSV shots against 80872, pbp SOG 80847; GA 7098 vs 7081; goalies 95, no pbp row 0, off by >3% (100+ shots) 0
+  2018: CSV shots against 79540, pbp SOG 79513; GA 7169 vs 7155; goalies 93, no pbp row 0, off by >3% (100+ shots) 0
+  2019: CSV shots against 67638, pbp SOG 67616; GA 6116 vs 6105; goalies 87, no pbp row 0, off by >3% (100+ shots) 0
+  2020: CSV shots against 51764, pbp SOG 51747; GA 4769 vs 4760; goalies 98, no pbp row 0, off by >3% (100+ shots) 0
+  2021: CSV shots against 82511, pbp SOG 82498; GA 7673 vs 7666; goalies 119, no pbp row 0, off by >3% (100+ shots) 0
+  2022: CSV shots against 81535, pbp SOG 81508; GA 7810 vs 7795; goalies 107, no pbp row 1, off by >3% (100+ shots) 0
+  2023: CSV shots against 79027, pbp SOG 78994; GA 7639 vs 7623; goalies 98, no pbp row 0, off by >3% (100+ shots) 0
+  2024: CSV shots against 73672, pbp SOG 73666; GA 7377 vs 7370; goalies 103, no pbp row 0, off by >3% (100+ shots) 0
+  2025: CSV shots against 72530, pbp SOG 72525; GA 7578 vs 7572; goalies 98, no pbp row 0, off by >3% (100+ shots) 0
+  2026: CSV shots against 25130, pbp SOG 25126; GA 2730 vs 2728; goalies 80, no pbp row 0, off by >3% (100+ shots) 0

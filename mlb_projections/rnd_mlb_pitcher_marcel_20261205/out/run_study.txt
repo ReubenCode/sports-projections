@@ -1,0 +1,233 @@
+FIP constant (2015-2023 pooled): 3.169
+League ER per BaseRuns run: {2015: np.float64(0.915), 2016: np.float64(0.918), 2017: np.float64(0.923), 2018: np.float64(0.929), 2019: np.float64(0.932), 2020: np.float64(0.952), 2021: np.float64(0.948), 2022: np.float64(0.936), 2023: np.float64(0.948), 2024: np.float64(0.95), 2025: np.float64(0.949), 2026: np.float64(0.948)}
+Fitted aging curves (log C relative to age 21; every 2 years):
+  so   21:+0.000 23:+0.040 25:+0.037 27:+0.022 29:-0.004 31:-0.054 33:-0.118 35:-0.198 37:-0.304
+  bb   21:+0.000 23:-0.143 25:-0.213 27:-0.210 29:-0.172 31:-0.123 33:-0.056 35:-0.013 37:+0.097
+  hr   21:+0.000 23:-0.052 25:-0.044 27:+0.017 29:+0.117 31:+0.221 33:+0.303 35:+0.422 37:+0.700
+  h    21:+0.000 23:+0.011 25:+0.019 27:+0.057 29:+0.099 31:+0.142 33:+0.209 35:+0.304 37:+0.407
+  er   21:+0.000 23:-0.032 25:-0.066 27:-0.008 29:+0.074 31:+0.153 33:+0.267 35:+0.430 37:+0.639
+
+TUNING (targets [2018, 2019, 2020, 2021, 2022, 2023]): Marcel RMSE era 1.5855 fip 1.0745 k 0.0462 bb 0.0262 hr 0.0140 hbp 0.0086 hbf 0.0338 babip 0.0419
+  last  era +119.8% fip +75.2% k +28.3% bb +54.4% hr +63.8% hbp +61.1% hbf +57.1% babip +70.3%  (vs Marcel)
+  three era +68.6% fip +38.8% k +13.4% bb +23.0% hr +31.5% hbp +30.4% hbf +30.8% babip +39.5%  (vs Marcel)
+
+a. tuned K (weighted IP) by component: {'bf': np.int64(600), 'so': np.int64(100), 'bb': np.int64(150), 'ibb': np.int64(400), 'hbp': np.int64(268), 'hr': np.int64(600), 'h': np.int64(268), 'd2': np.int64(900), 't3': np.int64(2700), 'er': np.int64(600), 'r': np.int64(600), 'sf': np.int64(2700), 'sh': np.int64(2700), 'ci': np.int64(2700)}
+   tuning comp RMSE change vs Marcel %: {'so': np.float64(-3.27), 'bb': np.float64(-1.1), 'ibb': np.float64(-0.15), 'hbp': np.float64(0.0), 'hr': np.float64(-0.77), 'h': np.float64(0.0), 'd2': np.float64(-1.35), 't3': np.float64(-3.58), 'er': np.float64(-0.64), 'r': np.float64(-0.75), 'sf': np.float64(-2.85), 'sh': np.float64(-4.42), 'ci': np.float64(-2.97)}
+d. tuned lambda: {'bf': np.float64(0.0), 'so': np.float64(0.0), 'bb': np.float64(0.0), 'ibb': np.float64(0.0), 'hbp': np.float64(0.0), 'hr': np.float64(0.0), 'h': np.float64(0.0), 'd2': np.float64(0.0), 't3': np.float64(0.0), 'er': np.float64(0.0), 'r': np.float64(0.0), 'sf': np.float64(0.0), 'sh': np.float64(0.0), 'ci': np.float64(0.0)}
+   tuning comp RMSE change vs Marcel %: {'so': np.float64(0.35), 'bb': np.float64(-0.32), 'hbp': np.float64(0.02), 'hr': np.float64(0.08), 'h': np.float64(0.1), 'd2': np.float64(0.01), 't3': np.float64(0.05), 'er': np.float64(0.05), 'r': np.float64(0.05)}
+b. ERA from components: {'era_mode': 'fip', 'lam_b': np.float64(1.0)} tuning ERA -1.43%
+   fip lam grid ERA %: 0.0:+0.00 0.2:-0.50 0.4:-0.90 0.6:-1.19 0.8:-1.37 1.0:-1.43
+   bsr lam grid ERA %: 0.0:+0.00 0.2:-0.03 0.4:-0.04 0.6:-0.03 0.8:-0.01 1.0:+0.03
+c. Statcast: {'sc': {'beta': 28.0, 'Ka': 1000}} tuning ERA -1.14%
+e. role rho: {'rho': 0} tuning ERA +0.00%
+   role pools 2023 per-BF K%: starters 0.221 relievers 0.237
+
+Tuning ERA / FIP RMSE change vs Marcel %:
+  a_compK       ERA -0.30%  FIP -0.94%  K -3.40%  BB -0.98%  HR -0.71%  BABIP +2.61%
+  d_aging       ERA +0.00%  FIP +0.06%  K +0.35%  BB -0.32%  HR +0.08%  BABIP -0.31%
+  b_components  ERA -1.43%  FIP +0.00%  K +0.00%  BB +0.00%  HR +0.00%  BABIP +0.00%
+  c_statcast    ERA -1.14%  FIP +0.00%  K +0.00%  BB +0.00%  HR +0.00%  BABIP +0.00%
+  e_role        ERA +0.00%  FIP +0.00%  K +0.00%  BB +0.00%  HR +0.00%  BABIP +0.00%
+
+Year-to-year r and implied regression (BF of league average, one season), pairs >= 400 BF, n=557: {'K%': (np.float64(0.749), 224), 'BB%': (np.float64(0.562), 518), 'HR%': (np.float64(0.221), 2351), 'BABIP': (np.float64(0.212), 2466), 'ERA': (np.float64(0.277), 1735)}
+  greedy step: + b_components  tuning ERA RMSE 1.5628 (-1.43% vs Marcel)
+  greedy step: + a_compK       tuning ERA RMSE 1.5553 (-1.90% vs Marcel)
+  greedy step: + c_statcast    tuning ERA RMSE 1.5538 (-2.00% vs Marcel)
+  greedy step: + d_aging       tuning ERA RMSE 1.5532 (-2.04% vs Marcel)
+  greedy step: + e_role        tuning ERA RMSE 1.5532 (-2.04% vs Marcel)
+Combined (greedy): ['b_components', 'a_compK', 'c_statcast', 'd_aging', 'e_role'] {'era_mode': 'fip', 'lam_b': np.float64(1.0), 'K': [600.0, 100.0, 150.0, 400.0, 268.0, 600.0, 268.0, 900.0, 2700.0, 600.0, 600.0, 2700.0, 2700.0, 2700.0], 'sc': {'beta': 16.0, 'Ka': 4000}, 'lam': [0.0, 0.25, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0], 'rho': 0.25}
+   tuning era -2.04% fip -0.87% k -3.25% bb -1.47% hr -0.81% hbp -0.12% hbf +0.56% babip +2.43%
+
+================ TEST seasons [2024, 2025, 2026] ================
+Graded pitcher-seasons: {2024: 647, 2025: 656, 2026: 657} players: 960 BF: {2024: 160721, 2025: 163642, 2026: 165679} IP: {2024: 38047, 2025: 38645, 2026: 38921}
+
+--- Full grades, test pooled (rates BF-weighted, BABIP BIP-weighted, ERA/FIP IP-weighted) ---
+
+era
+  method             MAE     RMSE      bias   corr  RMSE-nb  | RMSE by season [2024, 2025, 2026]
+  marcel          0.9869   1.4854   -0.0313  0.212   1.4826  | 1.4179 1.4704 1.5626 | bias +0.0893 -0.0803 -0.1007
+  last            1.5534   3.1292   +0.2050  0.083   3.1198  | 2.5193 4.0699 2.5370 | bias +0.3596 +0.2167 +0.0423
+  three           1.3113   2.3053   +0.0930  0.111   2.3015  | 2.3062 2.3078 2.3021 | bias +0.2291 +0.0246 +0.0280
+  a_compK         0.9840   1.4799   -0.0148  0.208   1.4776  | 1.4098 1.4681 1.5565 | bias +0.1017 -0.0636 -0.0802
+  d_aging         0.9936   1.4876   -0.0170  0.209   1.4850  | 1.4232 1.4680 1.5663 | bias +0.1046 -0.0675 -0.0856
+  b_components    0.9663   1.4650   -0.0472  0.250   1.4629  | 1.3966 1.4517 1.5416 | bias +0.0442 -0.1017 -0.0824
+  c_statcast      0.9736   1.4652   +0.0333  0.249   1.4633  | 1.4091 1.4466 1.5357 | bias +0.1293 -0.0101 -0.0173
+  e_role          0.9869   1.4854   -0.0313  0.212   1.4826  | 1.4179 1.4704 1.5626 | bias +0.0893 -0.0803 -0.1007
+  combined        0.9669   1.4556   +0.0005  0.271   1.4544  | 1.3945 1.4350 1.5325 | bias +0.0827 -0.0548 -0.0248
+
+fip
+  method             MAE     RMSE      bias   corr  RMSE-nb  | RMSE by season [2024, 2025, 2026]
+  marcel          0.6826   0.9770   -0.0987  0.363   0.9679  | 0.9507 0.9647 1.0137 | bias +0.0280 -0.1503 -0.1712
+  last            1.0115   1.7230   +0.0302  0.197   1.7182  | 1.7205 1.9629 1.4490 | bias +0.1997 -0.0024 -0.1031
+  three           0.8824   1.4303   -0.0406  0.215   1.4243  | 1.6253 1.3393 1.3091 | bias +0.1362 -0.1150 -0.1395
+  a_compK         0.6783   0.9714   -0.0980  0.375   0.9625  | 0.9470 0.9578 1.0078 | bias +0.0271 -0.1516 -0.1671
+  d_aging         0.6898   0.9806   -0.0854  0.352   0.9728  | 0.9580 0.9631 1.0190 | bias +0.0418 -0.1387 -0.1569
+  b_components    0.6826   0.9770   -0.0987  0.363   0.9679  | 0.9507 0.9647 1.0137 | bias +0.0280 -0.1503 -0.1712
+  c_statcast      0.6826   0.9770   -0.0987  0.363   0.9679  | 0.9507 0.9647 1.0137 | bias +0.0280 -0.1503 -0.1712
+  e_role          0.6826   0.9770   -0.0987  0.363   0.9679  | 0.9507 0.9647 1.0137 | bias +0.0280 -0.1503 -0.1712
+  combined        0.6831   0.9726   -0.0720  0.367   0.9660  | 0.9524 0.9545 1.0093 | bias +0.0528 -0.1265 -0.1397
+
+k
+  method             MAE     RMSE      bias   corr  RMSE-nb  | RMSE by season [2024, 2025, 2026]
+  marcel          0.0321   0.0415   +0.0064  0.635   0.0410  | 0.0408 0.0410 0.0427 | bias +0.0050 +0.0079 +0.0063
+  last            0.0397   0.0539   +0.0058  0.535   0.0535  | 0.0551 0.0539 0.0526 | bias +0.0039 +0.0077 +0.0059
+  three           0.0367   0.0490   +0.0082  0.564   0.0483  | 0.0487 0.0500 0.0483 | bias +0.0069 +0.0095 +0.0083
+  a_compK         0.0315   0.0408   +0.0072  0.640   0.0401  | 0.0400 0.0404 0.0419 | bias +0.0056 +0.0087 +0.0073
+  d_aging         0.0324   0.0418   +0.0058  0.623   0.0414  | 0.0410 0.0411 0.0433 | bias +0.0044 +0.0073 +0.0057
+  b_components    0.0321   0.0415   +0.0064  0.635   0.0410  | 0.0408 0.0410 0.0427 | bias +0.0050 +0.0079 +0.0063
+  c_statcast      0.0321   0.0415   +0.0064  0.635   0.0410  | 0.0408 0.0410 0.0427 | bias +0.0050 +0.0079 +0.0063
+  e_role          0.0321   0.0415   +0.0064  0.635   0.0410  | 0.0408 0.0410 0.0427 | bias +0.0050 +0.0079 +0.0063
+  combined        0.0313   0.0407   +0.0050  0.636   0.0403  | 0.0398 0.0402 0.0419 | bias +0.0035 +0.0065 +0.0051
+
+bb
+  method             MAE     RMSE      bias   corr  RMSE-nb  | RMSE by season [2024, 2025, 2026]
+  marcel          0.0170   0.0241   -0.0025  0.491   0.0238  | 0.0234 0.0241 0.0247 | bias +0.0012 -0.0024 -0.0061
+  last            0.0232   0.0361   +0.0013  0.356   0.0359  | 0.0356 0.0370 0.0355 | bias +0.0058 +0.0002 -0.0021
+  three           0.0200   0.0300   +0.0006  0.420   0.0299  | 0.0306 0.0298 0.0296 | bias +0.0044 +0.0002 -0.0028
+  a_compK         0.0170   0.0241   -0.0025  0.491   0.0238  | 0.0235 0.0241 0.0246 | bias +0.0013 -0.0025 -0.0060
+  d_aging         0.0170   0.0240   -0.0022  0.493   0.0237  | 0.0234 0.0240 0.0246 | bias +0.0015 -0.0022 -0.0058
+  b_components    0.0170   0.0241   -0.0025  0.491   0.0238  | 0.0234 0.0241 0.0247 | bias +0.0012 -0.0024 -0.0061
+  c_statcast      0.0170   0.0241   -0.0025  0.491   0.0238  | 0.0234 0.0241 0.0247 | bias +0.0012 -0.0024 -0.0061
+  e_role          0.0170   0.0241   -0.0025  0.491   0.0238  | 0.0234 0.0241 0.0247 | bias +0.0012 -0.0024 -0.0061
+  combined        0.0170   0.0240   -0.0020  0.494   0.0237  | 0.0236 0.0240 0.0244 | bias +0.0018 -0.0021 -0.0056
+
+hr
+  method             MAE     RMSE      bias   corr  RMSE-nb  | RMSE by season [2024, 2025, 2026]
+  marcel          0.0090   0.0125   -0.0001  0.286   0.0125  | 0.0121 0.0128 0.0126 | bias +0.0009 -0.0010 -0.0003
+  last            0.0128   0.0189   -0.0001  0.174   0.0189  | 0.0180 0.0206 0.0180 | bias +0.0014 -0.0006 -0.0010
+  three           0.0111   0.0160   -0.0003  0.213   0.0159  | 0.0155 0.0166 0.0157 | bias +0.0013 -0.0014 -0.0009
+  a_compK         0.0089   0.0125   +0.0000  0.285   0.0124  | 0.0121 0.0127 0.0126 | bias +0.0010 -0.0008 -0.0001
+  d_aging         0.0090   0.0125   -0.0000  0.282   0.0125  | 0.0122 0.0127 0.0126 | bias +0.0010 -0.0009 -0.0002
+  b_components    0.0090   0.0125   -0.0001  0.286   0.0125  | 0.0121 0.0128 0.0126 | bias +0.0009 -0.0010 -0.0003
+  c_statcast      0.0090   0.0125   -0.0001  0.286   0.0125  | 0.0121 0.0128 0.0126 | bias +0.0009 -0.0010 -0.0003
+  e_role          0.0090   0.0125   -0.0001  0.286   0.0125  | 0.0121 0.0128 0.0126 | bias +0.0009 -0.0010 -0.0003
+  combined        0.0089   0.0124   +0.0001  0.289   0.0124  | 0.0121 0.0127 0.0126 | bias +0.0010 -0.0008 -0.0001
+
+hbp
+  method             MAE     RMSE      bias   corr  RMSE-nb  | RMSE by season [2024, 2025, 2026]
+  marcel          0.0056   0.0080   -0.0002  0.403   0.0080  | 0.0079 0.0079 0.0082 | bias -0.0000 +0.0004 -0.0011
+  last            0.0078   0.0128   +0.0002  0.251   0.0127  | 0.0135 0.0128 0.0120 | bias +0.0008 +0.0008 -0.0010
+  three           0.0068   0.0110   +0.0004  0.305   0.0110  | 0.0117 0.0108 0.0107 | bias +0.0010 +0.0007 -0.0006
+  a_compK         0.0056   0.0080   -0.0002  0.404   0.0080  | 0.0079 0.0079 0.0082 | bias -0.0000 +0.0004 -0.0011
+  d_aging         0.0056   0.0080   -0.0002  0.403   0.0080  | 0.0079 0.0079 0.0082 | bias +0.0000 +0.0004 -0.0010
+  b_components    0.0056   0.0080   -0.0002  0.403   0.0080  | 0.0079 0.0079 0.0082 | bias -0.0000 +0.0004 -0.0011
+  c_statcast      0.0056   0.0080   -0.0002  0.403   0.0080  | 0.0079 0.0079 0.0082 | bias -0.0000 +0.0004 -0.0011
+  e_role          0.0056   0.0080   -0.0002  0.403   0.0080  | 0.0079 0.0079 0.0082 | bias -0.0000 +0.0004 -0.0011
+  combined        0.0056   0.0080   -0.0002  0.407   0.0080  | 0.0079 0.0079 0.0082 | bias +0.0001 +0.0004 -0.0010
+
+hbf
+  method             MAE     RMSE      bias   corr  RMSE-nb  | RMSE by season [2024, 2025, 2026]
+  marcel          0.0233   0.0318   +0.0003  0.401   0.0318  | 0.0325 0.0318 0.0312 | bias +0.0010 -0.0011 +0.0010
+  last            0.0323   0.0456   +0.0013  0.297   0.0455  | 0.0451 0.0470 0.0446 | bias +0.0032 -0.0008 +0.0016
+  three           0.0281   0.0391   -0.0002  0.332   0.0391  | 0.0389 0.0392 0.0393 | bias -0.0004 -0.0015 +0.0012
+  a_compK         0.0235   0.0320   +0.0002  0.393   0.0320  | 0.0326 0.0319 0.0314 | bias +0.0009 -0.0013 +0.0008
+  d_aging         0.0235   0.0319   +0.0009  0.395   0.0319  | 0.0325 0.0316 0.0317 | bias +0.0016 -0.0006 +0.0016
+  b_components    0.0233   0.0318   +0.0003  0.401   0.0318  | 0.0325 0.0318 0.0312 | bias +0.0010 -0.0011 +0.0010
+  c_statcast      0.0233   0.0318   +0.0003  0.401   0.0318  | 0.0325 0.0318 0.0312 | bias +0.0010 -0.0011 +0.0010
+  e_role          0.0233   0.0318   +0.0003  0.401   0.0318  | 0.0325 0.0318 0.0312 | bias +0.0010 -0.0011 +0.0010
+  combined        0.0236   0.0321   +0.0006  0.388   0.0321  | 0.0327 0.0317 0.0319 | bias +0.0013 -0.0009 +0.0013
+
+babip
+  method             MAE     RMSE      bias   corr  RMSE-nb  | RMSE by season [2024, 2025, 2026]
+  marcel          0.0298   0.0404   +0.0021  0.155   0.0404  | 0.0412 0.0402 0.0400 | bias +0.0034 +0.0018 +0.0011
+  last            0.0442   0.0645   +0.0055  0.108   0.0642  | 0.0659 0.0649 0.0627 | bias +0.0082 +0.0034 +0.0048
+  three           0.0376   0.0539   +0.0039  0.107   0.0537  | 0.0543 0.0530 0.0544 | bias +0.0035 +0.0038 +0.0045
+  a_compK         0.0307   0.0416   +0.0021  0.127   0.0415  | 0.0423 0.0414 0.0410 | bias +0.0035 +0.0018 +0.0012
+  d_aging         0.0297   0.0403   +0.0027  0.165   0.0402  | 0.0411 0.0398 0.0400 | bias +0.0040 +0.0023 +0.0017
+  b_components    0.0298   0.0404   +0.0021  0.155   0.0404  | 0.0412 0.0402 0.0400 | bias +0.0034 +0.0018 +0.0011
+  c_statcast      0.0298   0.0404   +0.0021  0.155   0.0404  | 0.0412 0.0402 0.0400 | bias +0.0034 +0.0018 +0.0011
+  e_role          0.0298   0.0404   +0.0021  0.155   0.0404  | 0.0412 0.0402 0.0400 | bias +0.0034 +0.0018 +0.0011
+  combined        0.0307   0.0415   +0.0020  0.136   0.0414  | 0.0422 0.0410 0.0412 | bias +0.0034 +0.0015 +0.0011
+
+--- Marcel vs naive baselines: RMSE change of Marcel vs baseline (pooled, 95% player bootstrap) ---
+  Marcel vs last  era    -52.5% [-64.7, -38.2]
+  Marcel vs last  fip    -43.3% [-50.4, -34.9]
+  Marcel vs last  k      -23.0% [-26.4, -19.1]
+  Marcel vs last  bb     -33.2% [-37.4, -28.6]
+  Marcel vs last  hr     -33.9% [-37.5, -30.2]
+  Marcel vs last  hbp    -37.1% [-42.9, -30.7]
+  Marcel vs last  hbf    -30.2% [-33.0, -27.3]
+  Marcel vs last  babip  -37.3% [-40.3, -34.4]
+  Marcel vs three era    -35.6% [-43.5, -27.1]
+  Marcel vs three fip    -31.7% [-40.9, -21.8]
+  Marcel vs three k      -15.3% [-18.4, -12.0]
+  Marcel vs three bb     -19.8% [-24.0, -15.7]
+  Marcel vs three hr     -21.6% [-25.1, -18.3]
+  Marcel vs three hbp    -27.3% [-35.0, -18.8]
+  Marcel vs three hbf    -18.7% [-21.5, -16.0]
+  Marcel vs three babip  -25.0% [-28.1, -22.0]
+
+--- Candidates vs Marcel: RMSE change %, pooled [95% CI], by season, bias-removed change, verdict (ERA rule) ---
+  a_compK       era    -0.37% [-0.68, -0.04] | -0.57 / -0.16 / -0.39 | nb -0.34% | PASS
+  a_compK       fip    -0.56% [-1.02, -0.08] | -0.39 / -0.71 / -0.58 | nb -0.56% | PASS
+  a_compK       k      -1.71% [-2.87, -0.51] | -1.98 / -1.25 / -1.89 | nb -2.09% | PASS
+  a_compK       bb     -0.05% [-0.71, +0.66] | +0.51 / +0.11 / -0.69 | nb -0.04% | FAIL (no clear gain)
+  a_compK       hr     -0.39% [-0.97, +0.16] | -0.56 / -0.47 / -0.15 | nb -0.37% | FAIL (no clear gain)
+  a_compK       hbp    -0.04% [-0.10, +0.01] | -0.05 / -0.03 / -0.05 | nb -0.04% | FAIL (no clear gain)
+  a_compK       hbf    +0.49% [+0.26, +0.70] | +0.52 / +0.27 / +0.68 | nb +0.49% | FAIL (worse or tied)
+  a_compK       babip  +2.79% [+2.14, +3.47] | +2.76 / +3.05 / +2.57 | nb +2.79% | FAIL (worse or tied)
+  d_aging       era    +0.15% [-0.08, +0.39] | +0.38 / -0.16 / +0.24 | nb +0.16% | FAIL (worse or tied)
+  d_aging       fip    +0.38% [+0.01, +0.74] | +0.77 / -0.17 / +0.52 | nb +0.51% | FAIL (worse or tied)
+  d_aging       k      +0.75% [+0.25, +1.25] | +0.25 / +0.31 / +1.58 | nb +0.98% | FAIL (worse or tied)
+  d_aging       bb     -0.26% [-0.51, +0.00] | +0.29 / -0.48 / -0.55 | nb -0.17% | FAIL (no clear gain)
+  d_aging       hr     +0.20% [+0.03, +0.38] | +0.39 / -0.01 / +0.24 | nb +0.20% | FAIL (worse or tied)
+  d_aging       hbp    -0.01% [-0.11, +0.09] | +0.01 / +0.00 / -0.05 | nb -0.00% | FAIL (no clear gain)
+  d_aging       hbf    +0.35% [-0.13, +0.85] | +0.12 / -0.45 / +1.38 | nb +0.31% | FAIL (worse or tied)
+  d_aging       babip  -0.32% [-0.69, +0.05] | -0.21 / -0.84 / +0.10 | nb -0.41% | FAIL (no clear gain)
+  b_components  era    -1.37% [-2.08, -0.67] | -1.50 / -1.27 / -1.34 | nb -1.33% | PASS
+  b_components  fip    +0.00% [+0.00, +0.00] | +0.00 / +0.00 / +0.00 | nb +0.00% | unchanged
+  b_components  k      +0.00% [+0.00, +0.00] | +0.00 / +0.00 / +0.00 | nb +0.00% | unchanged
+  b_components  bb     +0.00% [+0.00, +0.00] | +0.00 / +0.00 / +0.00 | nb +0.00% | unchanged
+  b_components  hr     +0.00% [+0.00, +0.00] | +0.00 / +0.00 / +0.00 | nb +0.00% | unchanged
+  b_components  hbp    +0.00% [+0.00, +0.00] | +0.00 / +0.00 / +0.00 | nb +0.00% | unchanged
+  b_components  hbf    +0.00% [+0.00, +0.00] | +0.00 / +0.00 / +0.00 | nb +0.00% | unchanged
+  b_components  babip  +0.00% [+0.00, +0.00] | +0.00 / +0.00 / +0.00 | nb +0.00% | unchanged
+  c_statcast    era    -1.36% [-2.06, -0.69] | -0.62 / -1.62 / -1.72 | nb -1.30% | PASS
+  c_statcast    fip    +0.00% [+0.00, +0.00] | +0.00 / +0.00 / +0.00 | nb +0.00% | unchanged
+  c_statcast    k      +0.00% [+0.00, +0.00] | +0.00 / +0.00 / +0.00 | nb +0.00% | unchanged
+  c_statcast    bb     +0.00% [+0.00, +0.00] | +0.00 / +0.00 / +0.00 | nb +0.00% | unchanged
+  c_statcast    hr     +0.00% [+0.00, +0.00] | +0.00 / +0.00 / +0.00 | nb +0.00% | unchanged
+  c_statcast    hbp    +0.00% [+0.00, +0.00] | +0.00 / +0.00 / +0.00 | nb +0.00% | unchanged
+  c_statcast    hbf    +0.00% [+0.00, +0.00] | +0.00 / +0.00 / +0.00 | nb +0.00% | unchanged
+  c_statcast    babip  +0.00% [+0.00, +0.00] | +0.00 / +0.00 / +0.00 | nb +0.00% | unchanged
+  e_role        era    +0.00% [+0.00, +0.00] | +0.00 / +0.00 / +0.00 | nb +0.00% | unchanged
+  e_role        fip    +0.00% [+0.00, +0.00] | +0.00 / +0.00 / +0.00 | nb +0.00% | unchanged
+  e_role        k      +0.00% [+0.00, +0.00] | +0.00 / +0.00 / +0.00 | nb +0.00% | unchanged
+  e_role        bb     +0.00% [+0.00, +0.00] | +0.00 / +0.00 / +0.00 | nb +0.00% | unchanged
+  e_role        hr     +0.00% [+0.00, +0.00] | +0.00 / +0.00 / +0.00 | nb +0.00% | unchanged
+  e_role        hbp    +0.00% [+0.00, +0.00] | +0.00 / +0.00 / +0.00 | nb +0.00% | unchanged
+  e_role        hbf    +0.00% [+0.00, +0.00] | +0.00 / +0.00 / +0.00 | nb +0.00% | unchanged
+  e_role        babip  +0.00% [+0.00, +0.00] | +0.00 / +0.00 / +0.00 | nb +0.00% | unchanged
+  combined      era    -2.00% [-2.94, -1.08] | -1.65 / -2.41 / -1.93 | nb -1.90% | PASS
+  combined      fip    -0.45% [-1.01, +0.12] | +0.18 / -1.06 / -0.44 | nb -0.19% | FAIL (no clear gain)
+  combined      k      -2.06% [-3.12, -0.93] | -2.48 / -1.89 / -1.83 | nb -1.64% | PASS
+  combined      bb     -0.34% [-1.18, +0.55] | +1.11 / -0.53 / -1.44 | nb -0.18% | FAIL (no clear gain)
+  combined      hr     -0.51% [-1.10, +0.07] | -0.62 / -0.73 / -0.18 | nb -0.48% | FAIL (no clear gain)
+  combined      hbp    -0.23% [-0.38, -0.06] | -0.17 / -0.13 / -0.38 | nb -0.21% | PASS
+  combined      hbf    +0.81% [+0.25, +1.41] | +0.60 / -0.19 / +2.04 | nb +0.80% | FAIL (worse or tied)
+  combined      babip  +2.55% [+1.74, +3.40] | +2.60 / +2.09 / +2.96 | nb +2.57% | FAIL (worse or tied)
+
+--- Subsets (exploratory): ERA and FIP RMSE change vs Marcel [95% CI] ---
+  prior SP (GS/G>=.5)                n= 703  Marcel ERA rmse 1.211 bias -0.065 | last +61.2 [+42.5,+81.0] three +38.6 [+23.2,+54.5] a_compK -0.6 [-1.3,+0.0] d_aging +0.4 [-0.1,+0.9] b_components -2.4 [-3.8,-1.0] c_statcast -2.8 [-4.2,-1.4] e_role +0.0 [+0.0,+0.0] combined -3.5 [-5.5,-1.6]
+                                     FIP: a_compK -0.5 [-1.3,+0.3] d_aging +0.7 [-0.0,+1.5] b_components +0.0 [+0.0,+0.0] c_statcast +0.0 [+0.0,+0.0] e_role +0.0 [+0.0,+0.0] combined -0.4 [-1.5,+0.6]
+  prior RP                           n=1257  Marcel ERA rmse 1.783 bias +0.013 | last +135.7 [+63.5,+237.7] three +64.5 [+38.3,+96.2] a_compK -0.2 [-0.5,+0.1] d_aging -0.0 [-0.2,+0.2] b_components -0.7 [-1.4,+0.0] c_statcast -0.5 [-1.1,+0.2] e_role +0.0 [+0.0,+0.0] combined -1.1 [-2.0,-0.2]
+                                     FIP: a_compK -0.6 [-1.1,-0.1] d_aging +0.2 [-0.2,+0.5] b_components +0.0 [+0.0,+0.0] c_statcast +0.0 [+0.0,+0.0] e_role +0.0 [+0.0,+0.0] combined -0.4 [-1.0,+0.2]
+  light history (<200 wIP)           n= 834  Marcel ERA rmse 1.970 bias -0.065 | last +182.1 [+97.8,+300.2] three +98.0 [+65.7,+137.0] a_compK -0.4 [-0.9,+0.0] d_aging -0.1 [-0.5,+0.2] b_components -1.0 [-1.9,-0.1] c_statcast -1.3 [-2.2,-0.5] e_role +0.0 [+0.0,+0.0] combined -1.9 [-3.1,-0.8]
+                                     FIP: a_compK -0.6 [-1.4,+0.1] d_aging -0.2 [-0.8,+0.4] b_components +0.0 [+0.0,+0.0] c_statcast +0.0 [+0.0,+0.0] e_role +0.0 [+0.0,+0.0] combined -0.9 [-1.8,+0.1]
+  middle (200-600 wIP)               n= 843  Marcel ERA rmse 1.435 bias +0.055 | last +24.5 [+18.4,+31.3] three +9.0 [+6.4,+11.9] a_compK -0.3 [-0.9,+0.2] d_aging +0.4 [+0.0,+0.7] b_components -1.6 [-2.9,-0.5] c_statcast -0.5 [-1.6,+0.5] e_role +0.0 [+0.0,+0.0] combined -1.5 [-3.1,+0.1]
+                                     FIP: a_compK -0.7 [-1.4,+0.1] d_aging +0.4 [-0.1,+1.0] b_components +0.0 [+0.0,+0.0] c_statcast +0.0 [+0.0,+0.0] e_role +0.0 [+0.0,+0.0] combined -0.4 [-1.2,+0.5]
+  heavy (600+ wIP)                   n= 283  Marcel ERA rmse 0.997 bias -0.129 | last +21.9 [+16.0,+27.7] three +4.2 [+1.4,+7.3] a_compK -0.4 [-1.2,+0.6] d_aging +0.4 [-0.3,+1.2] b_components -1.9 [-4.1,+0.5] c_statcast -4.1 [-6.5,-1.5] e_role +0.0 [+0.0,+0.0] combined -3.8 [-6.7,-0.7]
+                                     FIP: a_compK -0.2 [-1.3,+1.0] d_aging +1.7 [+0.8,+2.7] b_components +0.0 [+0.0,+0.0] c_statcast +0.0 [+0.0,+0.0] e_role +0.0 [+0.0,+0.0] combined +0.5 [-0.9,+1.8]
+  target IP>=100 (outcome-selected)  n= 369  Marcel ERA rmse 0.875 bias +0.088 | last +62.6 [+40.7,+88.5] three +33.4 [+19.7,+49.1] a_compK -1.0 [-2.1,+0.3] d_aging +1.5 [+0.6,+2.5] b_components -3.2 [-5.9,-0.3] c_statcast -3.0 [-5.8,+0.1] e_role +0.0 [+0.0,+0.0] combined -3.5 [-7.1,+0.2]
+                                     FIP: a_compK -0.5 [-2.1,+1.0] d_aging +2.2 [+1.0,+3.6] b_components +0.0 [+0.0,+0.0] c_statcast +0.0 [+0.0,+0.0] e_role +0.0 [+0.0,+0.0] combined +0.9 [-1.0,+2.8]
+
+--- ERA by age band (target-season age): bias and RMSE, Marcel vs combined ---
+  19-25 n=245  Marcel bias -0.065 rmse 1.519 | combined bias +0.030 rmse 1.465
+  26-29 n=856  Marcel bias -0.043 rmse 1.473 | combined bias -0.009 rmse 1.444
+  30-33 n=590  Marcel bias +0.002 rmse 1.574 | combined bias +0.025 rmse 1.546
+  34-45 n=269  Marcel bias -0.032 rmse 1.308 | combined bias -0.045 rmse 1.296
+
+--- IP forecast (Marcel 0.5/0.1/+25..60 by GS/G) ---
+  2024 all projected n=1236 (no 2024 row: 589)  MAE Marcel 34.7  same-as-last 21.5  bias Marcel +24.5 | pitched in 2024: MAE 31.1 vs 31.5 | 100+ IP last season n=127: MAE 57.6 vs 59.0 bias +30.8
+  2025 all projected n=1191 (no 2025 row: 535)  MAE Marcel 34.7  same-as-last 23.2  bias Marcel +24.3 | pitched in 2025: MAE 30.9 vs 33.2 | 100+ IP last season n=126: MAE 53.4 vs 57.4 bias +32.2
+  2026 all projected n=1170 (no 2026 row: 513)  MAE Marcel 34.5  same-as-last 22.7  bias Marcel +23.7 | pitched in 2026: MAE 30.6 vs 31.7 | 100+ IP last season n=127: MAE 50.4 vs 52.9 bias +32.6

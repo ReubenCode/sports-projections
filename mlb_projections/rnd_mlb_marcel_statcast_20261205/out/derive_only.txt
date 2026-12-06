@@ -1,0 +1,37 @@
+MiLB translation pairs (<=2023): {'AAA': 2220, 'AA': 504}
+  T[AAA] s1 0.943 d2 0.843 t3 0.916 hr 0.685 ubb 0.886 ibb 0.536 hbp 0.997 so 1.194 sf 0.853 sh 2.881 ci 1.006
+  T[AA] s1 0.933 d2 0.807 t3 0.927 hr 0.646 ubb 0.872 ibb 0.334 hbp 1.010 so 1.315 sf 0.754 sh 3.017 ci 0.990
+Fitted aging curves (log C relative to age 21; every 2 years):
+  hr   21:+0.000 23:-0.031 25:-0.007 27:-0.010 29:-0.061 31:-0.168 33:-0.295 35:-0.448 37:-0.579
+  so   21:+0.000 23:-0.102 25:-0.180 27:-0.216 29:-0.222 31:-0.218 33:-0.177 35:-0.129 37:-0.040
+  ubb  21:+0.000 23:-0.019 25:+0.025 27:+0.052 29:+0.076 31:+0.068 33:+0.013 35:-0.063 37:-0.137
+  s1   21:+0.000 23:+0.015 25:-0.017 27:-0.039 29:-0.064 31:-0.080 33:-0.104 35:-0.125 37:-0.161
+  d2   21:+0.000 23:+0.017 25:+0.050 27:+0.034 29:-0.006 31:-0.082 33:-0.147 35:-0.215 37:-0.264
+  t3   21:+0.000 23:-0.258 25:-0.433 27:-0.580 29:-0.689 31:-0.844 33:-1.040 35:-1.184 37:-1.526
+
+TUNING (targets [2018, 2019, 2020, 2021, 2022, 2023]), Marcel wOBA RMSE 0.03964  OBP 0.03602
+b. tuned K by component: {'s1': np.int64(1200), 'd2': np.int64(7200), 't3': np.int64(3600), 'hr': np.int64(1200), 'ubb': np.int64(900), 'ibb': np.int64(4800), 'hbp': np.int64(1200), 'so': np.int64(300), 'sf': np.int64(7200), 'sh': np.int64(1200), 'ci': np.int64(1800)}
+   tuning comp RMSE change vs Marcel %: {'s1': np.float64(0.0), 'd2': np.float64(-4.05), 't3': np.float64(-2.38), 'hr': np.float64(0.0), 'ubb': np.float64(-0.29), 'ibb': np.float64(-2.93), 'hbp': np.float64(0.0), 'so': np.float64(-3.67), 'sf': np.float64(-5.04), 'sh': np.float64(0.0), 'ci': np.float64(-0.22)}
+   year-to-year r and implied K (single-season PA of league average), pairs>=300 PA, n=1219: {'s1': (np.float64(0.657), 276), 'd2': (np.float64(0.281), 1351), 't3': (np.float64(0.454), 634), 'hr': (np.float64(0.613), 334), 'ubb': (np.float64(0.714), 211), 'ibb': (np.float64(0.516), 496), 'hbp': (np.float64(0.651), 283), 'so': (np.float64(0.83), 108), 'sf': (np.float64(0.124), 3715), 'sh': (np.float64(0.653), 281), 'ci': (np.float64(0.464), 610), 'bb': (np.float64(0.723), 202)}
+   BABIP year-to-year r = 0.432
+c. era: tuning comp RMSE change %: {'s1': np.float64(-0.86), 'd2': np.float64(-0.29), 't3': np.float64(-0.92), 'hr': np.float64(0.61), 'ubb': np.float64(0.19), 'ibb': np.float64(-0.73), 'hbp': np.float64(-0.08), 'so': np.float64(-0.24), 'sf': np.float64(0.05), 'sh': np.float64(-0.97), 'ci': np.float64(1.77)}  wOBA 0.01%
+d. tuned lambda: {'s1': np.float64(1.25), 'd2': np.float64(0.75), 't3': np.float64(1.25), 'hr': np.float64(0.75), 'ubb': np.float64(0.25), 'ibb': np.float64(0.0), 'hbp': np.float64(0.0), 'so': np.float64(0.25), 'sf': np.float64(0.0), 'sh': np.float64(0.0), 'ci': np.float64(0.0)}  comps beating Tango on tuning: ['s1', 'd2', 't3', 'hr', 'ubb', 'ibb', 'so', 'sf', 'sh', 'ci']
+e. MiLB m grid wOBA RMSE: {0: np.float64(0.03964), 0.1: np.float64(0.03918), 0.2: np.float64(0.03889), 0.3: np.float64(0.0387), 0.5: np.float64(0.03848), 0.7: np.float64(0.03837), 1.0: np.float64(0.0383)} -> m 1.0
+a. Statcast: beta 0.6 Ka 600 (tuning wOBA 0.03882 vs 0.03964); beta_ba 0.6 Ka_ba 300 (OBP 0.03513 vs 0.03602)
+
+Tuning wOBA RMSE change vs Marcel %: {'a_statcast': np.float64(-2.06), 'b_compK': np.float64(0.41), 'c_era': np.float64(0.01), 'd_aging': np.float64(-2.81), 'e_milb': np.float64(-3.39)}
+Combined structure: {'era': ['s1', 'd2', 't3', 'ibb', 'hbp', 'so', 'sh'], 'milb_m': 1.0, 'aging': ['fit', 'fit', 'fit', 'fit', 'fit', 'fit', 'tango', 'fit', 'fit', 'fit', 'fit'], 'K': [np.float64(1200.0), np.float64(7200.0), np.float64(1800.0), np.float64(1200.0), np.float64(900.0), np.float64(3600.0), np.float64(1200.0), np.float64(900.0), np.float64(7200.0), np.float64(1800.0), np.float64(1800.0)], 'sc': {'beta': np.float64(0.2), 'Ka': 2400, 'beta_ba': np.float64(0.0), 'Ka_ba': 0}}
+Combined tuning wOBA RMSE change %: -2.72
+   obp -1.94%
+   hr -3.94%
+   so -7.25%
+  greedy step: + e_milb     tuning wOBA RMSE 0.03830 (-3.39% vs Marcel)
+  greedy step: + d_aging    tuning wOBA RMSE 0.03785 (-4.51% vs Marcel)
+  greedy step: + a_statcast tuning wOBA RMSE 0.03767 (-4.98% vs Marcel)
+Greedy combined (amendment): ['e_milb', 'd_aging', 'a_statcast'] {'milb_m': 1.0, 'aging': ['fit', 'fit', 'fit', 'fit', 'fit', 'fit', 'tango', 'fit', 'fit', 'fit', 'fit'], 'sc': {'beta': np.float64(0.4), 'Ka': 2400, 'beta_ba': np.float64(0.2), 'Ka_ba': 2400}}
+   woba -4.98%
+   obp -4.27%
+   hr -3.94%
+   so -7.04%
+
+--derive-only: stopping before the test seasons.

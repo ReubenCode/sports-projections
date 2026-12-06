@@ -1,0 +1,262 @@
+study shots 2017-26: 946769 (668884 SOG); season xG scales derive: {2017: 0.986, 2018: 1.018, 2019: 1.021, 2020: 1.026, 2021: 1.004, 2022: 0.963}
+time-to-net quintile cuts (derive, non-TIP non-REB; distance / relative speed): [23.78 37.1  49.12 61.36] | distance-only cuts (ft): [19.03 31.06 42.05 54.2 ]
+share of study shots: tip 0.0999, reb 0.0486, lat 0.0253, close_fast 0.0460, reflex 0.1912, fast 0.1699
+  xG-model rebound flag share 0.0853; REB is a subset of it: True
+starts: 22104 (204 goalies); share of study shots faced by the starter 0.971
+  start-level state counts (all seasons, no outcomes):
+    F1 goalie back-to-back: goalie b2b 452, not b2b 21652
+    F2 consecutive starts: 1 12027, 2-3 6971, 4-6 2421, 7-10 560, 11+ 125
+    F3 previous start SOG: none 861, <25 5203, 25-29 5579, 30-34 5318, 35-39 3235, 40+ 1908
+    F4 days since last start: none 861, 1 452, 2 6446, 3 4285, 4-6 6214, 7-13 2760, 14+ 1086
+    team b2b with a fresh goalie: 3065; team b2b total 3517
+
+================ TUNING (targets 2018-19..2022-23) ================
+  Marcel K 22400: derive RMSE 0.01265 (390 goalie-seasons)
+  R1 reflex split: b -0.3, K 100000: RMSE 0.01264; R2 reflex GSAx: b -0.8, K 50000: RMSE 0.01263
+  team inputs: movers among derive rows 109 of 390; rows with pbp 390
+  T1: c 0.35, K_t None: RMSE 0.01258 (Marcel 0.01265)
+  T2: c 0.6, K_t None: RMSE 0.01255 (Marcel 0.01265)
+  T3: c 1.3, K_t 8000: RMSE 0.01250 (Marcel 0.01265)
+  T4: c 0.9, K_t 16000: RMSE 0.01264 (Marcel 0.01265)
+  Part 2 baseline B: log loss by K_R 0: 0.221759, 10: 0.221054, 20: 0.220995, 40: 0.220927, 80: 0.220858, 160: 0.220793, 320: 0.220740, 640: 0.220705, 1280: 0.220690, inf: 0.220725 -> K_R 1280
+  F1 goalie back-to-back: factors goalie b2b 1.001, not b2b 0.998; derive log loss 0.220689 (B 0.220690)
+  F2 consecutive starts: factors 1 0.993, 2-3 1.011, 4-6 0.989, 7-10 1.020, 11+ 0.931; derive log loss 0.220684 (B 0.220690)
+  F3 previous start SOG: factors none 1.003, <25 0.994, 25-29 1.011, 30-34 0.989, 35-39 0.991, 40+ 1.012; derive log loss 0.220685 (B 0.220690)
+  F4 days since last start: factors none 1.003, 1 1.001, 2 0.999, 3 1.002, 4-6 0.994, 7-13 1.003, 14+ 0.989; derive log loss 0.220688 (B 0.220690)
+
+-- PART 1A league facts, derive 2017-18..2022-23: 610416 attempts, 443699 SOG, 186 goalies
+  TIP (tip-in / deflected)               goalies 177 SOG   32602 (0.073)  save% 0.8335 [0.8288, 0.8383]  goals/xG 1.000 [0.972, 1.029]
+  REB (0-3 s after a saved shot)         goalies 174 SOG   21977 (0.050)  save% 0.7598 [0.7513, 0.7673]  goals/xG 1.016 [0.984, 1.049]
+  LAT (REB, angle change > 30 deg)       goalies 171 SOG   10875 (0.025)  save% 0.7130 [0.7027, 0.7228]  goals/xG 1.303 [1.256, 1.349]
+  REB not lateral                        goalies 166 SOG   11102 (0.025)  save% 0.8056 [0.7956, 0.8148]  goals/xG 0.770 [0.734, 0.810]
+  CLOSE-FAST (slap/snap <= 25 ft)        goalies 170 SOG   19590 (0.044)  save% 0.8092 [0.8025, 0.8154]  goals/xG 1.027 [0.992, 1.065]
+  REFLEX (TIP or REB or CLOSE-FAST)      goalies 181 SOG   72645 (0.164)  save% 0.8064 [0.8029, 0.8098]  goals/xG 1.009 [0.990, 1.029]
+  REST                                   goalies 186 SOG  371054 (0.836)  save% 0.9286 [0.9272, 0.9300]  goals/xG 0.995 [0.977, 1.014]
+  time-to-net Q1                         goalies 184 SOG   85740 (0.193)  save% 0.8452 [0.8417, 0.8484]  goals/xG 0.983 [0.963, 1.005]
+  time-to-net Q2                         goalies 184 SOG   77678 (0.175)  save% 0.8887 [0.8856, 0.8915]  goals/xG 1.113 [1.086, 1.142]
+  time-to-net Q3                         goalies 183 SOG   76781 (0.173)  save% 0.9376 [0.9355, 0.9397]  goals/xG 1.008 [0.974, 1.043]
+  time-to-net Q4                         goalies 182 SOG   73882 (0.167)  save% 0.9679 [0.9664, 0.9694]  goals/xG 0.813 [0.778, 0.852]
+  time-to-net Q5                         goalies 182 SOG   76563 (0.173)  save% 0.9849 [0.9840, 0.9857]  goals/xG 0.869 [0.821, 0.919]
+  distance-only Q1                       goalies 184 SOG   85256 (0.192)  save% 0.8499 [0.8464, 0.8532]  goals/xG 0.972 [0.951, 0.993]
+  distance-only Q2                       goalies 184 SOG   78087 (0.176)  save% 0.8893 [0.8862, 0.8923]  goals/xG 1.111 [1.082, 1.141]
+  distance-only Q3                       goalies 184 SOG   77235 (0.174)  save% 0.9356 [0.9334, 0.9375]  goals/xG 1.039 [1.008, 1.076]
+  distance-only Q4                       goalies 182 SOG   74173 (0.167)  save% 0.9667 [0.9650, 0.9683]  goals/xG 0.814 [0.777, 0.854]
+  distance-only Q5                       goalies 181 SOG   75893 (0.171)  save% 0.9823 [0.9813, 0.9833]  goals/xG 0.903 [0.849, 0.954]
+  REFLEX (TIP or REB or CLOSE-FAST) - REST: save% -0.1222 [-0.1258, -0.1187]  goals/xG +0.014 [-0.011, +0.038]
+  LAT (REB, angle change > 30 deg) - REB not lateral: save% -0.0926 [-0.1035, -0.0806]  goals/xG +0.533 [+0.479, +0.586]
+  time-to-net Q1 - time-to-net Q5: save% -0.1396 [-0.1432, -0.1363]  goals/xG +0.114 [+0.065, +0.166]
+  distance-only Q1 - distance-only Q5: save% -0.1324 [-0.1359, -0.1291]  goals/xG +0.068 [+0.019, +0.124]
+
+-- PART 1A 5v5 only, derive 2017-18..2022-23: 481957 attempts, 348806 SOG, 186 goalies
+  5v5 REFLEX                             goalies 181 SOG   54779 (0.157)  save% 0.8222 [0.8182, 0.8259]  goals/xG 1.021 [0.999, 1.044]
+  5v5 REST                               goalies 186 SOG  294027 (0.843)  save% 0.9358 [0.9345, 0.9370]  goals/xG 0.989 [0.971, 1.009]
+  5v5 LAT                                goalies 167 SOG    8312 (0.024)  save% 0.7369 [0.7267, 0.7468]  goals/xG 1.305 [1.251, 1.357]
+  5v5 REB not lateral                    goalies 162 SOG    8188 (0.023)  save% 0.8111 [0.8005, 0.8212]  goals/xG 0.821 [0.777, 0.866]
+  5v5 REFLEX - 5v5 REST: save% -0.1135 [-0.1174, -0.1100]  goals/xG +0.032 [+0.005, +0.058]
+  5v5 LAT - 5v5 REB not lateral: save% -0.0742 [-0.0857, -0.0622]  goals/xG +0.483 [+0.424, +0.542]
+  REB angle change (deg) distribution: p25 13, p50 31, p75 55, p90 80
+
+== PART 1B PRIMARY (derive 2017-18..2022-23): ratio scale, simulated chance null (1000 draws) ==
+  S1 REFLEX - REST, 1000+ SOG: 197 goalie-seasons (76 goalies; 197 valid), mean SOG label1/label0 232/1198, mean split (goals/xG) +0.032
+    spread: sd observed 0.2025 vs chance 0.1748 (analytic 0.1748); p 0.003; true var 1.05e-02 (analytic 1.05e-02, goalie-bootstrap 95% [3.32e-03, 1.76e-02]) -> sd true 0.1023; shots for signal = noise 3985 all SOG in split (lower bound 2372) = 639 SOG of the label-1 class
+    split year to year: 102 pairs, r +0.185, chance 95% [-0.207, +0.196], p 0.035; split half r +0.180, chance [-0.146, +0.144], p 0.009
+    label-1 goals/xG level: year to year r +0.094 vs chance given his overall level each season: mean +0.044 (97.5% +0.215), p 0.300; sd observed 0.1621, luck (analytic) 0.1399, sd true 0.0818, shots for signal = noise 636; split half r (raw) +0.017
+  S1 REFLEX - REST, 500+ SOG: 362 goalie-seasons (110 goalies; 362 valid), mean SOG label1/label0 182/932, mean split (goals/xG) +0.024
+    spread: sd observed 0.2370 vs chance 0.2096 (analytic 0.2097); p 0.001; true var 1.23e-02 (analytic 1.22e-02, goalie-bootstrap 95% [3.61e-03, 2.05e-02]) -> sd true 0.1108; shots for signal = noise 3428 all SOG in split (lower bound 2053) = 554 SOG of the label-1 class
+    split year to year: 233 pairs, r +0.136, chance 95% [-0.141, +0.123], p 0.014; split half r +0.117, chance [-0.113, +0.108], p 0.015
+    label-1 goals/xG level: year to year r +0.121 vs chance given his overall level each season: mean +0.043 (97.5% +0.159), p 0.099; sd observed 0.1937, luck (analytic) 0.1673, sd true 0.0976, shots for signal = noise 451; split half r (raw) +0.071
+  S2 FAST - other non-TIP non-REB, 1000+ SOG: 197 goalie-seasons (76 goalies; 197 valid), mean SOG label1/label0 276/984, mean split (goals/xG) -0.005
+    spread: sd observed 0.2075 vs chance 0.1958 (analytic 0.1962); p 0.120; true var 4.70e-03 (analytic 4.56e-03, goalie-bootstrap 95% [-5.26e-03, 1.50e-02]) -> sd true 0.0686; shots for signal = noise 9814 all SOG in split (lower bound 3073) = 2134 SOG of the label-1 class
+    split year to year: 102 pairs, r +0.083, chance 95% [-0.193, +0.192], p 0.181; split half r +0.071, chance [-0.141, +0.138], p 0.170
+    label-1 goals/xG level: year to year r +0.186 vs chance given his overall level each season: mean +0.044 (97.5% +0.230), p 0.060; sd observed 0.1702, luck (analytic) 0.1433, sd true 0.0919, shots for signal = noise 629; split half r (raw) +0.108
+  S2 FAST - other non-TIP non-REB, 500+ SOG: 362 goalie-seasons (110 goalies; 362 valid), mean SOG label1/label0 215/767, mean split (goals/xG) -0.023
+    spread: sd observed 0.2513 vs chance 0.2364 (analytic 0.2364); p 0.050; true var 7.26e-03 (analytic 7.26e-03, goalie-bootstrap 95% [-1.92e-03, 1.77e-02]) -> sd true 0.0852; shots for signal = noise 6452 all SOG in split (lower bound 2650) = 1405 SOG of the label-1 class
+    split year to year: 233 pairs, r +0.017, chance 95% [-0.133, +0.129], p 0.376; split half r +0.110, chance [-0.110, +0.106], p 0.022
+    label-1 goals/xG level: year to year r +0.111 vs chance given his overall level each season: mean +0.042 (97.5% +0.161), p 0.136; sd observed 0.1885, luck (analytic) 0.1719, sd true 0.0773, shots for signal = noise 900; split half r (raw) +0.125
+  S3 LAT - all other, 1000+ SOG: 197 goalie-seasons (76 goalies; 197 valid), mean SOG label1/label0 35/1395, mean split (goals/xG) +0.390
+    spread: sd observed 0.4858 vs chance 0.3485 (analytic 0.3479); p 0.000; true var 1.15e-01 (analytic 1.15e-01, goalie-bootstrap 95% [6.46e-02, 1.62e-01]) -> sd true 0.3384; shots for signal = noise 1452 all SOG in split (lower bound 1026) = 33 SOG of the label-1 class
+    split year to year: 102 pairs, r +0.203, chance 95% [-0.207, +0.186], p 0.017; split half r +0.184, chance [-0.138, +0.148], p 0.008
+    label-1 goals/xG level: year to year r +0.221 vs chance given his overall level each season: mean +0.002 (97.5% +0.192), p 0.016; sd observed 0.4647, luck (analytic) 0.3370, sd true 0.3200, shots for signal = noise 34; split half r (raw) +0.168
+  S3 LAT - all other, 500+ SOG: 362 goalie-seasons (110 goalies; 362 valid), mean SOG label1/label0 27/1087, mean split (goals/xG) +0.370
+    spread: sd observed 0.5229 vs chance 0.4166 (analytic 0.4158); p 0.000; true var 9.99e-02 (analytic 1.01e-01, goalie-bootstrap 95% [5.68e-02, 1.48e-01]) -> sd true 0.3161; shots for signal = noise 1661 all SOG in split (lower bound 1120) = 38 SOG of the label-1 class
+    split year to year: 233 pairs, r +0.183, chance 95% [-0.124, +0.123], p 0.003; split half r +0.135, chance [-0.109, +0.115], p 0.010
+    label-1 goals/xG level: year to year r +0.166 vs chance given his overall level each season: mean +0.009 (97.5% +0.134), p 0.007; sd observed 0.5067, luck (analytic) 0.4026, sd true 0.3077, shots for signal = noise 37; split half r (raw) +0.128
+  team/rink check: S1 split (goals/xG) of the two goalies of a team-season (500+ SOG each for that team): 160 pairs, r +0.094 [-0.044, +0.227], chance 95% [-0.044, +0.242], p 0.551
+  reference overall goals/xG, 1000+: 197 goalie-seasons, sd observed 0.1077, luck 0.0841, sd true 0.0673, shots for signal = noise 2137; year to year r +0.122 (102 pairs)
+  reference overall goals/xG, 500+: 362 goalie-seasons, sd observed 0.1237, luck 0.1001, sd true 0.0727, shots for signal = noise 1823; year to year r +0.130 (233 pairs)
+
+== PART 1B AS WRITTEN (derive 2017-18..2022-23; biased: per-SOG split mixes overall skill, label-shuffle null too narrow; PREREG_ADDENDUM A1) permutations 1000 ==
+  S1 REFLEX - REST, 1000+ SOG: 197 goalie-seasons (76 goalies; 197 with both groups), mean SOG label1/label0 232/1198, mean D -0.0024
+    spread: sd observed 0.0311 vs chance 0.0202 (analytic 0.0279); p 0.000; true var 5.62e-04 (analytic 1.89e-04, 95% [2.12e-05, 3.71e-04]) -> sd true 0.0237; shots for signal = noise 1905 (lower bound 2883)
+    split year to year: 102 pairs, r +0.135, chance 95% [-0.198, +0.197], p 0.097; split half r +0.051, chance [-0.147, +0.135], p 0.242
+    label-1 GSAx level: year to year r +0.097 vs chance mean +0.034 (97.5% +0.225), p 0.258; split half r -0.003 vs chance mean +0.025, p 0.642; sd observed 0.0304, true (analytic) 0.0141, shots for signal = noise 791
+  S1 REFLEX - REST, 500+ SOG: 362 goalie-seasons (110 goalies; 362 with both groups), mean SOG label1/label0 182/932, mean D -0.0035
+    spread: sd observed 0.0377 vs chance 0.0244 (analytic 0.0333); p 0.000; true var 8.25e-04 (analytic 3.11e-04, 95% [1.11e-04, 4.98e-04]) -> sd true 0.0287; shots for signal = noise 1293 (lower bound 2143)
+    split year to year: 233 pairs, r +0.130, chance 95% [-0.132, +0.127], p 0.023; split half r +0.082, chance [-0.102, +0.115], p 0.084
+    label-1 GSAx level: year to year r +0.123 vs chance mean +0.027 (97.5% +0.158), p 0.073; split half r +0.065 vs chance mean +0.026, p 0.243; sd observed 0.0369, true (analytic) 0.0184, shots for signal = noise 470
+  S2 FAST - other non-TIP non-REB, 1000+ SOG: 197 goalie-seasons (76 goalies; 197 with both groups), mean SOG label1/label0 276/984, mean D +0.0028
+    spread: sd observed 0.0261 vs chance 0.0190 (analytic 0.0238); p 0.000; true var 3.21e-04 (analytic 1.15e-04, 95% [-1.59e-05, 2.57e-04]) -> sd true 0.0179; shots for signal = noise 2120 (lower bound 2646)
+    split year to year: 102 pairs, r +0.146, chance 95% [-0.186, +0.200], p 0.078; split half r +0.064, chance [-0.133, +0.147], p 0.198
+    label-1 GSAx level: year to year r +0.197 vs chance mean +0.064 (97.5% +0.243), p 0.073; split half r +0.100 vs chance mean +0.049, p 0.249; sd observed 0.0266, true (analytic) 0.0141, shots for signal = noise 670
+  S2 FAST - other non-TIP non-REB, 500+ SOG: 362 goalie-seasons (110 goalies; 362 with both groups), mean SOG label1/label0 215/767, mean D +0.0025
+    spread: sd observed 0.0303 vs chance 0.0229 (analytic 0.0285); p 0.000; true var 3.94e-04 (analytic 1.08e-04, 95% [-2.13e-05, 2.44e-04]) -> sd true 0.0199; shots for signal = noise 1736 (lower bound 2805)
+    split year to year: 233 pairs, r +0.056, chance 95% [-0.134, +0.122], p 0.189; split half r +0.120, chance [-0.119, +0.118], p 0.023
+    label-1 GSAx level: year to year r +0.118 vs chance mean +0.056 (97.5% +0.181), p 0.169; split half r +0.127 vs chance mean +0.033, p 0.047; sd observed 0.0298, true (analytic) 0.0125, shots for signal = noise 848
+  S3 LAT - all other, 1000+ SOG: 197 goalie-seasons (76 goalies; 197 with both groups), mean SOG label1/label0 35/1395, mean D -0.0786
+    spread: sd observed 0.1001 vs chance 0.0551 (analytic 0.0746); p 0.000; true var 6.98e-03 (analytic 4.45e-03, 95% [2.59e-03, 6.31e-03]) -> sd true 0.0835; shots for signal = noise 1098 (lower bound 1213)
+    split year to year: 102 pairs, r +0.201, chance 95% [-0.193, +0.194], p 0.022; split half r +0.165, chance [-0.138, +0.143], p 0.005
+    label-1 GSAx level: year to year r +0.204 vs chance mean -0.002 (97.5% +0.203), p 0.025; split half r +0.160 vs chance mean +0.004, p 0.014; sd observed 0.0991, true (analytic) 0.0657, shots for signal = noise 39
+  S3 LAT - all other, 500+ SOG: 362 goalie-seasons (110 goalies; 362 with both groups), mean SOG label1/label0 27/1087, mean D -0.0775
+    spread: sd observed 0.1090 vs chance 0.0665 (analytic 0.0907); p 0.000; true var 7.46e-03 (analytic 3.66e-03, 95% [1.83e-03, 5.48e-03]) -> sd true 0.0864; shots for signal = noise 1047 (lower bound 1427)
+    split year to year: 233 pairs, r +0.165, chance 95% [-0.144, +0.134], p 0.006; split half r +0.119, chance [-0.113, +0.110], p 0.018
+    label-1 GSAx level: year to year r +0.158 vs chance mean +0.001 (97.5% +0.134), p 0.012; split half r +0.118 vs chance mean +0.000, p 0.022; sd observed 0.1085, true (analytic) 0.0603, shots for signal = noise 47
+  reference overall GSAx/SOG, 1000+: 197 goalie-seasons, sd observed 0.0098, luck 0.0077, sd true 0.0062, shots for signal = noise 2098; year to year r +0.124 (102 pairs)
+  reference overall GSAx/SOG, 500+: 362 goalie-seasons, sd observed 0.0113, luck 0.0092, sd true 0.0066, shots for signal = noise 1851; year to year r +0.124 (233 pairs)
+
+-- PART 2A goals / scaled xG, derive 2017-18..2022-23: 592228 attempts, 430427 SOG, 172 goalies
+  F1 goalie back-to-back: goalie b2b     goalies 106 SOG   11604 (0.027)  save% 0.9127 [0.9079, 0.9172]  goals/xG 0.971 [0.920, 1.027]
+  F1 goalie back-to-back: not b2b        goalies 172 SOG  418823 (0.973)  save% 0.9089 [0.9075, 0.9102]  goals/xG 0.997 [0.982, 1.012]
+  F1 goalie back-to-back: goalie b2b - F1 goalie back-to-back: not b2b: save% +0.0038 [-0.0009, +0.0083]  goals/xG -0.026 [-0.078, +0.031]
+
+-- PART 2A goals / own-season level, derive 2017-18..2022-23: 592228 attempts, 430427 SOG, 172 goalies
+  F1 goalie back-to-back: goalie b2b     goalies 106 SOG   11604 (0.027)  save% 0.9127 [0.9079, 0.9172]  goals/xG 0.971 [0.923, 1.027]
+  F1 goalie back-to-back: not b2b        goalies 172 SOG  418823 (0.973)  save% 0.9089 [0.9075, 0.9102]  goals/xG 1.001 [0.999, 1.002]
+  F1 goalie back-to-back: goalie b2b - F1 goalie back-to-back: not b2b: save% +0.0038 [-0.0009, +0.0083]  goals/xG -0.030 [-0.079, +0.028]
+
+-- PART 2A goals / scaled xG, derive 2017-18..2022-23: 592228 attempts, 430427 SOG, 172 goalies
+  F2 consecutive starts: 1               goalies 172 SOG  225442 (0.524)  save% 0.9086 [0.9071, 0.9102]  goals/xG 0.994 [0.979, 1.009]
+  F2 consecutive starts: 2-3             goalies 144 SOG  137418 (0.319)  save% 0.9089 [0.9069, 0.9109]  goals/xG 1.005 [0.983, 1.028]
+  F2 consecutive starts: 4-6             goalies 108 SOG   51729 (0.120)  save% 0.9102 [0.9076, 0.9126]  goals/xG 0.982 [0.956, 1.012]
+  F2 consecutive starts: 7-10            goalies  73 SOG   12868 (0.030)  save% 0.9093 [0.9044, 0.9141]  goals/xG 1.007 [0.955, 1.064]
+  F2 consecutive starts: 11+             goalies  25 SOG    2970 (0.007)  save% 0.9131 [0.9006, 0.9252]  goals/xG 0.961 [0.823, 1.118]
+  F2 consecutive starts: 2-3 - F2 consecutive starts: 1: save% +0.0003 [-0.0017, +0.0022]  goals/xG +0.011 [-0.010, +0.034]
+  F2 consecutive starts: 4-6 - F2 consecutive starts: 1: save% +0.0016 [-0.0010, +0.0043]  goals/xG -0.012 [-0.038, +0.019]
+  F2 consecutive starts: 7-10 - F2 consecutive starts: 1: save% +0.0007 [-0.0041, +0.0054]  goals/xG +0.013 [-0.040, +0.067]
+  F2 consecutive starts: 11+ - F2 consecutive starts: 1: save% +0.0045 [-0.0081, +0.0164]  goals/xG -0.033 [-0.170, +0.123]
+
+-- PART 2A goals / own-season level, derive 2017-18..2022-23: 592228 attempts, 430427 SOG, 172 goalies
+  F2 consecutive starts: 1               goalies 172 SOG  225442 (0.524)  save% 0.9086 [0.9071, 0.9102]  goals/xG 0.986 [0.979, 0.994]
+  F2 consecutive starts: 2-3             goalies 144 SOG  137418 (0.319)  save% 0.9089 [0.9069, 0.9109]  goals/xG 1.019 [1.006, 1.033]
+  F2 consecutive starts: 4-6             goalies 108 SOG   51729 (0.120)  save% 0.9102 [0.9076, 0.9126]  goals/xG 1.005 [0.983, 1.027]
+  F2 consecutive starts: 7-10            goalies  73 SOG   12868 (0.030)  save% 0.9093 [0.9044, 0.9141]  goals/xG 1.036 [0.985, 1.091]
+  F2 consecutive starts: 11+             goalies  25 SOG    2970 (0.007)  save% 0.9131 [0.9006, 0.9252]  goals/xG 0.987 [0.864, 1.119]
+  F2 consecutive starts: 2-3 - F2 consecutive starts: 1: save% +0.0003 [-0.0017, +0.0022]  goals/xG +0.033 [+0.013, +0.053]
+  F2 consecutive starts: 4-6 - F2 consecutive starts: 1: save% +0.0016 [-0.0010, +0.0043]  goals/xG +0.019 [-0.006, +0.045]
+  F2 consecutive starts: 7-10 - F2 consecutive starts: 1: save% +0.0007 [-0.0041, +0.0054]  goals/xG +0.050 [-0.002, +0.104]
+  F2 consecutive starts: 11+ - F2 consecutive starts: 1: save% +0.0045 [-0.0081, +0.0164]  goals/xG +0.001 [-0.123, +0.134]
+
+-- PART 2A goals / scaled xG, derive 2017-18..2022-23: 592228 attempts, 430427 SOG, 172 goalies
+  F3 previous start SOG: none            goalies 172 SOG   18097 (0.042)  save% 0.9081 [0.9039, 0.9121]  goals/xG 0.996 [0.953, 1.040]
+  F3 previous start SOG: <25             goalies 139 SOG   83394 (0.194)  save% 0.9090 [0.9066, 0.9113]  goals/xG 0.993 [0.968, 1.019]
+  F3 previous start SOG: 25-29           goalies 140 SOG  102500 (0.238)  save% 0.9086 [0.9063, 0.9109]  goals/xG 1.000 [0.976, 1.026]
+  F3 previous start SOG: 30-34           goalies 146 SOG  108943 (0.253)  save% 0.9098 [0.9079, 0.9118]  goals/xG 0.987 [0.964, 1.012]
+  F3 previous start SOG: 35-39           goalies 136 SOG   71475 (0.166)  save% 0.9093 [0.9070, 0.9115]  goals/xG 0.996 [0.972, 1.020]
+  F3 previous start SOG: 40+             goalies 131 SOG   46018 (0.107)  save% 0.9076 [0.9049, 0.9101]  goals/xG 1.014 [0.986, 1.046]
+  F3 previous start SOG: none - F3 previous start SOG: 25-29: save% -0.0005 [-0.0047, +0.0038]  goals/xG -0.005 [-0.049, +0.043]
+  F3 previous start SOG: <25 - F3 previous start SOG: 25-29: save% +0.0003 [-0.0024, +0.0030]  goals/xG -0.007 [-0.038, +0.026]
+  F3 previous start SOG: 30-34 - F3 previous start SOG: 25-29: save% +0.0012 [-0.0014, +0.0038]  goals/xG -0.013 [-0.040, +0.016]
+  F3 previous start SOG: 35-39 - F3 previous start SOG: 25-29: save% +0.0007 [-0.0018, +0.0032]  goals/xG -0.005 [-0.034, +0.027]
+  F3 previous start SOG: 40+ - F3 previous start SOG: 25-29: save% -0.0010 [-0.0043, +0.0022]  goals/xG +0.014 [-0.022, +0.052]
+
+-- PART 2A goals / own-season level, derive 2017-18..2022-23: 592228 attempts, 430427 SOG, 172 goalies
+  F3 previous start SOG: none            goalies 172 SOG   18097 (0.042)  save% 0.9081 [0.9039, 0.9121]  goals/xG 0.937 [0.903, 0.975]
+  F3 previous start SOG: <25             goalies 139 SOG   83394 (0.194)  save% 0.9090 [0.9066, 0.9113]  goals/xG 0.992 [0.973, 1.013]
+  F3 previous start SOG: 25-29           goalies 140 SOG  102500 (0.238)  save% 0.9086 [0.9063, 0.9109]  goals/xG 1.008 [0.991, 1.025]
+  F3 previous start SOG: 30-34           goalies 146 SOG  108943 (0.253)  save% 0.9098 [0.9079, 0.9118]  goals/xG 0.996 [0.980, 1.013]
+  F3 previous start SOG: 35-39           goalies 136 SOG   71475 (0.166)  save% 0.9093 [0.9070, 0.9115]  goals/xG 1.003 [0.984, 1.024]
+  F3 previous start SOG: 40+             goalies 131 SOG   46018 (0.107)  save% 0.9076 [0.9049, 0.9101]  goals/xG 1.025 [1.001, 1.053]
+  F3 previous start SOG: none - F3 previous start SOG: 25-29: save% -0.0005 [-0.0047, +0.0038]  goals/xG -0.071 [-0.109, -0.030]
+  F3 previous start SOG: <25 - F3 previous start SOG: 25-29: save% +0.0003 [-0.0024, +0.0030]  goals/xG -0.016 [-0.047, +0.016]
+  F3 previous start SOG: 30-34 - F3 previous start SOG: 25-29: save% +0.0012 [-0.0014, +0.0038]  goals/xG -0.012 [-0.038, +0.015]
+  F3 previous start SOG: 35-39 - F3 previous start SOG: 25-29: save% +0.0007 [-0.0018, +0.0032]  goals/xG -0.005 [-0.033, +0.025]
+  F3 previous start SOG: 40+ - F3 previous start SOG: 25-29: save% -0.0010 [-0.0043, +0.0022]  goals/xG +0.017 [-0.018, +0.053]
+
+-- PART 2A goals / scaled xG, derive 2017-18..2022-23: 592228 attempts, 430427 SOG, 172 goalies
+  F4 days since last start: none         goalies 172 SOG   18097 (0.042)  save% 0.9081 [0.9039, 0.9121]  goals/xG 0.996 [0.953, 1.040]
+  F4 days since last start: 1            goalies 106 SOG   11604 (0.027)  save% 0.9127 [0.9079, 0.9172]  goals/xG 0.971 [0.920, 1.027]
+  F4 days since last start: 2            goalies 135 SOG  130366 (0.303)  save% 0.9096 [0.9076, 0.9114]  goals/xG 0.995 [0.973, 1.017]
+  F4 days since last start: 3            goalies 128 SOG   81848 (0.190)  save% 0.9087 [0.9060, 0.9112]  goals/xG 1.002 [0.973, 1.030]
+  F4 days since last start: 4-6          goalies 142 SOG  112806 (0.262)  save% 0.9088 [0.9070, 0.9107]  goals/xG 0.993 [0.975, 1.011]
+  F4 days since last start: 7-13         goalies 142 SOG   54365 (0.126)  save% 0.9073 [0.9050, 0.9096]  goals/xG 1.011 [0.986, 1.036]
+  F4 days since last start: 14+          goalies 137 SOG   21341 (0.050)  save% 0.9098 [0.9057, 0.9141]  goals/xG 0.980 [0.937, 1.024]
+  F4 days since last start: none - F4 days since last start: 2: save% -0.0015 [-0.0058, +0.0027]  goals/xG +0.001 [-0.045, +0.049]
+  F4 days since last start: 1 - F4 days since last start: 2: save% +0.0031 [-0.0020, +0.0079]  goals/xG -0.024 [-0.079, +0.036]
+  F4 days since last start: 3 - F4 days since last start: 2: save% -0.0009 [-0.0035, +0.0017]  goals/xG +0.007 [-0.020, +0.035]
+  F4 days since last start: 4-6 - F4 days since last start: 2: save% -0.0007 [-0.0028, +0.0015]  goals/xG -0.002 [-0.027, +0.021]
+  F4 days since last start: 7-13 - F4 days since last start: 2: save% -0.0022 [-0.0048, +0.0004]  goals/xG +0.016 [-0.013, +0.045]
+  F4 days since last start: 14+ - F4 days since last start: 2: save% +0.0002 [-0.0042, +0.0046]  goals/xG -0.014 [-0.062, +0.035]
+
+-- PART 2A goals / own-season level, derive 2017-18..2022-23: 592228 attempts, 430427 SOG, 172 goalies
+  F4 days since last start: none         goalies 172 SOG   18097 (0.042)  save% 0.9081 [0.9039, 0.9121]  goals/xG 0.937 [0.903, 0.975]
+  F4 days since last start: 1            goalies 106 SOG   11604 (0.027)  save% 0.9127 [0.9079, 0.9172]  goals/xG 0.971 [0.923, 1.027]
+  F4 days since last start: 2            goalies 135 SOG  130366 (0.303)  save% 0.9096 [0.9076, 0.9114]  goals/xG 1.014 [1.002, 1.028]
+  F4 days since last start: 3            goalies 128 SOG   81848 (0.190)  save% 0.9087 [0.9060, 0.9112]  goals/xG 1.019 [0.999, 1.039]
+  F4 days since last start: 4-6          goalies 142 SOG  112806 (0.262)  save% 0.9088 [0.9070, 0.9107]  goals/xG 1.002 [0.987, 1.017]
+  F4 days since last start: 7-13         goalies 142 SOG   54365 (0.126)  save% 0.9073 [0.9050, 0.9096]  goals/xG 0.988 [0.969, 1.008]
+  F4 days since last start: 14+          goalies 137 SOG   21341 (0.050)  save% 0.9098 [0.9057, 0.9141]  goals/xG 0.940 [0.904, 0.976]
+  F4 days since last start: none - F4 days since last start: 2: save% -0.0015 [-0.0058, +0.0027]  goals/xG -0.077 [-0.114, -0.036]
+  F4 days since last start: 1 - F4 days since last start: 2: save% +0.0031 [-0.0020, +0.0079]  goals/xG -0.043 [-0.098, +0.017]
+  F4 days since last start: 3 - F4 days since last start: 2: save% -0.0009 [-0.0035, +0.0017]  goals/xG +0.004 [-0.022, +0.031]
+  F4 days since last start: 4-6 - F4 days since last start: 2: save% -0.0007 [-0.0028, +0.0015]  goals/xG -0.012 [-0.035, +0.009]
+  F4 days since last start: 7-13 - F4 days since last start: 2: save% -0.0022 [-0.0048, +0.0004]  goals/xG -0.026 [-0.051, -0.002]
+  F4 days since last start: 14+ - F4 days since last start: 2: save% +0.0002 [-0.0042, +0.0046]  goals/xG -0.074 [-0.115, -0.033]
+
+-- PART 2A team b2b split, goals / scaled xG, derive 2017-18..2022-23: 592228 attempts, 430427 SOG, 172 goalies
+  goalie b2b                             goalies 106 SOG   11604 (0.027)  save% 0.9127 [0.9079, 0.9172]  goals/xG 0.971 [0.920, 1.027]
+  team b2b, fresh goalie                 goalies 158 SOG   61183 (0.142)  save% 0.9065 [0.9038, 0.9092]  goals/xG 1.012 [0.982, 1.041]
+  no b2b                                 goalies 164 SOG  357640 (0.831)  save% 0.9093 [0.9078, 0.9107]  goals/xG 0.994 [0.979, 1.011]
+  goalie b2b - no b2b: save% +0.0034 [-0.0013, +0.0079]  goals/xG -0.024 [-0.076, +0.033]
+  team b2b, fresh goalie - no b2b: save% -0.0028 [-0.0056, +0.0000]  goals/xG +0.017 [-0.013, +0.049]
+
+-- PART 2A team b2b split, goals / own-season level, derive 2017-18..2022-23: 592228 attempts, 430427 SOG, 172 goalies
+  goalie b2b                             goalies 106 SOG   11604 (0.027)  save% 0.9127 [0.9079, 0.9172]  goals/xG 0.971 [0.923, 1.027]
+  team b2b, fresh goalie                 goalies 158 SOG   61183 (0.142)  save% 0.9065 [0.9038, 0.9092]  goals/xG 0.983 [0.960, 1.006]
+  no b2b                                 goalies 164 SOG  357640 (0.831)  save% 0.9093 [0.9078, 0.9107]  goals/xG 1.004 [0.999, 1.009]
+  goalie b2b - no b2b: save% +0.0034 [-0.0013, +0.0079]  goals/xG -0.033 [-0.084, +0.024]
+  team b2b, fresh goalie - no b2b: save% -0.0028 [-0.0056, +0.0000]  goals/xG -0.020 [-0.048, +0.007]
+
+== PART 3A (derive targets 2018-19..2022-23) ==
+  tandems (two goalies 500+ SOG, same team-season): 160 pairs; r(dev) +0.188 [+0.033, +0.333], chance 95% [-0.154, +0.148], p 0.005
+  tandems (two goalies 500+ SOG, same team-season): 160 pairs; r(g) +0.206 [+0.049, +0.357], chance 95% [-0.161, +0.146], p 0.003
+  movers: 55 goalie-seasons (38 goalies), 500+ SOG both seasons; shot-weighted r with next season (CI: goalie bootstrap)
+    dev_Y vs marcel       r -0.009 [-0.356, +0.242] (n 55)
+    dev_Y vs own_dev      r -0.169 [-0.417, +0.062] (n 55)
+    dev_Y vs own_g        r -0.101 [-0.331, +0.108] (n 55)
+    dev_Y vs new_oth_dev  r +0.293 [+0.030, +0.507] (n 53)
+    dev_Y vs new_oth_g    r +0.214 [-0.062, +0.447] (n 53)
+    dev_Y vs old_oth_dev  r +0.248 [-0.041, +0.482] (n 55)
+    dev_Y vs old_oth_g    r +0.281 [+0.012, +0.515] (n 55)
+    dev_Y vs new_q        r +0.172 [-0.092, +0.433] (n 53)
+    dev_Y vs old_q        r -0.215 [-0.469, +0.064] (n 55)
+    g_Y vs marcel       r -0.010 [-0.314, +0.232] (n 55)
+    g_Y vs own_dev      r -0.198 [-0.439, +0.036] (n 55)
+    g_Y vs own_g        r -0.129 [-0.351, +0.088] (n 55)
+    g_Y vs new_oth_dev  r +0.232 [-0.061, +0.506] (n 53)
+    g_Y vs new_oth_g    r +0.224 [-0.100, +0.499] (n 53)
+    g_Y vs old_oth_dev  r +0.242 [-0.022, +0.459] (n 55)
+    g_Y vs old_oth_g    r +0.285 [+0.028, +0.510] (n 55)
+    g_Y vs new_q        r +0.017 [-0.280, +0.330] (n 53)
+    g_Y vs old_q        r -0.247 [-0.511, +0.051] (n 55)
+    joint WLS dev_Y (n 53): const +0.003 [-0.001, +0.006], Marcel +0.177 [-1.476, +1.226], new-team others +0.336 [+0.002, +0.666], old-team others +0.142 [-0.174, +0.368]
+  stayers: 178 goalie-seasons (75 goalies), 500+ SOG both seasons; shot-weighted r with next season (CI: goalie bootstrap)
+    dev_Y vs marcel       r +0.327 [+0.180, +0.455] (n 178)
+    dev_Y vs own_dev      r +0.266 [+0.138, +0.399] (n 178)
+    dev_Y vs own_g        r +0.152 [+0.006, +0.268] (n 178)
+    dev_Y vs new_oth_dev  r +0.102 [-0.059, +0.229] (n 178)
+    dev_Y vs new_oth_g    r +0.072 [-0.081, +0.206] (n 178)
+    dev_Y vs old_oth_dev  r +0.102 [-0.059, +0.229] (n 178)
+    dev_Y vs old_oth_g    r +0.072 [-0.081, +0.206] (n 178)
+    dev_Y vs new_q        r +0.219 [+0.066, +0.379] (n 178)
+    dev_Y vs old_q        r +0.219 [+0.066, +0.379] (n 178)
+    g_Y vs marcel       r +0.294 [+0.115, +0.474] (n 178)
+    g_Y vs own_dev      r +0.231 [+0.075, +0.386] (n 178)
+    g_Y vs own_g        r +0.218 [+0.037, +0.377] (n 178)
+    g_Y vs new_oth_dev  r +0.103 [-0.034, +0.239] (n 178)
+    g_Y vs new_oth_g    r +0.145 [+0.001, +0.292] (n 178)
+    g_Y vs old_oth_dev  r +0.103 [-0.034, +0.239] (n 178)
+    g_Y vs old_oth_g    r +0.145 [+0.001, +0.292] (n 178)
+    g_Y vs new_q        r -0.016 [-0.173, +0.128] (n 178)
+    g_Y vs old_q        r -0.016 [-0.173, +0.128] (n 178)
+    joint WLS dev_Y (n 178): const -0.000 [-0.002, +0.001], Marcel +1.552 [+0.798, +2.011], team others +0.084 [-0.042, +0.213]
+
+--derive-only: stopping before any test-season outcome is read.

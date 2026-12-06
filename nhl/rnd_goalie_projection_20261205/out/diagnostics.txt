@@ -1,0 +1,20 @@
+1. year-to-year save %, 1,000+ shots both seasons
+  later season 2011..2016: 125 pairs, r raw 0.210, r vs league 0.208
+  later season 2017..2022: 128 pairs, r raw 0.227, r vs league 0.193
+  later season 2011..2022: 253 pairs, r raw 0.268, r vs league 0.199
+  later season 2023..2025: 76 pairs, r raw 0.222, r vs league 0.195
+  later season 2011..2025: 329 pairs, r raw 0.376, r vs league 0.195
+
+2. year-to-year play-by-play pieces, 1,000+ SOG both seasons (2017-18..2025-26 pairs)
+  178 pairs: r GSAx/shot 0.114; r shot quality faced 0.464; sd g 0.0094, sd q 0.0046
+
+3. test rows: mean projection minus Marcel (shots-weighted), and the aging shift by age band
+  b era trend     mean shift -0.0023, sd of shift 0.0004
+  c shot quality  mean shift +0.0001, sd of shift 0.0008
+  d aging         mean shift -0.0012, sd of shift 0.0012
+  Combined        mean shift -0.0034, sd of shift 0.0016
+  age <25   :  44 rows, aging shift +0.0000, Marcel bias +0.0019, aging bias +0.0019
+  age 25-27 :  56 rows, aging shift -0.0005, Marcel bias +0.0044, aging bias +0.0039
+  age 28-30 :  69 rows, aging shift -0.0014, Marcel bias +0.0037, aging bias +0.0023
+  age 31-33 :  46 rows, aging shift -0.0016, Marcel bias +0.0032, aging bias +0.0016
+  age 34+   :  31 rows, aging shift -0.0028, Marcel bias +0.0023, aging bias -0.0005

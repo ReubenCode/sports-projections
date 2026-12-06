@@ -1,0 +1,524 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><title>Opponent scouting report</title><style>/* Google Fonts (SIL OFL 1.1): IBM Plex Sans, Source Serif 4; latin subset, self-hosted for offline render */
+@font-face {
+  font-family: 'IBM Plex Sans';
+  font-style: italic;
+  font-weight: 400;
+  font-stretch: 100%;
+  font-display: block;
+  src: url(../../fonts/IBMPlexSans-400-italic.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+  font-family: 'IBM Plex Sans';
+  font-style: normal;
+  font-weight: 400;
+  font-stretch: 100%;
+  font-display: block;
+  src: url(../../fonts/IBMPlexSans-400-normal.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+  font-family: 'IBM Plex Sans';
+  font-style: normal;
+  font-weight: 500;
+  font-stretch: 100%;
+  font-display: block;
+  src: url(../../fonts/IBMPlexSans-500-normal.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+  font-family: 'IBM Plex Sans';
+  font-style: normal;
+  font-weight: 700;
+  font-stretch: 100%;
+  font-display: block;
+  src: url(../../fonts/IBMPlexSans-700-normal.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+  font-family: 'Source Serif 4';
+  font-style: italic;
+  font-weight: 400;
+  font-display: block;
+  src: url(../../fonts/SourceSerif4-400-italic.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+  font-family: 'Source Serif 4';
+  font-style: normal;
+  font-weight: 400;
+  font-display: block;
+  src: url(../../fonts/SourceSerif4-400-normal.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+  font-family: 'Source Serif 4';
+  font-style: normal;
+  font-weight: 600;
+  font-display: block;
+  src: url(../../fonts/SourceSerif4-600-normal.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+  font-family: 'Source Serif 4';
+  font-style: normal;
+  font-weight: 700;
+  font-display: block;
+  src: url(../../fonts/SourceSerif4-700-normal.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
+@page { size: 8.5in 11in; margin: 0 }
+* { box-sizing: border-box; margin: 0; padding: 0 }
+html, body { background: #fff; color: #111; }
+body { font-family: 'IBM Plex Sans', sans-serif; font-size: 11.5px; line-height: 1.35;
+       font-feature-settings: 'tnum' 1, 'lnum' 1; -webkit-print-color-adjust: exact; print-color-adjust: exact }
+.page { width: 816px; height: 1056px; padding: 38px 48px 36px; position: relative; overflow: hidden;
+        page-break-after: always; break-after: page; display: flex; flex-direction: column }
+.page:last-child { page-break-after: auto; break-after: auto }
+.mast { display: flex; justify-content: space-between; align-items: baseline; font-size: 10px; letter-spacing: .08em;
+        text-transform: uppercase; color: #555; font-weight: 500 }
+h1 { font-family: 'Source Serif 4', serif; font-weight: 600; font-size: 27px; line-height: 1.15; margin-top: 3px;
+     letter-spacing: -.005em }
+.sub { color: #333; font-size: 11.5px; margin-top: 2px }
+.rule2 { border-top: 2.5px solid #111; margin-top: 7px }
+.rule1 { border-top: 0.75px solid #111 }
+.hair { border-top: 0.6px solid #bdbdbd }
+h2 { font-size: 11.5px; font-weight: 700; letter-spacing: .07em; text-transform: uppercase; margin: 0 0 4px;
+     display: flex; justify-content: space-between; align-items: baseline; gap: 10px }
+h2 .q { font-weight: 400; text-transform: none; letter-spacing: 0; color: #555; font-size: 10.5px; white-space: nowrap }
+.sec { padding-top: 6px; margin-top: 8px; border-top: 0.75px solid #111 }
+.sides { display: flex; justify-content: space-between; font-size: 9.5px; color: #444; margin-top: 1px }
+.find { font-size: 11.5px; margin: -1px 0 5px; color: #111 }
+.find b { font-weight: 700 }
+table { border-collapse: collapse; width: 100% }
+th { font-size: 9.5px; font-weight: 500; text-transform: uppercase; letter-spacing: .04em; color: #555;
+     text-align: right; padding: 3px 0 3px 8px; border-bottom: 0.6px solid #111; vertical-align: bottom;
+     white-space: nowrap }
+td { text-align: right; padding: 1.8px 0 1.8px 8px; white-space: nowrap; vertical-align: baseline }
+th:first-child, td:first-child { padding-left: 0 }
+th.l, td.l { text-align: left }
+table.ag { border-top: 1px solid #111; border-bottom: 1px solid #111 }
+tr.grp td { border-top: 0.6px solid #bdbdbd }
+td.lab { font-size: 9.5px; letter-spacing: .06em; color: #555; text-transform: uppercase; width: 30px }
+.n { color: #4a4a4a; font-size: 9.5px; margin-left: 3px }
+.na { color: #999 }
+.g { color: #444 }
+.sm { font-size: 10px; color: #555 }
+b, .b { font-weight: 700 }
+.keys { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 0 22px }
+.key { font-family: 'Source Serif 4', serif; font-size: 13.5px; line-height: 1.38 }
+.key .kh { font-weight: 700; font-size: 14px; line-height: 1.25; margin-bottom: 3px; display: block }
+.key .kn { font-family: 'IBM Plex Sans', sans-serif; font-weight: 700; margin-right: 4px }
+.cols { display: grid; gap: 0 26px }
+.foot { margin-top: auto; padding-top: 6px; border-top: 0.6px solid #bdbdbd; font-size: 9.5px; color: #555;
+        line-height: 1.38; display: flex; gap: 18px; justify-content: space-between }
+.foot .pg { white-space: nowrap; text-align: right }
+.res { font-weight: 400 } .res.W { font-weight: 700 }
+.legend { font-size: 9.5px; color: #555; display: flex; align-items: center; flex-wrap: wrap; gap: 2px 0; margin-top: 3px }
+.sw { display: inline-block; width: 11px; height: 9px; margin: 0 3px 0 8px; border: 0.5px solid #999 }
+.swl { white-space: nowrap }
+svg text.rk { font: 9px 'IBM Plex Sans', sans-serif; fill: #555 }
+.mapcap { font-size: 10.5px; margin-top: 2px; line-height: 1.3 }
+.mapcap b { font-weight: 700 }
+.note { font-size: 10.5px; color: #333; line-height: 1.38 }
+.inj { font-size: 11px; line-height: 1.45 }
+.inj .st { font-size: 9.5px; font-weight: 700; letter-spacing: .06em }
+</style></head><body><section class="page"><div class="mast"><span>Opponent scouting report</span><span>Data through December 4 &middot; page 1 of 2</span></div><h1>Columbus Blue Jackets at Tampa Bay Lightning</h1><div class="sub">Monday, December 7, 2026 &middot; 7:00 PM ET &middot; Benchmark International Arena &middot; Season series: TBL won 3-1 at CBJ (Nov 12)</div><div class="rule2"></div><div class="sec" style="border-top:0;margin-top:6px;padding-top:4px"><h2>Last five games <span class="q">5v5 xG share = share of the game's 5-on-5 expected goals; 50 = even</span></h2><table class="ag strip"><thead><tr><th class="l">Team</th><th class="l"></th><th colspan="5" style="text-align:center">Last five games, oldest to most recent (score, opponent)</th><th>Last 5</th><th>Season</th></tr></thead><tbody><tr class="grp"><td class="l"><b>CBJ</b></td><td class="l sm">result</td><td><span class="res L">L 2-3</span><span class="n">@ NJD</span></td><td><span class="res OTL">OTL 2-3</span><span class="n">v NJD</span></td><td><span class="res L">L 0-2</span><span class="n">v DET</span></td><td><span class="res W">W 5-3</span><span class="n">@ PIT</span></td><td><span class="res W">W 3-2</span><span class="n">@ CAR</span></td><td><b>2-2-1</b></td><td>11-14-1</td></tr><tr><td class="l sm">23 pts, 7th Metropolitan</td><td class="l sm">5v5 xG share %</td><td>35</td><td>44</td><td>65</td><td>47</td><td>44</td><td><b>47.9</b></td><td>47.9<span class="n">24th</span></td></tr><tr class="grp"><td class="l"><b>TBL</b></td><td class="l sm">result</td><td><span class="res L">L 2-6</span><span class="n">v BUF</span></td><td><span class="res L">L 1-3</span><span class="n">v CAR</span></td><td><span class="res L">L 2-6</span><span class="n">v OTT</span></td><td><span class="res W">W 2-1</span><span class="n">@ FLA</span></td><td><span class="res W">W 2-1</span><span class="n">@ MTL</span></td><td><b>2-3-0</b></td><td>17-8-2</td></tr><tr><td class="l sm">36 pts, 3rd Atlantic</td><td class="l sm">5v5 xG share %</td><td>57</td><td>55</td><td>49</td><td>69</td><td>57</td><td><b>56.4</b></td><td>56.5<span class="n">3rd</span></td></tr></tbody></table><div class="note" style="margin-top:3px">Both teams also play Dec 5 (CBJ at NSH, TBL at OTT), not in this data. One day off for each before this game.</div></div><div class="sec"><h2>Keys to the game <span class="q">each tied to a season number with its sample</span></h2><div class="keys"><div class="key"><span class="kh"><span class="kn">1.</span>Columbus rarely gets a power play</span>Columbus has drawn 63 power plays in 26 games (2.42 a game, 31st of 32) and been short-handed 72 times (2.77 a game, 8th-fewest).</div><div class="key"><span class="kh"><span class="kn">2.</span>Keep Columbus on the outside</span>26.9% of Columbus&#x27;s 5-on-5 unblocked attempts come from within 20 ft of the net (231 of 860), 30th of 32 (league 30.7%). Tampa Bay allows the lowest share in the NHL (26.9%, 212 of 787).</div><div class="key"><span class="kh"><span class="kn">3.</span>Columbus&#x27;s penalty kill gives up chances</span>Columbus allows 0.30 expected goals per 2:00 short-handed, 27th of 32 (league 0.28); PK 75.0% (54 of 72), 23rd. Tampa Bay power play: 19.5% (17 of 87), 25th.</div></div></div><div class="sec"><h2>CBJ lines and pairs <span class="q">from shift charts; zone starts = 5v5 faceoffs with the whole unit on the ice, last 5 games</span></h2><table class="ag"><thead><tr><th class="l"></th><th class="l">Forward lines (L-C-R) and D pairs, @ CAR Dec 3</th><th>5v5 TOI<br>Dec 3</th><th>5v5 TOI<br>last 5 GP</th><th>Games<br>together</th><th>OZ<br>starts</th><th>NZ</th><th>DZ</th><th>OZ %<br>of O+D</th></tr></thead><tbody><tr><td class="lab l">F1</td><td class="l">Knies &ndash; Del Bel Belluz &ndash; Johnson</td><td><b>10:52</b></td><td>55:08</td><td>5</td><td>20</td><td>14</td><td>6</td><td>77<span class="n">26</span></td></tr><tr><td class="lab l">F2</td><td class="l">Coyle &ndash; Monahan &ndash; Sillinger</td><td><b>6:49</b></td><td>19:07</td><td>3</td><td>4</td><td>11</td><td>5</td><td>44<span class="n">9</span></td></tr><tr><td class="lab l">F3</td><td class="l">Voronkov &ndash; Fantilli &ndash; Nichushkin</td><td><b>6:46</b></td><td>17:37</td><td>2</td><td>11</td><td>7</td><td>5</td><td>69<span class="n">16</span></td></tr><tr><td class="lab l">F4</td><td class="l">Pyyhtia &ndash; Lundeström &ndash; Williams</td><td><b>5:36</b></td><td>13:39</td><td>3</td><td>0</td><td>3</td><td>9</td><td>0<span class="n">9</span></td></tr><tr class="grp"><td class="lab l">D1</td><td class="l">Severson &ndash; Werenski</td><td><b>14:22</b></td><td>76:57</td><td>5</td><td>35</td><td>31</td><td>15</td><td>70<span class="n">50</span></td></tr><tr><td class="lab l">D2</td><td class="l">Fabbro &ndash; Provorov</td><td><b>9:34</b></td><td>46:10</td><td>5</td><td>8</td><td>14</td><td>18</td><td>31<span class="n">26</span></td></tr><tr><td class="lab l">D3</td><td class="l">Christiansen &ndash; Gudbranson</td><td><b>7:09</b></td><td>24:03</td><td>3</td><td>2</td><td>2</td><td>7</td><td>22<span class="n">9</span></td></tr></tbody></table><div class="note" style="margin-top:4px">Top line Knies &ndash; Del Bel Belluz &ndash; Johnson: together in all 5 of the last 5 games (55:08 at 5v5), 20 offensive-zone and 6 defensive-zone starts.<br>Points leaders who dressed Dec 3: Johnson&nbsp;26&nbsp;(10&nbsp;G, 5&nbsp;PP), Werenski&nbsp;25&nbsp;(6&nbsp;G, 6&nbsp;PP), Knies&nbsp;17&nbsp;(8&nbsp;G, 6&nbsp;PP), Coyle&nbsp;17&nbsp;(6&nbsp;G, 5&nbsp;PP), Fantilli&nbsp;12&nbsp;(7&nbsp;G, 4&nbsp;PP), Nichushkin&nbsp;12&nbsp;(2&nbsp;G, 2&nbsp;PP).</div></div><div class="cols" style="grid-template-columns: 1fr; "><div class="sec"><h2>CBJ goalies <span class="q">save % and shots: NHL stats; inner slot = within 20 ft; all strengths, no empty net</span></h2><table class="ag"><thead><tr><th class="l">Goalie</th><th>Starts</th><th>Of last<br>10 GP</th><th>Last<br>start</th><th>Save %<br>shots</th><th>Sv % last<br>5 starts</th><th>GSAx</th><th>Inner slot<br>sv % / shots</th></tr></thead><tbody><tr><td class="l"><b>Cam Talbot</b> <span class="g">catches L</span></td><td>14</td><td>6</td><td>Nov 30</td><td><b>.906</b><span class="n">403</span></td><td>.902</td><td>+5.3</td><td>.806<span class="n">129</span></td></tr><tr><td class="l"><b>Jet Greaves</b> <span class="g">catches L</span></td><td>12</td><td>4</td><td>Dec 3</td><td><b>.887</b><span class="n">328</span></td><td>.892</td><td>-0.1</td><td>.837<span class="n">104</span></td></tr><tr class="grp"><td class="l g">League, all goalies</td><td></td><td></td><td></td><td class="g">.891</td><td></td><td class="g">0.0</td><td class="g">.814</td></tr></tbody></table><div class="note" style="margin-top:4px">Talbot started 6 and Greaves 4 of CBJ's last 10; Greaves had the most recent start (Dec 3). Starter not announced; goals-against map on page 2.</div></div></div><div class="sec"><h2>Injuries and lineup <span class="q">source and time stamp below</span></h2><div class="inj"><div><b>CBJ</b>: no players on the ESPN injury list. Dressed in the last 5 games but not Dec 3: Ryan Lomberg, Denton Mateychuk, Mathieu Olivier &mdash; no reason listed.</div><div><b>TBL</b> (our lineup): <span class="st">OUT</span> Sam O&#x27;Reilly, Nikita Kucherov, Anthony Cirelli; <span class="st">INJURED RESERVE</span> Victor Hedman, Brandon Hagel, Erik Cernak, Pontus Holmberg, Conor Geekie.</div><div class="sm" style="margin-top:2px">Source: ESPN NHL injury list, read Dec 5, 2:34 PM ET. Not confirmed by either club.</div></div></div><div class="foot"><div>Facts from this season, not predictions. Public NHL data through Dec 4 (CBJ 26 GP, TBL 27 GP): play-by-play, shift charts (NHL API + official HTML time-on-ice reports), NHL stats API, NHL rosters. xG = our public play-by-play shot model, scaled so league xG = league goals this season; GSAx = xG faced minus goals allowed. Ranks of 32, 1st = best. 5v5 = five skaters a side, both goalies in. Lines = most recent game, greedy by 5v5 time together (no player twice); TOI together counts 5v5 seconds with exactly 3 F and 2 D on the ice.</div><div class="pg">sports-projections<br>page 1 of 2</div></div></section><section class="page"><div class="mast"><span>Opponent scouting report &middot; CBJ at TBL, Dec 7 &middot; detail</span><span>Data through Dec 4 &middot; page 2 of 2</span></div><div class="rule1" style="margin-top:5px"></div><div class="sec" style="border-top:0;margin-top:4px;padding-top:2px"><h2>CBJ goalies: where goals went in <span class="q">all strengths, no empty net; shooter attacking up the page; dashed arc = 20 ft</span></h2><div class="find">Talbot has allowed 5 goals on 85 slot shots from past 20 ft (.941; league .863); Greaves 13 on 80 (.838).</div><div class="cols" style="grid-template-columns: 150px 150px 1fr; gap: 0 16px; align-items:start"><div><div class="mapcap"><b>Talbot</b> 38 goals, 11 rebounds</div><svg width="150" height="133" viewBox="0 0 150.0 133.3" role="img">
+<path d="M4.0,129.3 L4.0,50.8 A46.8,46.8 0 0 1 50.8,4.0 L99.2,4.0 A46.8,46.8 0 0 1 146.0,50.8 L146.0,129.3" fill="none" stroke="#8a8a8a" stroke-width="0.7"/>
+<line x1="4.0" y1="129.3" x2="146.0" y2="129.3" stroke="#555" stroke-width="1.6"/>
+<line x1="13.6" y1="22.4" x2="136.4" y2="22.4" fill="none" stroke="#8a8a8a" stroke-width="0.7"/>
+<path d="M65.0,22.4 A10.0,10.0 0 0 0 85.0,22.4" fill="none" stroke="#8a8a8a" stroke-width="0.7"/>
+<rect x="70.0" y="15.7" width="10.0" height="6.7" fill="none" stroke="#8a8a8a" stroke-width="0.7"/>
+<circle cx="38.2" cy="55.8" r="25.1" fill="none" stroke="#8a8a8a" stroke-width="0.7"/>
+<circle cx="38.2" cy="55.8" r="1.7" fill="#8a8a8a"/>
+<circle cx="111.8" cy="55.8" r="25.1" fill="none" stroke="#8a8a8a" stroke-width="0.7"/>
+<circle cx="111.8" cy="55.8" r="1.7" fill="#8a8a8a"/>
+<polyline points="41.6,22.4 41.8,25.9 42.3,29.3 43.2,32.7 44.5,36.0 46.1,39.1 48.0,42.0 50.2,44.7 52.6,47.2 55.4,49.4 58.3,51.3 61.4,52.9 64.7,54.2 68.1,55.1 71.5,55.6 75.0,55.8 78.5,55.6 81.9,55.1 85.3,54.2 88.6,52.9 91.7,51.3 94.6,49.4 97.4,47.2 99.8,44.7 102.0,42.0 103.9,39.1 105.5,36.0 106.8,32.7 107.7,29.3 108.2,25.9 108.4,22.4" fill="none" stroke="#111" stroke-width="0.8" stroke-dasharray="2.5 2"/>
+<circle cx="75.0" cy="27.4" r="2.6" fill="#111" stroke="#fff" stroke-width="0.8"/>
+<circle cx="85.0" cy="25.7" r="2.6" fill="#111" stroke="#fff" stroke-width="0.8"/>
+<circle cx="61.6" cy="74.2" r="2.6" fill="#111" stroke="#fff" stroke-width="0.8"/>
+<circle cx="78.3" cy="45.8" r="2.6" fill="#111" stroke="#fff" stroke-width="0.8"/>
+<circle cx="61.6" cy="32.4" r="2.6" fill="#111" stroke="#fff" stroke-width="0.8"/>
+<circle cx="53.3" cy="30.7" r="2.6" fill="#111" stroke="#fff" stroke-width="0.8"/>
+<circle cx="75.0" cy="47.4" r="2.6" fill="#111" stroke="#fff" stroke-width="0.8"/>
+<circle cx="53.3" cy="92.5" r="2.6" fill="#111" stroke="#fff" stroke-width="0.8"/>
+<circle cx="58.3" cy="34.1" r="2.6" fill="#111" stroke="#fff" stroke-width="0.8"/>
+<circle cx="36.6" cy="45.8" r="2.6" fill="#111" stroke="#fff" stroke-width="0.8"/>
+<circle cx="128.5" cy="87.5" r="2.6" fill="#111" stroke="#fff" stroke-width="0.8"/>
+<circle cx="68.3" cy="42.4" r="2.6" fill="#111" stroke="#fff" stroke-width="0.8"/>
+<circle cx="75.0" cy="24.0" r="2.6" fill="#111" stroke="#fff" stroke-width="0.8"/>
+<circle cx="68.3" cy="24.0" r="2.6" fill="#111" stroke="#fff" stroke-width="0.8"/>
+<circle cx="73.3" cy="34.1" r="2.6" fill="#111" stroke="#fff" stroke-width="0.8"/>
+<circle cx="100.1" cy="35.7" r="2.6" fill="#111" stroke="#fff" stroke-width="0.8"/>
+<circle cx="86.7" cy="34.1" r="2.6" fill="#111" stroke="#fff" stroke-width="0.8"/>
+<circle cx="90.0" cy="44.1" r="2.6" fill="#111" stroke="#fff" stroke-width="0.8"/>
+<circle cx="56.6" cy="37.4" r="2.6" fill="#111" stroke="#fff" stroke-width="0.8"/>
+<circle cx="86.7" cy="49.1" r="2.6" fill="#111" stroke="#fff" stroke-width="0.8"/>
+<circle cx="36.6" cy="64.1" r="2.6" fill="#111" stroke="#fff" stroke-width="0.8"/>
+<circle cx="83.4" cy="82.5" r="2.6" fill="#111" stroke="#fff" stroke-width="0.8"/>
+<circle cx="93.4" cy="80.8" r="2.6" fill="#111" stroke="#fff" stroke-width="0.8"/>
+<circle cx="70.0" cy="50.8" r="2.6" fill="#111" stroke="#fff" stroke-width="0.8"/>
+<circle cx="83.4" cy="32.4" r="2.6" fill="#111" stroke="#fff" stroke-width="0.8"/>
+<circle cx="44.9" cy="87.5" r="2.6" fill="#111" stroke="#fff" stroke-width="0.8"/>
+<circle cx="101.7" cy="60.8" r="2.6" fill="#111" stroke="#fff" stroke-width="0.8"/>
+<circle cx="88.4" cy="49.1" r="2.6" fill="#111" stroke="#fff" stroke-width="0.8"/>
+<circle cx="68.3" cy="87.5" r="2.6" fill="#111" stroke="#fff" stroke-width="0.8"/>
+<circle cx="80.0" cy="30.7" r="2.6" fill="#111" stroke="#fff" stroke-width="0.8"/>
+<circle cx="68.3" cy="45.8" r="2.6" fill="#111" stroke="#fff" stroke-width="0.8"/>
+<circle cx="44.9" cy="105.9" r="2.6" fill="#111" stroke="#fff" stroke-width="0.8"/>
+<circle cx="95.0" cy="40.8" r="2.6" fill="#111" stroke="#fff" stroke-width="0.8"/>
+<circle cx="66.6" cy="35.7" r="2.6" fill="#111" stroke="#fff" stroke-width="0.8"/>
+<circle cx="70.0" cy="34.1" r="2.6" fill="#111" stroke="#fff" stroke-width="0.8"/>
+<circle cx="51.6" cy="55.8" r="2.6" fill="#111" stroke="#fff" stroke-width="0.8"/>
+<circle cx="111.8" cy="45.8" r="2.6" fill="#111" stroke="#fff" stroke-width="0.8"/>
+<circle cx="76.7" cy="22.4" r="2.6" fill="#111" stroke="#fff" stroke-width="0.8"/>
+</svg><div class="sides"><span>shooter's left</span><span>blue line</span><span>right</span></div></div><div><div class="mapcap"><b>Greaves</b> 37 goals, 4 rebounds</div><svg width="150" height="133" viewBox="0 0 150.0 133.3" role="img">
+<path d="M4.0,129.3 L4.0,50.8 A46.8,46.8 0 0 1 50.8,4.0 L99.2,4.0 A46.8,46.8 0 0 1 146.0,50.8 L146.0,129.3" fill="none" stroke="#8a8a8a" stroke-width="0.7"/>
+<line x1="4.0" y1="129.3" x2="146.0" y2="129.3" stroke="#555" stroke-width="1.6"/>
+<line x1="13.6" y1="22.4" x2="136.4" y2="22.4" fill="none" stroke="#8a8a8a" stroke-width="0.7"/>
+<path d="M65.0,22.4 A10.0,10.0 0 0 0 85.0,22.4" fill="none" stroke="#8a8a8a" stroke-width="0.7"/>
+<rect x="70.0" y="15.7" width="10.0" height="6.7" fill="none" stroke="#8a8a8a" stroke-width="0.7"/>
+<circle cx="38.2" cy="55.8" r="25.1" fill="none" stroke="#8a8a8a" stroke-width="0.7"/>
+<circle cx="38.2" cy="55.8" r="1.7" fill="#8a8a8a"/>
+<circle cx="111.8" cy="55.8" r="25.1" fill="none" stroke="#8a8a8a" stroke-width="0.7"/>
+<circle cx="111.8" cy="55.8" r="1.7" fill="#8a8a8a"/>
+<polyline points="41.6,22.4 41.8,25.9 42.3,29.3 43.2,32.7 44.5,36.0 46.1,39.1 48.0,42.0 50.2,44.7 52.6,47.2 55.4,49.4 58.3,51.3 61.4,52.9 64.7,54.2 68.1,55.1 71.5,55.6 75.0,55.8 78.5,55.6 81.9,55.1 85.3,54.2 88.6,52.9 91.7,51.3 94.6,49.4 97.4,47.2 99.8,44.7 102.0,42.0 103.9,39.1 105.5,36.0 106.8,32.7 107.7,29.3 108.2,25.9 108.4,22.4" fill="none" stroke="#111" stroke-width="0.8" stroke-dasharray="2.5 2"/>
+<circle cx="63.3" cy="94.2" r="2.6" fill="#111" stroke="#fff" stroke-width="0.8"/>
+<circle cx="48.3" cy="45.8" r="2.6" fill="#111" stroke="#fff" stroke-width="0.8"/>
+<circle cx="43.3" cy="39.1" r="2.6" fill="#111" stroke="#fff" stroke-width="0.8"/>
+<circle cx="88.4" cy="110.9" r="2.6" fill="#111" stroke="#fff" stroke-width="0.8"/>
+<circle cx="31.6" cy="40.8" r="2.6" fill="#111" stroke="#fff" stroke-width="0.8"/>
+<circle cx="34.9" cy="55.8" r="2.6" fill="#111" stroke="#fff" stroke-width="0.8"/>
+<circle cx="68.3" cy="42.4" r="2.6" fill="#111" stroke="#fff" stroke-width="0.8"/>
+<circle cx="83.4" cy="37.4" r="2.6" fill="#111" stroke="#fff" stroke-width="0.8"/>
+<circle cx="81.7" cy="30.7" r="2.6" fill="#111" stroke="#fff" stroke-width="0.8"/>
+<circle cx="118.4" cy="49.1" r="2.6" fill="#111" stroke="#fff" stroke-width="0.8"/>
+<circle cx="71.7" cy="32.4" r="2.6" fill="#111" stroke="#fff" stroke-width="0.8"/>
+<circle cx="70.0" cy="25.7" r="2.6" fill="#111" stroke="#fff" stroke-width="0.8"/>
+<circle cx="105.1" cy="70.8" r="2.6" fill="#111" stroke="#fff" stroke-width="0.8"/>
+<circle cx="46.6" cy="49.1" r="2.6" fill="#111" stroke="#fff" stroke-width="0.8"/>
+<circle cx="93.4" cy="74.2" r="2.6" fill="#111" stroke="#fff" stroke-width="0.8"/>
+<circle cx="88.4" cy="32.4" r="2.6" fill="#111" stroke="#fff" stroke-width="0.8"/>
+<circle cx="48.3" cy="74.2" r="2.6" fill="#111" stroke="#fff" stroke-width="0.8"/>
+<circle cx="96.7" cy="60.8" r="2.6" fill="#111" stroke="#fff" stroke-width="0.8"/>
+<circle cx="78.3" cy="37.4" r="2.6" fill="#111" stroke="#fff" stroke-width="0.8"/>
+<circle cx="78.3" cy="25.7" r="2.6" fill="#111" stroke="#fff" stroke-width="0.8"/>
+<circle cx="6.5" cy="77.5" r="2.6" fill="#111" stroke="#fff" stroke-width="0.8"/>
+<circle cx="65.0" cy="42.4" r="2.6" fill="#111" stroke="#fff" stroke-width="0.8"/>
+<circle cx="55.0" cy="57.5" r="2.6" fill="#111" stroke="#fff" stroke-width="0.8"/>
+<circle cx="98.4" cy="107.6" r="2.6" fill="#111" stroke="#fff" stroke-width="0.8"/>
+<circle cx="76.7" cy="29.1" r="2.6" fill="#111" stroke="#fff" stroke-width="0.8"/>
+<circle cx="75.0" cy="29.1" r="2.6" fill="#111" stroke="#fff" stroke-width="0.8"/>
+<circle cx="65.0" cy="29.1" r="2.6" fill="#111" stroke="#fff" stroke-width="0.8"/>
+<circle cx="49.9" cy="57.5" r="2.6" fill="#111" stroke="#fff" stroke-width="0.8"/>
+<circle cx="100.1" cy="30.7" r="2.6" fill="#111" stroke="#fff" stroke-width="0.8"/>
+<circle cx="80.0" cy="54.1" r="2.6" fill="#111" stroke="#fff" stroke-width="0.8"/>
+<circle cx="81.7" cy="29.1" r="2.6" fill="#111" stroke="#fff" stroke-width="0.8"/>
+<circle cx="58.3" cy="39.1" r="2.6" fill="#111" stroke="#fff" stroke-width="0.8"/>
+<circle cx="66.6" cy="52.4" r="2.6" fill="#111" stroke="#fff" stroke-width="0.8"/>
+<circle cx="95.0" cy="59.1" r="2.6" fill="#111" stroke="#fff" stroke-width="0.8"/>
+<circle cx="41.6" cy="32.4" r="2.6" fill="#111" stroke="#fff" stroke-width="0.8"/>
+<circle cx="56.6" cy="57.5" r="2.6" fill="#111" stroke="#fff" stroke-width="0.8"/>
+<circle cx="110.1" cy="54.1" r="2.6" fill="#111" stroke="#fff" stroke-width="0.8"/>
+</svg><div class="sides"><span>shooter's left</span><span>blue line</span><span>right</span></div></div><div><table class="ag"><thead><tr><th class="l">Shot from</th><th>Talbot<br>GA/shots</th><th><br>Sv %</th><th>Greaves<br>GA/shots</th><th><br>Sv %</th><th>League<br>sv %</th></tr></thead><tbody><tr><td class="l">Inner slot, 20 ft</td><td>25<span class="n">/129</span></td><td>.806</td><td>17<span class="n">/104</span></td><td>.837</td><td class="g">.814</td></tr><tr><td class="l">Slot past 20 ft</td><td>5<span class="n">/85</span></td><td>.941</td><td>13<span class="n">/80</span></td><td>.838</td><td class="g">.863</td></tr><tr><td class="l">Left circle, wall</td><td>2<span class="n">/22</span></td><td>.909</td><td>3<span class="n">/18</span></td><td>.833</td><td class="g">.960</td></tr><tr><td class="l">Right circle, wall</td><td>0<span class="n">/16</span></td><td>1.000</td><td>1<span class="n">/18</span></td><td>.944</td><td class="g">.963</td></tr><tr><td class="l">High, to blue line</td><td>6<span class="n">/131</span></td><td>.954</td><td>3<span class="n">/95</span></td><td>.968</td><td class="g">.954</td></tr><tr><td class="l">Outside the zone</td><td>0<span class="n">/20</span></td><td>1.000</td><td>0<span class="n">/13</span></td><td>1.000</td><td class="g">.999</td></tr><tr class="grp"><td class="l">All shots</td><td><b>38</b><span class="n">/403</span></td><td><b>.906</b></td><td><b>37</b><span class="n">/328</span></td><td><b>.887</b></td><td class="g">.891</td></tr></tbody></table><div class="sm" style="margin-top:3px">No puck placement on the net in the feed (glove, blocker, high, low): needs video.</div></div></div></div><div class="sec"><h2>CBJ special teams <span class="q">season line above the table; units, pairs and rates: last 10 games (shift charts)</span></h2><div class="cols" style="grid-template-columns:1fr 1fr;gap:0 26px"><div class="find"><b>Power play</b> 17.5% (11 of 63), 28th; 0.24 xG per 2:00, 23rd; <b>2.42</b> power plays a game, 31st.</div><div class="find"><b>Penalty kill</b> 75.0% (54 of 72), 23rd; <b>0.30</b> xG against per 2:00, 27th; short 2.77 times a game.</div></div><table class="ag"><thead><tr><th class="l"></th><th class="l">Unit on the ice</th><th>Time</th><th>First out</th><th>Shot attempts<br>per 2:00</th><th>xG<br>per 2:00</th><th>Goals</th></tr></thead><tbody><tr class=grp><td class="lab l">PP1</td><td class="l">Knies, Coyle, Fantilli, Johnson, Werenski</td><td>28:39</td><td>21<span class="n">of 23</span></td><td>3.1</td><td>0.24</td><td>3</td></tr><tr><td class="lab l">PP2</td><td class="l">Del Bel Belluz, Monahan, Nichushkin, Provorov, Severson</td><td>4:35</td><td>0<span class="n">of 23</span></td><td>2.2</td><td>0.08</td><td>0</td></tr><tr><td class="l g" colspan="2">All CBJ power-play time</td><td>41:24</td><td>23</td><td>3.0</td><td>0.24</td><td>4</td></tr><tr class=grp><td class="lab l">PK F1</td><td class="l">Coyle, Williams</td><td>8:02</td><td>11<span class="n">of 28</span></td><td>3.5</td><td>0.15</td><td>1</td></tr><tr><td class="lab l">PK F2</td><td class="l">Sillinger, Nichushkin</td><td>5:56</td><td>0<span class="n">of 28</span></td><td>4.4</td><td>0.61</td><td>0</td></tr><tr><td class="lab l">PK D1</td><td class="l">Christiansen, Provorov</td><td>17:48</td><td>12<span class="n">of 28</span></td><td>3.8</td><td>0.37</td><td>3</td></tr><tr><td class="lab l">PK D2</td><td class="l">Severson, Werenski</td><td>8:45</td><td>12<span class="n">of 28</span></td><td>2.7</td><td>0.16</td><td>0</td></tr><tr><td class="l g" colspan="2">All CBJ short-handed time (shots against)</td><td>44:10</td><td>28</td><td>3.3</td><td>0.28</td><td>6</td></tr></tbody></table><div class="note" style="margin-top:3px">Penalties drawn, season: Knies 8, Coyle 8, Olivier 7. Taken: Severson 11, Coyle 7, Gudbranson 7. Formations: needs video.</div></div><div class="sec"><h2>CBJ faceoffs by center <span class="q">season, all strengths, 60+ draws; cells = win % and draws; left/right = as the center faces the net he attacks</span></h2><table class="ag"><thead><tr><th class="l">Center <span style="text-transform:none">(shoots)</span></th><th>Win %<br>draws</th><th>Off.<br>zone</th><th>Neutral<br>zone</th><th>Def.<br>zone</th><th>Left dot<br>both ends</th><th>Right dot<br>both ends</th><th>D-zone<br>left dot</th><th>D-zone<br>right dot</th><th>Short-<br>handed</th></tr></thead><tbody><tr><td class="l"><b>Fantilli</b> <span class="g">L</span></td><td><b>59.3</b><span class="n">410</span></td><td>58<span class="n">211</span></td><td>62<span class="n">94</span></td><td>59<span class="n">105</span></td><td>60<span class="n">229</span></td><td>55<span class="n">87</span></td><td>58<span class="n">60</span></td><td>60<span class="n">45</span></td><td>56<span class="n">9</span></td></tr><tr><td class="l"><b>Coyle</b> <span class="g">R</span></td><td><b>52.8</b><span class="n">390</span></td><td>55<span class="n">89</span></td><td>52<span class="n">121</span></td><td>52<span class="n">180</span></td><td>53<span class="n">57</span></td><td>53<span class="n">212</span></td><td>56<span class="n">34</span></td><td>51<span class="n">146</span></td><td>54<span class="n">80</span></td></tr><tr><td class="l"><b>Monahan</b> <span class="g">L</span></td><td><b>54.2</b><span class="n">301</span></td><td>55<span class="n">103</span></td><td>47<span class="n">78</span></td><td>58<span class="n">120</span></td><td>60<span class="n">161</span></td><td>47<span class="n">62</span></td><td>60<span class="n">87</span></td><td>52<span class="n">33</span></td><td>44<span class="n">27</span></td></tr><tr><td class="l"><b>Del Bel Belluz</b> <span class="g">L</span></td><td><b>43.4</b><span class="n">106</span></td><td>44<span class="n">57</span></td><td>47<span class="n">38</span></td><td>27<span class="n">11</span></td><td>36<span class="n">45</span></td><td>52<span class="n">23</span></td><td>0<span class="n">4</span></td><td>43<span class="n">7</span></td><td><span class="na">-</span></td></tr><tr><td class="l"><b>Williams</b> <span class="g">R</span></td><td><b>35.9</b><span class="n">78</span></td><td>50<span class="n">8</span></td><td>31<span class="n">32</span></td><td>37<span class="n">38</span></td><td>50<span class="n">6</span></td><td>38<span class="n">40</span></td><td>50<span class="n">4</span></td><td>35<span class="n">34</span></td><td>56<span class="n">9</span></td></tr><tr><td class="l"><b>Sillinger</b> <span class="g">L</span></td><td><b>52.3</b><span class="n">65</span></td><td>38<span class="n">21</span></td><td>52<span class="n">21</span></td><td>65<span class="n">23</span></td><td>50<span class="n">34</span></td><td>60<span class="n">10</span></td><td>61<span class="n">18</span></td><td>80<span class="n">5</span></td><td>56<span class="n">9</span></td></tr></tbody></table></div><div class="sec"><h2>CBJ 5-on-5 shot locations <span class="q">unblocked attempts, season (26 GP); one shared scale; league within 20 ft 30.7%</span></h2><div class="cols" style="grid-template-columns: 136px 136px 1fr; gap: 0 16px; align-items:start"><div><div class="mapcap"><b>CBJ attempts</b>: 860</div><svg width="136" height="121" viewBox="0 0 136.0 120.9" role="img">
+<clipPath id="cfor"><path d="M4.0,116.9 L4.0,46.2 A42.2,42.2 0 0 1 46.2,4.0 L89.8,4.0 A42.2,42.2 0 0 1 132.0,46.2 L132.0,116.9 Z"/></clipPath><g clip-path="url(#cfor)">
+<polygon points="41.9,73.3 41.9,79.3 36.7,82.3 31.5,79.3 31.5,73.3 36.7,70.3" fill="#5e5e5e" stroke="#fff" stroke-width="0.6"/>
+<polygon points="15.8,82.3 15.8,88.3 10.6,91.3 5.4,88.3 5.4,82.3 10.6,79.3" fill="#969696" stroke="#fff" stroke-width="0.6"/>
+<polygon points="31.5,73.3 31.5,79.3 26.3,82.3 21.1,79.3 21.1,73.3 26.3,70.3" fill="#c8c8c8" stroke="#fff" stroke-width="0.6"/>
+<polygon points="47.1,46.2 47.1,52.2 41.9,55.2 36.7,52.2 36.7,46.2 41.9,43.2" fill="#1e1e1e" stroke="#fff" stroke-width="0.6"/>
+<polygon points="83.6,91.3 83.6,97.4 78.4,100.4 73.2,97.4 73.2,91.3 78.4,88.3" fill="#e6e6e6" stroke="#fff" stroke-width="0.6"/>
+<polygon points="99.3,28.1 99.3,34.1 94.1,37.1 88.9,34.1 88.9,28.1 94.1,25.1" fill="#5e5e5e" stroke="#fff" stroke-width="0.6"/>
+<polygon points="62.8,55.2 62.8,61.2 57.6,64.2 52.4,61.2 52.4,55.2 57.6,52.2" fill="#969696" stroke="#fff" stroke-width="0.6"/>
+<polygon points="88.9,64.2 88.9,70.3 83.6,73.3 78.4,70.3 78.4,64.2 83.6,61.2" fill="#969696" stroke="#fff" stroke-width="0.6"/>
+<polygon points="120.2,100.4 120.2,106.4 114.9,109.4 109.7,106.4 109.7,100.4 114.9,97.4" fill="#969696" stroke="#fff" stroke-width="0.6"/>
+<polygon points="31.5,37.1 31.5,43.2 26.3,46.2 21.1,43.2 21.1,37.1 26.3,34.1" fill="#969696" stroke="#fff" stroke-width="0.6"/>
+<polygon points="83.6,109.4 83.6,115.4 78.4,118.4 73.2,115.4 73.2,109.4 78.4,106.4" fill="#e6e6e6" stroke="#fff" stroke-width="0.6"/>
+<polygon points="73.2,37.1 73.2,43.2 68.0,46.2 62.8,43.2 62.8,37.1 68.0,34.1" fill="#1e1e1e" stroke="#fff" stroke-width="0.6"/>
+<polygon points="31.5,55.2 31.5,61.2 26.3,64.2 21.1,61.2 21.1,55.2 26.3,52.2" fill="#5e5e5e" stroke="#fff" stroke-width="0.6"/>
+<polygon points="94.1,55.2 94.1,61.2 88.9,64.2 83.6,61.2 83.6,55.2 88.9,52.2" fill="#c8c8c8" stroke="#fff" stroke-width="0.6"/>
+<polygon points="68.0,28.1 68.0,34.1 62.8,37.1 57.6,34.1 57.6,28.1 62.8,25.1" fill="#1e1e1e" stroke="#fff" stroke-width="0.6"/>
+<polygon points="36.7,64.2 36.7,70.3 31.5,73.3 26.3,70.3 26.3,64.2 31.5,61.2" fill="#1e1e1e" stroke="#fff" stroke-width="0.6"/>
+<polygon points="62.8,37.1 62.8,43.2 57.6,46.2 52.4,43.2 52.4,37.1 57.6,34.1" fill="#1e1e1e" stroke="#fff" stroke-width="0.6"/>
+<polygon points="15.8,64.2 15.8,70.3 10.6,73.3 5.4,70.3 5.4,64.2 10.6,61.2" fill="#e6e6e6" stroke="#fff" stroke-width="0.6"/>
+<polygon points="78.4,28.1 78.4,34.1 73.2,37.1 68.0,34.1 68.0,28.1 73.2,25.1" fill="#1e1e1e" stroke="#fff" stroke-width="0.6"/>
+<polygon points="26.3,82.3 26.3,88.3 21.1,91.3 15.8,88.3 15.8,82.3 21.1,79.3" fill="#c8c8c8" stroke="#fff" stroke-width="0.6"/>
+<polygon points="120.2,64.2 120.2,70.3 114.9,73.3 109.7,70.3 109.7,64.2 114.9,61.2" fill="#e6e6e6" stroke="#fff" stroke-width="0.6"/>
+<polygon points="104.5,91.3 104.5,97.4 99.3,100.4 94.1,97.4 94.1,91.3 99.3,88.3" fill="#c8c8c8" stroke="#fff" stroke-width="0.6"/>
+<polygon points="88.9,28.1 88.9,34.1 83.6,37.1 78.4,34.1 78.4,28.1 83.6,25.1" fill="#1e1e1e" stroke="#fff" stroke-width="0.6"/>
+<polygon points="47.1,10.0 47.1,16.0 41.9,19.1 36.7,16.0 36.7,10.0 41.9,7.0" fill="#e6e6e6" stroke="#fff" stroke-width="0.6"/>
+<polygon points="109.7,64.2 109.7,70.3 104.5,73.3 99.3,70.3 99.3,64.2 104.5,61.2" fill="#5e5e5e" stroke="#fff" stroke-width="0.6"/>
+<polygon points="73.2,55.2 73.2,61.2 68.0,64.2 62.8,61.2 62.8,55.2 68.0,52.2" fill="#c8c8c8" stroke="#fff" stroke-width="0.6"/>
+<polygon points="52.4,19.1 52.4,25.1 47.1,28.1 41.9,25.1 41.9,19.1 47.1,16.0" fill="#e6e6e6" stroke="#fff" stroke-width="0.6"/>
+<polygon points="36.7,46.2 36.7,52.2 31.5,55.2 26.3,52.2 26.3,46.2 31.5,43.2" fill="#969696" stroke="#fff" stroke-width="0.6"/>
+<polygon points="41.9,37.1 41.9,43.2 36.7,46.2 31.5,43.2 31.5,37.1 36.7,34.1" fill="#969696" stroke="#fff" stroke-width="0.6"/>
+<polygon points="83.6,19.1 83.6,25.1 78.4,28.1 73.2,25.1 73.2,19.1 78.4,16.0" fill="#5e5e5e" stroke="#fff" stroke-width="0.6"/>
+<polygon points="130.6,100.4 130.6,106.4 125.4,109.4 120.2,106.4 120.2,100.4 125.4,97.4" fill="#e6e6e6" stroke="#fff" stroke-width="0.6"/>
+<polygon points="26.3,64.2 26.3,70.3 21.1,73.3 15.8,70.3 15.8,64.2 21.1,61.2" fill="#c8c8c8" stroke="#fff" stroke-width="0.6"/>
+<polygon points="99.3,82.3 99.3,88.3 94.1,91.3 88.9,88.3 88.9,82.3 94.1,79.3" fill="#c8c8c8" stroke="#fff" stroke-width="0.6"/>
+<polygon points="62.8,19.1 62.8,25.1 57.6,28.1 52.4,25.1 52.4,19.1 57.6,16.0" fill="#969696" stroke="#fff" stroke-width="0.6"/>
+<polygon points="57.6,28.1 57.6,34.1 52.4,37.1 47.1,34.1 47.1,28.1 52.4,25.1" fill="#1e1e1e" stroke="#fff" stroke-width="0.6"/>
+<polygon points="114.9,73.3 114.9,79.3 109.7,82.3 104.5,79.3 104.5,73.3 109.7,70.3" fill="#969696" stroke="#fff" stroke-width="0.6"/>
+<polygon points="57.6,64.2 57.6,70.3 52.4,73.3 47.1,70.3 47.1,64.2 52.4,61.2" fill="#969696" stroke="#fff" stroke-width="0.6"/>
+<polygon points="52.4,37.1 52.4,43.2 47.1,46.2 41.9,43.2 41.9,37.1 47.1,34.1" fill="#969696" stroke="#fff" stroke-width="0.6"/>
+<polygon points="15.8,28.1 15.8,34.1 10.6,37.1 5.4,34.1 5.4,28.1 10.6,25.1" fill="#c8c8c8" stroke="#fff" stroke-width="0.6"/>
+<polygon points="21.1,55.2 21.1,61.2 15.8,64.2 10.6,61.2 10.6,55.2 15.8,52.2" fill="#c8c8c8" stroke="#fff" stroke-width="0.6"/>
+<polygon points="104.5,37.1 104.5,43.2 99.3,46.2 94.1,43.2 94.1,37.1 99.3,34.1" fill="#c8c8c8" stroke="#fff" stroke-width="0.6"/>
+<polygon points="83.6,73.3 83.6,79.3 78.4,82.3 73.2,79.3 73.2,73.3 78.4,70.3" fill="#969696" stroke="#fff" stroke-width="0.6"/>
+<polygon points="21.1,91.3 21.1,97.4 15.8,100.4 10.6,97.4 10.6,91.3 15.8,88.3" fill="#c8c8c8" stroke="#fff" stroke-width="0.6"/>
+<polygon points="62.8,91.3 62.8,97.4 57.6,100.4 52.4,97.4 52.4,91.3 57.6,88.3" fill="#c8c8c8" stroke="#fff" stroke-width="0.6"/>
+<polygon points="15.8,46.2 15.8,52.2 10.6,55.2 5.4,52.2 5.4,46.2 10.6,43.2" fill="#c8c8c8" stroke="#fff" stroke-width="0.6"/>
+<polygon points="83.6,37.1 83.6,43.2 78.4,46.2 73.2,43.2 73.2,37.1 78.4,34.1" fill="#969696" stroke="#fff" stroke-width="0.6"/>
+<polygon points="120.2,28.1 120.2,34.1 114.9,37.1 109.7,34.1 109.7,28.1 114.9,25.1" fill="#e6e6e6" stroke="#fff" stroke-width="0.6"/>
+<polygon points="41.9,55.2 41.9,61.2 36.7,64.2 31.5,61.2 31.5,55.2 36.7,52.2" fill="#5e5e5e" stroke="#fff" stroke-width="0.6"/>
+<polygon points="52.4,109.4 52.4,115.4 47.1,118.4 41.9,115.4 41.9,109.4 47.1,106.4" fill="#e6e6e6" stroke="#fff" stroke-width="0.6"/>
+<polygon points="114.9,55.2 114.9,61.2 109.7,64.2 104.5,61.2 104.5,55.2 109.7,52.2" fill="#969696" stroke="#fff" stroke-width="0.6"/>
+<polygon points="47.1,28.1 47.1,34.1 41.9,37.1 36.7,34.1 36.7,28.1 41.9,25.1" fill="#969696" stroke="#fff" stroke-width="0.6"/>
+<polygon points="78.4,46.2 78.4,52.2 73.2,55.2 68.0,52.2 68.0,46.2 73.2,43.2" fill="#c8c8c8" stroke="#fff" stroke-width="0.6"/>
+<polygon points="73.2,19.1 73.2,25.1 68.0,28.1 62.8,25.1 62.8,19.1 68.0,16.0" fill="#c8c8c8" stroke="#fff" stroke-width="0.6"/>
+<polygon points="21.1,73.3 21.1,79.3 15.8,82.3 10.6,79.3 10.6,73.3 15.8,70.3" fill="#969696" stroke="#fff" stroke-width="0.6"/>
+<polygon points="130.6,64.2 130.6,70.3 125.4,73.3 120.2,70.3 120.2,64.2 125.4,61.2" fill="#e6e6e6" stroke="#fff" stroke-width="0.6"/>
+<polygon points="88.9,46.2 88.9,52.2 83.6,55.2 78.4,52.2 78.4,46.2 83.6,43.2" fill="#5e5e5e" stroke="#fff" stroke-width="0.6"/>
+<polygon points="94.1,37.1 94.1,43.2 88.9,46.2 83.6,43.2 83.6,37.1 88.9,34.1" fill="#969696" stroke="#fff" stroke-width="0.6"/>
+<polygon points="41.9,91.3 41.9,97.4 36.7,100.4 31.5,97.4 31.5,91.3 36.7,88.3" fill="#e6e6e6" stroke="#fff" stroke-width="0.6"/>
+<polygon points="52.4,73.3 52.4,79.3 47.1,82.3 41.9,79.3 41.9,73.3 47.1,70.3" fill="#969696" stroke="#fff" stroke-width="0.6"/>
+<polygon points="21.1,109.4 21.1,115.4 15.8,118.4 10.6,115.4 10.6,109.4 15.8,106.4" fill="#969696" stroke="#fff" stroke-width="0.6"/>
+<polygon points="68.0,46.2 68.0,52.2 62.8,55.2 57.6,52.2 57.6,46.2 62.8,43.2" fill="#969696" stroke="#fff" stroke-width="0.6"/>
+<polygon points="109.7,46.2 109.7,52.2 104.5,55.2 99.3,52.2 99.3,46.2 104.5,43.2" fill="#c8c8c8" stroke="#fff" stroke-width="0.6"/>
+<polygon points="78.4,100.4 78.4,106.4 73.2,109.4 68.0,106.4 68.0,100.4 73.2,97.4" fill="#e6e6e6" stroke="#fff" stroke-width="0.6"/>
+<polygon points="21.1,37.1 21.1,43.2 15.8,46.2 10.6,43.2 10.6,37.1 15.8,34.1" fill="#c8c8c8" stroke="#fff" stroke-width="0.6"/>
+<polygon points="135.8,55.2 135.8,61.2 130.6,64.2 125.4,61.2 125.4,55.2 130.6,52.2" fill="#e6e6e6" stroke="#fff" stroke-width="0.6"/>
+<polygon points="10.6,37.1 10.6,43.2 5.4,46.2 0.2,43.2 0.2,37.1 5.4,34.1" fill="#e6e6e6" stroke="#fff" stroke-width="0.6"/>
+<polygon points="125.4,37.1 125.4,43.2 120.2,46.2 114.9,43.2 114.9,37.1 120.2,34.1" fill="#e6e6e6" stroke="#fff" stroke-width="0.6"/>
+<polygon points="15.8,100.4 15.8,106.4 10.6,109.4 5.4,106.4 5.4,100.4 10.6,97.4" fill="#969696" stroke="#fff" stroke-width="0.6"/>
+<polygon points="26.3,46.2 26.3,52.2 21.1,55.2 15.8,52.2 15.8,46.2 21.1,43.2" fill="#969696" stroke="#fff" stroke-width="0.6"/>
+<polygon points="99.3,100.4 99.3,106.4 94.1,109.4 88.9,106.4 88.9,100.4 94.1,97.4" fill="#969696" stroke="#fff" stroke-width="0.6"/>
+<polygon points="10.6,91.3 10.6,97.4 5.4,100.4 0.2,97.4 0.2,91.3 5.4,88.3" fill="#c8c8c8" stroke="#fff" stroke-width="0.6"/>
+<polygon points="130.6,28.1 130.6,34.1 125.4,37.1 120.2,34.1 120.2,28.1 125.4,25.1" fill="#e6e6e6" stroke="#fff" stroke-width="0.6"/>
+<polygon points="26.3,100.4 26.3,106.4 21.1,109.4 15.8,106.4 15.8,100.4 21.1,97.4" fill="#e6e6e6" stroke="#fff" stroke-width="0.6"/>
+<polygon points="114.9,109.4 114.9,115.4 109.7,118.4 104.5,115.4 104.5,109.4 109.7,106.4" fill="#e6e6e6" stroke="#fff" stroke-width="0.6"/>
+<polygon points="10.6,73.3 10.6,79.3 5.4,82.3 0.2,79.3 0.2,73.3 5.4,70.3" fill="#e6e6e6" stroke="#fff" stroke-width="0.6"/>
+<polygon points="99.3,10.0 99.3,16.0 94.1,19.1 88.9,16.0 88.9,10.0 94.1,7.0" fill="#e6e6e6" stroke="#fff" stroke-width="0.6"/>
+<polygon points="36.7,28.1 36.7,34.1 31.5,37.1 26.3,34.1 26.3,28.1 31.5,25.1" fill="#c8c8c8" stroke="#fff" stroke-width="0.6"/>
+<polygon points="88.9,100.4 88.9,106.4 83.6,109.4 78.4,106.4 78.4,100.4 83.6,97.4" fill="#c8c8c8" stroke="#fff" stroke-width="0.6"/>
+<polygon points="36.7,100.4 36.7,106.4 31.5,109.4 26.3,106.4 26.3,100.4 31.5,97.4" fill="#c8c8c8" stroke="#fff" stroke-width="0.6"/>
+<polygon points="52.4,55.2 52.4,61.2 47.1,64.2 41.9,61.2 41.9,55.2 47.1,52.2" fill="#969696" stroke="#fff" stroke-width="0.6"/>
+<polygon points="31.5,91.3 31.5,97.4 26.3,100.4 21.1,97.4 21.1,91.3 26.3,88.3" fill="#c8c8c8" stroke="#fff" stroke-width="0.6"/>
+<polygon points="26.3,28.1 26.3,34.1 21.1,37.1 15.8,34.1 15.8,28.1 21.1,25.1" fill="#c8c8c8" stroke="#fff" stroke-width="0.6"/>
+<polygon points="120.2,82.3 120.2,88.3 114.9,91.3 109.7,88.3 109.7,82.3 114.9,79.3" fill="#c8c8c8" stroke="#fff" stroke-width="0.6"/>
+<polygon points="130.6,46.2 130.6,52.2 125.4,55.2 120.2,52.2 120.2,46.2 125.4,43.2" fill="#e6e6e6" stroke="#fff" stroke-width="0.6"/>
+<polygon points="125.4,91.3 125.4,97.4 120.2,100.4 114.9,97.4 114.9,91.3 120.2,88.3" fill="#969696" stroke="#fff" stroke-width="0.6"/>
+<polygon points="135.8,91.3 135.8,97.4 130.6,100.4 125.4,97.4 125.4,91.3 130.6,88.3" fill="#e6e6e6" stroke="#fff" stroke-width="0.6"/>
+<polygon points="21.1,19.1 21.1,25.1 15.8,28.1 10.6,25.1 10.6,19.1 15.8,16.0" fill="#e6e6e6" stroke="#fff" stroke-width="0.6"/>
+<polygon points="47.1,82.3 47.1,88.3 41.9,91.3 36.7,88.3 36.7,82.3 41.9,79.3" fill="#c8c8c8" stroke="#fff" stroke-width="0.6"/>
+<polygon points="125.4,55.2 125.4,61.2 120.2,64.2 114.9,61.2 114.9,55.2 120.2,52.2" fill="#c8c8c8" stroke="#fff" stroke-width="0.6"/>
+<polygon points="36.7,82.3 36.7,88.3 31.5,91.3 26.3,88.3 26.3,82.3 31.5,79.3" fill="#c8c8c8" stroke="#fff" stroke-width="0.6"/>
+<polygon points="99.3,46.2 99.3,52.2 94.1,55.2 88.9,52.2 88.9,46.2 94.1,43.2" fill="#c8c8c8" stroke="#fff" stroke-width="0.6"/>
+<polygon points="104.5,55.2 104.5,61.2 99.3,64.2 94.1,61.2 94.1,55.2 99.3,52.2" fill="#969696" stroke="#fff" stroke-width="0.6"/>
+<polygon points="68.0,100.4 68.0,106.4 62.8,109.4 57.6,106.4 57.6,100.4 62.8,97.4" fill="#c8c8c8" stroke="#fff" stroke-width="0.6"/>
+<polygon points="10.6,55.2 10.6,61.2 5.4,64.2 0.2,61.2 0.2,55.2 5.4,52.2" fill="#e6e6e6" stroke="#fff" stroke-width="0.6"/>
+<polygon points="73.2,73.3 73.2,79.3 68.0,82.3 62.8,79.3 62.8,73.3 68.0,70.3" fill="#969696" stroke="#fff" stroke-width="0.6"/>
+<polygon points="52.4,91.3 52.4,97.4 47.1,100.4 41.9,97.4 41.9,91.3 47.1,88.3" fill="#e6e6e6" stroke="#fff" stroke-width="0.6"/>
+<polygon points="57.6,100.4 57.6,106.4 52.4,109.4 47.1,106.4 47.1,100.4 52.4,97.4" fill="#969696" stroke="#fff" stroke-width="0.6"/>
+<polygon points="88.9,82.3 88.9,88.3 83.6,91.3 78.4,88.3 78.4,82.3 83.6,79.3" fill="#969696" stroke="#fff" stroke-width="0.6"/>
+<polygon points="73.2,91.3 73.2,97.4 68.0,100.4 62.8,97.4 62.8,91.3 68.0,88.3" fill="#c8c8c8" stroke="#fff" stroke-width="0.6"/>
+<polygon points="62.8,73.3 62.8,79.3 57.6,82.3 52.4,79.3 52.4,73.3 57.6,70.3" fill="#e6e6e6" stroke="#fff" stroke-width="0.6"/>
+<polygon points="57.6,10.0 57.6,16.0 52.4,19.1 47.1,16.0 47.1,10.0 52.4,7.0" fill="#e6e6e6" stroke="#fff" stroke-width="0.6"/>
+<polygon points="78.4,10.0 78.4,16.0 73.2,19.1 68.0,16.0 68.0,10.0 73.2,7.0" fill="#e6e6e6" stroke="#fff" stroke-width="0.6"/>
+<polygon points="62.8,109.4 62.8,115.4 57.6,118.4 52.4,115.4 52.4,109.4 57.6,106.4" fill="#e6e6e6" stroke="#fff" stroke-width="0.6"/>
+<polygon points="31.5,19.1 31.5,25.1 26.3,28.1 21.1,25.1 21.1,19.1 26.3,16.0" fill="#e6e6e6" stroke="#fff" stroke-width="0.6"/>
+<polygon points="68.0,82.3 68.0,88.3 62.8,91.3 57.6,88.3 57.6,82.3 62.8,79.3" fill="#c8c8c8" stroke="#fff" stroke-width="0.6"/>
+<polygon points="130.6,82.3 130.6,88.3 125.4,91.3 120.2,88.3 120.2,82.3 125.4,79.3" fill="#c8c8c8" stroke="#fff" stroke-width="0.6"/>
+<polygon points="78.4,82.3 78.4,88.3 73.2,91.3 68.0,88.3 68.0,82.3 73.2,79.3" fill="#e6e6e6" stroke="#fff" stroke-width="0.6"/>
+<polygon points="109.7,100.4 109.7,106.4 104.5,109.4 99.3,106.4 99.3,100.4 104.5,97.4" fill="#c8c8c8" stroke="#fff" stroke-width="0.6"/>
+<polygon points="88.9,10.0 88.9,16.0 83.6,19.1 78.4,16.0 78.4,10.0 83.6,7.0" fill="#e6e6e6" stroke="#fff" stroke-width="0.6"/>
+<polygon points="99.3,64.2 99.3,70.3 94.1,73.3 88.9,70.3 88.9,64.2 94.1,61.2" fill="#969696" stroke="#fff" stroke-width="0.6"/>
+<polygon points="109.7,28.1 109.7,34.1 104.5,37.1 99.3,34.1 99.3,28.1 104.5,25.1" fill="#c8c8c8" stroke="#fff" stroke-width="0.6"/>
+<polygon points="114.9,19.1 114.9,25.1 109.7,28.1 104.5,25.1 104.5,19.1 109.7,16.0" fill="#c8c8c8" stroke="#fff" stroke-width="0.6"/>
+<polygon points="109.7,82.3 109.7,88.3 104.5,91.3 99.3,88.3 99.3,82.3 104.5,79.3" fill="#e6e6e6" stroke="#fff" stroke-width="0.6"/>
+<polygon points="57.6,46.2 57.6,52.2 52.4,55.2 47.1,52.2 47.1,46.2 52.4,43.2" fill="#969696" stroke="#fff" stroke-width="0.6"/>
+<polygon points="47.1,100.4 47.1,106.4 41.9,109.4 36.7,106.4 36.7,100.4 41.9,97.4" fill="#c8c8c8" stroke="#fff" stroke-width="0.6"/>
+<polygon points="57.6,82.3 57.6,88.3 52.4,91.3 47.1,88.3 47.1,82.3 52.4,79.3" fill="#e6e6e6" stroke="#fff" stroke-width="0.6"/>
+<polygon points="114.9,91.3 114.9,97.4 109.7,100.4 104.5,97.4 104.5,91.3 109.7,88.3" fill="#e6e6e6" stroke="#fff" stroke-width="0.6"/>
+<polygon points="31.5,109.4 31.5,115.4 26.3,118.4 21.1,115.4 21.1,109.4 26.3,106.4" fill="#e6e6e6" stroke="#fff" stroke-width="0.6"/>
+<polygon points="83.6,55.2 83.6,61.2 78.4,64.2 73.2,61.2 73.2,55.2 78.4,52.2" fill="#c8c8c8" stroke="#fff" stroke-width="0.6"/>
+<polygon points="41.9,109.4 41.9,115.4 36.7,118.4 31.5,115.4 31.5,109.4 36.7,106.4" fill="#e6e6e6" stroke="#fff" stroke-width="0.6"/>
+<polygon points="94.1,91.3 94.1,97.4 88.9,100.4 83.6,97.4 83.6,91.3 88.9,88.3" fill="#e6e6e6" stroke="#fff" stroke-width="0.6"/>
+<polygon points="104.5,73.3 104.5,79.3 99.3,82.3 94.1,79.3 94.1,73.3 99.3,70.3" fill="#c8c8c8" stroke="#fff" stroke-width="0.6"/>
+<polygon points="78.4,64.2 78.4,70.3 73.2,73.3 68.0,70.3 68.0,64.2 73.2,61.2" fill="#c8c8c8" stroke="#fff" stroke-width="0.6"/>
+<polygon points="68.0,64.2 68.0,70.3 62.8,73.3 57.6,70.3 57.6,64.2 62.8,61.2" fill="#c8c8c8" stroke="#fff" stroke-width="0.6"/>
+<polygon points="104.5,109.4 104.5,115.4 99.3,118.4 94.1,115.4 94.1,109.4 99.3,106.4" fill="#e6e6e6" stroke="#fff" stroke-width="0.6"/>
+<polygon points="47.1,64.2 47.1,70.3 41.9,73.3 36.7,70.3 36.7,64.2 41.9,61.2" fill="#c8c8c8" stroke="#fff" stroke-width="0.6"/>
+<polygon points="10.6,109.4 10.6,115.4 5.4,118.4 0.2,115.4 0.2,109.4 5.4,106.4" fill="#e6e6e6" stroke="#fff" stroke-width="0.6"/>
+<polygon points="41.9,19.1 41.9,25.1 36.7,28.1 31.5,25.1 31.5,19.1 36.7,16.0" fill="#e6e6e6" stroke="#fff" stroke-width="0.6"/>
+<polygon points="94.1,73.3 94.1,79.3 88.9,82.3 83.6,79.3 83.6,73.3 88.9,70.3" fill="#e6e6e6" stroke="#fff" stroke-width="0.6"/>
+<polygon points="109.7,10.0 109.7,16.0 104.5,19.1 99.3,16.0 99.3,10.0 104.5,7.0" fill="#e6e6e6" stroke="#fff" stroke-width="0.6"/>
+<polygon points="135.8,109.4 135.8,115.4 130.6,118.4 125.4,115.4 125.4,109.4 130.6,106.4" fill="#e6e6e6" stroke="#fff" stroke-width="0.6"/>
+<polygon points="114.9,37.1 114.9,43.2 109.7,46.2 104.5,43.2 104.5,37.1 109.7,34.1" fill="#e6e6e6" stroke="#fff" stroke-width="0.6"/>
+<polygon points="104.5,19.1 104.5,25.1 99.3,28.1 94.1,25.1 94.1,19.1 99.3,16.0" fill="#e6e6e6" stroke="#fff" stroke-width="0.6"/>
+<polygon points="73.2,109.4 73.2,115.4 68.0,118.4 62.8,115.4 62.8,109.4 68.0,106.4" fill="#e6e6e6" stroke="#fff" stroke-width="0.6"/>
+<polygon points="68.0,10.0 68.0,16.0 62.8,19.1 57.6,16.0 57.6,10.0 62.8,7.0" fill="#e6e6e6" stroke="#fff" stroke-width="0.6"/>
+<polygon points="125.4,73.3 125.4,79.3 120.2,82.3 114.9,79.3 114.9,73.3 120.2,70.3" fill="#e6e6e6" stroke="#fff" stroke-width="0.6"/>
+<polygon points="94.1,109.4 94.1,115.4 88.9,118.4 83.6,115.4 83.6,109.4 88.9,106.4" fill="#e6e6e6" stroke="#fff" stroke-width="0.6"/>
+<polygon points="120.2,46.2 120.2,52.2 114.9,55.2 109.7,52.2 109.7,46.2 114.9,43.2" fill="#e6e6e6" stroke="#fff" stroke-width="0.6"/>
+<polygon points="130.6,118.4 130.6,124.5 125.4,127.5 120.2,124.5 120.2,118.4 125.4,115.4" fill="#e6e6e6" stroke="#fff" stroke-width="0.6"/>
+<polygon points="125.4,109.4 125.4,115.4 120.2,118.4 114.9,115.4 114.9,109.4 120.2,106.4" fill="#e6e6e6" stroke="#fff" stroke-width="0.6"/>
+<polygon points="94.1,19.1 94.1,25.1 88.9,28.1 83.6,25.1 83.6,19.1 88.9,16.0" fill="#e6e6e6" stroke="#fff" stroke-width="0.6"/>
+<polygon points="36.7,10.0 36.7,16.0 31.5,19.1 26.3,16.0 26.3,10.0 31.5,7.0" fill="#e6e6e6" stroke="#fff" stroke-width="0.6"/>
+</g>
+<path d="M4.0,116.9 L4.0,46.2 A42.2,42.2 0 0 1 46.2,4.0 L89.8,4.0 A42.2,42.2 0 0 1 132.0,46.2 L132.0,116.9" fill="none" stroke="#8a8a8a" stroke-width="0.7"/>
+<line x1="4.0" y1="116.9" x2="132.0" y2="116.9" stroke="#555" stroke-width="1.6"/>
+<line x1="12.7" y1="20.6" x2="123.3" y2="20.6" fill="none" stroke="#8a8a8a" stroke-width="0.7"/>
+<path d="M59.0,20.6 A9.0,9.0 0 0 0 77.0,20.6" fill="none" stroke="#8a8a8a" stroke-width="0.7"/>
+<rect x="63.5" y="14.5" width="9.0" height="6.0" fill="none" stroke="#8a8a8a" stroke-width="0.7"/>
+<circle cx="34.9" cy="50.7" r="22.6" fill="none" stroke="#8a8a8a" stroke-width="0.7"/>
+<circle cx="34.9" cy="50.7" r="1.5" fill="#8a8a8a"/>
+<circle cx="101.1" cy="50.7" r="22.6" fill="none" stroke="#8a8a8a" stroke-width="0.7"/>
+<circle cx="101.1" cy="50.7" r="1.5" fill="#8a8a8a"/>
+<polyline points="37.9,20.6 38.0,23.7 38.5,26.8 39.4,29.9 40.5,32.8 41.9,35.6 43.6,38.3 45.6,40.7 47.8,42.9 50.3,44.9 52.9,46.6 55.8,48.1 58.7,49.2 61.7,50.0 64.9,50.5 68.0,50.7 71.1,50.5 74.3,50.0 77.3,49.2 80.2,48.1 83.1,46.6 85.7,44.9 88.2,42.9 90.4,40.7 92.4,38.3 94.1,35.6 95.5,32.8 96.6,29.9 97.5,26.8 98.0,23.7 98.1,20.6" fill="none" stroke="#111" stroke-width="0.8" stroke-dasharray="2.5 2"/>
+</svg><div class="sides"><span>shooter's left</span><span>blue line</span><span>right</span></div><div class="sm">20 ft: <b>26.9%</b> (231), 30th</div></div><div><div class="mapcap"><b>Against CBJ</b>: 869</div><svg width="136" height="121" viewBox="0 0 136.0 120.9" role="img">
+<clipPath id="cagainst"><path d="M4.0,116.9 L4.0,46.2 A42.2,42.2 0 0 1 46.2,4.0 L89.8,4.0 A42.2,42.2 0 0 1 132.0,46.2 L132.0,116.9 Z"/></clipPath><g clip-path="url(#cagainst)">
+<polygon points="68.0,64.2 68.0,70.3 62.8,73.3 57.6,70.3 57.6,64.2 62.8,61.2" fill="#c8c8c8" stroke="#fff" stroke-width="0.6"/>
+<polygon points="99.3,46.2 99.3,52.2 94.1,55.2 88.9,52.2 88.9,46.2 94.1,43.2" fill="#c8c8c8" stroke="#fff" stroke-width="0.6"/>
+<polygon points="78.4,28.1 78.4,34.1 73.2,37.1 68.0,34.1 68.0,28.1 73.2,25.1" fill="#1e1e1e" stroke="#fff" stroke-width="0.6"/>
+<polygon points="104.5,37.1 104.5,43.2 99.3,46.2 94.1,43.2 94.1,37.1 99.3,34.1" fill="#969696" stroke="#fff" stroke-width="0.6"/>
+<polygon points="41.9,37.1 41.9,43.2 36.7,46.2 31.5,43.2 31.5,37.1 36.7,34.1" fill="#c8c8c8" stroke="#fff" stroke-width="0.6"/>
+<polygon points="88.9,28.1 88.9,34.1 83.6,37.1 78.4,34.1 78.4,28.1 83.6,25.1" fill="#5e5e5e" stroke="#fff" stroke-width="0.6"/>
+<polygon points="94.1,91.3 94.1,97.4 88.9,100.4 83.6,97.4 83.6,91.3 88.9,88.3" fill="#e6e6e6" stroke="#fff" stroke-width="0.6"/>
+<polygon points="99.3,82.3 99.3,88.3 94.1,91.3 88.9,88.3 88.9,82.3 94.1,79.3" fill="#c8c8c8" stroke="#fff" stroke-width="0.6"/>
+<polygon points="83.6,91.3 83.6,97.4 78.4,100.4 73.2,97.4 73.2,91.3 78.4,88.3" fill="#e6e6e6" stroke="#fff" stroke-width="0.6"/>
+<polygon points="52.4,37.1 52.4,43.2 47.1,46.2 41.9,43.2 41.9,37.1 47.1,34.1" fill="#5e5e5e" stroke="#fff" stroke-width="0.6"/>
+<polygon points="99.3,28.1 99.3,34.1 94.1,37.1 88.9,34.1 88.9,28.1 94.1,25.1" fill="#c8c8c8" stroke="#fff" stroke-width="0.6"/>
+<polygon points="47.1,28.1 47.1,34.1 41.9,37.1 36.7,34.1 36.7,28.1 41.9,25.1" fill="#969696" stroke="#fff" stroke-width="0.6"/>
+<polygon points="52.4,73.3 52.4,79.3 47.1,82.3 41.9,79.3 41.9,73.3 47.1,70.3" fill="#c8c8c8" stroke="#fff" stroke-width="0.6"/>
+<polygon points="104.5,19.1 104.5,25.1 99.3,28.1 94.1,25.1 94.1,19.1 99.3,16.0" fill="#e6e6e6" stroke="#fff" stroke-width="0.6"/>
+<polygon points="62.8,19.1 62.8,25.1 57.6,28.1 52.4,25.1 52.4,19.1 57.6,16.0" fill="#5e5e5e" stroke="#fff" stroke-width="0.6"/>
+<polygon points="73.2,73.3 73.2,79.3 68.0,82.3 62.8,79.3 62.8,73.3 68.0,70.3" fill="#e6e6e6" stroke="#fff" stroke-width="0.6"/>
+<polygon points="114.9,37.1 114.9,43.2 109.7,46.2 104.5,43.2 104.5,37.1 109.7,34.1" fill="#c8c8c8" stroke="#fff" stroke-width="0.6"/>
+<polygon points="83.6,37.1 83.6,43.2 78.4,46.2 73.2,43.2 73.2,37.1 78.4,34.1" fill="#1e1e1e" stroke="#fff" stroke-width="0.6"/>
+<polygon points="88.9,10.0 88.9,16.0 83.6,19.1 78.4,16.0 78.4,10.0 83.6,7.0" fill="#c8c8c8" stroke="#fff" stroke-width="0.6"/>
+<polygon points="62.8,55.2 62.8,61.2 57.6,64.2 52.4,61.2 52.4,55.2 57.6,52.2" fill="#e6e6e6" stroke="#fff" stroke-width="0.6"/>
+<polygon points="15.8,82.3 15.8,88.3 10.6,91.3 5.4,88.3 5.4,82.3 10.6,79.3" fill="#c8c8c8" stroke="#fff" stroke-width="0.6"/>
+<polygon points="68.0,82.3 68.0,88.3 62.8,91.3 57.6,88.3 57.6,82.3 62.8,79.3" fill="#c8c8c8" stroke="#fff" stroke-width="0.6"/>
+<polygon points="57.6,100.4 57.6,106.4 52.4,109.4 47.1,106.4 47.1,100.4 52.4,97.4" fill="#969696" stroke="#fff" stroke-width="0.6"/>
+<polygon points="120.2,64.2 120.2,70.3 114.9,73.3 109.7,70.3 109.7,64.2 114.9,61.2" fill="#c8c8c8" stroke="#fff" stroke-width="0.6"/>
+<polygon points="68.0,28.1 68.0,34.1 62.8,37.1 57.6,34.1 57.6,28.1 62.8,25.1" fill="#1e1e1e" stroke="#fff" stroke-width="0.6"/>
+<polygon points="21.1,91.3 21.1,97.4 15.8,100.4 10.6,97.4 10.6,91.3 15.8,88.3" fill="#969696" stroke="#fff" stroke-width="0.6"/>
+<polygon points="62.8,109.4 62.8,115.4 57.6,118.4 52.4,115.4 52.4,109.4 57.6,106.4" fill="#c8c8c8" stroke="#fff" stroke-width="0.6"/>
+<polygon points="10.6,109.4 10.6,115.4 5.4,118.4 0.2,115.4 0.2,109.4 5.4,106.4" fill="#e6e6e6" stroke="#fff" stroke-width="0.6"/>
+<polygon points="125.4,37.1 125.4,43.2 120.2,46.2 114.9,43.2 114.9,37.1 120.2,34.1" fill="#e6e6e6" stroke="#fff" stroke-width="0.6"/>
+<polygon points="68.0,100.4 68.0,106.4 62.8,109.4 57.6,106.4 57.6,100.4 62.8,97.4" fill="#969696" stroke="#fff" stroke-width="0.6"/>
+<polygon points="130.6,82.3 130.6,88.3 125.4,91.3 120.2,88.3 120.2,82.3 125.4,79.3" fill="#e6e6e6" stroke="#fff" stroke-width="0.6"/>
+<polygon points="120.2,28.1 120.2,34.1 114.9,37.1 109.7,34.1 109.7,28.1 114.9,25.1" fill="#e6e6e6" stroke="#fff" stroke-width="0.6"/>
+<polygon points="31.5,37.1 31.5,43.2 26.3,46.2 21.1,43.2 21.1,37.1 26.3,34.1" fill="#e6e6e6" stroke="#fff" stroke-width="0.6"/>
+<polygon points="94.1,73.3 94.1,79.3 88.9,82.3 83.6,79.3 83.6,73.3 88.9,70.3" fill="#969696" stroke="#fff" stroke-width="0.6"/>
+<polygon points="36.7,28.1 36.7,34.1 31.5,37.1 26.3,34.1 26.3,28.1 31.5,25.1" fill="#e6e6e6" stroke="#fff" stroke-width="0.6"/>
+<polygon points="47.1,46.2 47.1,52.2 41.9,55.2 36.7,52.2 36.7,46.2 41.9,43.2" fill="#1e1e1e" stroke="#fff" stroke-width="0.6"/>
+<polygon points="114.9,55.2 114.9,61.2 109.7,64.2 104.5,61.2 104.5,55.2 109.7,52.2" fill="#e6e6e6" stroke="#fff" stroke-width="0.6"/>
+<polygon points="36.7,46.2 36.7,52.2 31.5,55.2 26.3,52.2 26.3,46.2 31.5,43.2" fill="#969696" stroke="#fff" stroke-width="0.6"/>
+<polygon points="83.6,55.2 83.6,61.2 78.4,64.2 73.2,61.2 73.2,55.2 78.4,52.2" fill="#e6e6e6" stroke="#fff" stroke-width="0.6"/>
+<polygon points="130.6,64.2 130.6,70.3 125.4,73.3 120.2,70.3 120.2,64.2 125.4,61.2" fill="#c8c8c8" stroke="#fff" stroke-width="0.6"/>
+<polygon points="114.9,91.3 114.9,97.4 109.7,100.4 104.5,97.4 104.5,91.3 109.7,88.3" fill="#c8c8c8" stroke="#fff" stroke-width="0.6"/>
+<polygon points="62.8,91.3 62.8,97.4 57.6,100.4 52.4,97.4 52.4,91.3 57.6,88.3" fill="#c8c8c8" stroke="#fff" stroke-width="0.6"/>
+<polygon points="21.1,73.3 21.1,79.3 15.8,82.3 10.6,79.3 10.6,73.3 15.8,70.3" fill="#c8c8c8" stroke="#fff" stroke-width="0.6"/>
+<polygon points="41.9,109.4 41.9,115.4 36.7,118.4 31.5,115.4 31.5,109.4 36.7,106.4" fill="#969696" stroke="#fff" stroke-width="0.6"/>
+<polygon points="130.6,100.4 130.6,106.4 125.4,109.4 120.2,106.4 120.2,100.4 125.4,97.4" fill="#c8c8c8" stroke="#fff" stroke-width="0.6"/>
+<polygon points="73.2,19.1 73.2,25.1 68.0,28.1 62.8,25.1 62.8,19.1 68.0,16.0" fill="#5e5e5e" stroke="#fff" stroke-width="0.6"/>
+<polygon points="83.6,19.1 83.6,25.1 78.4,28.1 73.2,25.1 73.2,19.1 78.4,16.0" fill="#1e1e1e" stroke="#fff" stroke-width="0.6"/>
+<polygon points="88.9,100.4 88.9,106.4 83.6,109.4 78.4,106.4 78.4,100.4 83.6,97.4" fill="#969696" stroke="#fff" stroke-width="0.6"/>
+<polygon points="94.1,109.4 94.1,115.4 88.9,118.4 83.6,115.4 83.6,109.4 88.9,106.4" fill="#c8c8c8" stroke="#fff" stroke-width="0.6"/>
+<polygon points="99.3,100.4 99.3,106.4 94.1,109.4 88.9,106.4 88.9,100.4 94.1,97.4" fill="#e6e6e6" stroke="#fff" stroke-width="0.6"/>
+<polygon points="52.4,91.3 52.4,97.4 47.1,100.4 41.9,97.4 41.9,91.3 47.1,88.3" fill="#c8c8c8" stroke="#fff" stroke-width="0.6"/>
+<polygon points="120.2,82.3 120.2,88.3 114.9,91.3 109.7,88.3 109.7,82.3 114.9,79.3" fill="#969696" stroke="#fff" stroke-width="0.6"/>
+<polygon points="57.6,64.2 57.6,70.3 52.4,73.3 47.1,70.3 47.1,64.2 52.4,61.2" fill="#969696" stroke="#fff" stroke-width="0.6"/>
+<polygon points="62.8,37.1 62.8,43.2 57.6,46.2 52.4,43.2 52.4,37.1 57.6,34.1" fill="#1e1e1e" stroke="#fff" stroke-width="0.6"/>
+<polygon points="41.9,55.2 41.9,61.2 36.7,64.2 31.5,61.2 31.5,55.2 36.7,52.2" fill="#969696" stroke="#fff" stroke-width="0.6"/>
+<polygon points="36.7,100.4 36.7,106.4 31.5,109.4 26.3,106.4 26.3,100.4 31.5,97.4" fill="#c8c8c8" stroke="#fff" stroke-width="0.6"/>
+<polygon points="73.2,37.1 73.2,43.2 68.0,46.2 62.8,43.2 62.8,37.1 68.0,34.1" fill="#1e1e1e" stroke="#fff" stroke-width="0.6"/>
+<polygon points="94.1,37.1 94.1,43.2 88.9,46.2 83.6,43.2 83.6,37.1 88.9,34.1" fill="#969696" stroke="#fff" stroke-width="0.6"/>
+<polygon points="104.5,73.3 104.5,79.3 99.3,82.3 94.1,79.3 94.1,73.3 99.3,70.3" fill="#c8c8c8" stroke="#fff" stroke-width="0.6"/>
+<polygon points="57.6,28.1 57.6,34.1 52.4,37.1 47.1,34.1 47.1,28.1 52.4,25.1" fill="#5e5e5e" stroke="#fff" stroke-width="0.6"/>
+<polygon points="10.6,91.3 10.6,97.4 5.4,100.4 0.2,97.4 0.2,91.3 5.4,88.3" fill="#e6e6e6" stroke="#fff" stroke-width="0.6"/>
+<polygon points="99.3,64.2 99.3,70.3 94.1,73.3 88.9,70.3 88.9,64.2 94.1,61.2" fill="#969696" stroke="#fff" stroke-width="0.6"/>
+<polygon points="78.4,100.4 78.4,106.4 73.2,109.4 68.0,106.4 68.0,100.4 73.2,97.4" fill="#c8c8c8" stroke="#fff" stroke-width="0.6"/>
+<polygon points="78.4,64.2 78.4,70.3 73.2,73.3 68.0,70.3 68.0,64.2 73.2,61.2" fill="#969696" stroke="#fff" stroke-width="0.6"/>
+<polygon points="41.9,73.3 41.9,79.3 36.7,82.3 31.5,79.3 31.5,73.3 36.7,70.3" fill="#969696" stroke="#fff" stroke-width="0.6"/>
+<polygon points="94.1,55.2 94.1,61.2 88.9,64.2 83.6,61.2 83.6,55.2 88.9,52.2" fill="#c8c8c8" stroke="#fff" stroke-width="0.6"/>
+<polygon points="31.5,91.3 31.5,97.4 26.3,100.4 21.1,97.4 21.1,91.3 26.3,88.3" fill="#e6e6e6" stroke="#fff" stroke-width="0.6"/>
+<polygon points="83.6,73.3 83.6,79.3 78.4,82.3 73.2,79.3 73.2,73.3 78.4,70.3" fill="#e6e6e6" stroke="#fff" stroke-width="0.6"/>
+<polygon points="114.9,73.3 114.9,79.3 109.7,82.3 104.5,79.3 104.5,73.3 109.7,70.3" fill="#c8c8c8" stroke="#fff" stroke-width="0.6"/>
+<polygon points="104.5,91.3 104.5,97.4 99.3,100.4 94.1,97.4 94.1,91.3 99.3,88.3" fill="#969696" stroke="#fff" stroke-width="0.6"/>
+<polygon points="78.4,46.2 78.4,52.2 73.2,55.2 68.0,52.2 68.0,46.2 73.2,43.2" fill="#969696" stroke="#fff" stroke-width="0.6"/>
+<polygon points="125.4,109.4 125.4,115.4 120.2,118.4 114.9,115.4 114.9,109.4 120.2,106.4" fill="#c8c8c8" stroke="#fff" stroke-width="0.6"/>
+<polygon points="114.9,109.4 114.9,115.4 109.7,118.4 104.5,115.4 104.5,109.4 109.7,106.4" fill="#969696" stroke="#fff" stroke-width="0.6"/>
+<polygon points="78.4,10.0 78.4,16.0 73.2,19.1 68.0,16.0 68.0,10.0 73.2,7.0" fill="#e6e6e6" stroke="#fff" stroke-width="0.6"/>
+<polygon points="47.1,64.2 47.1,70.3 41.9,73.3 36.7,70.3 36.7,64.2 41.9,61.2" fill="#1e1e1e" stroke="#fff" stroke-width="0.6"/>
+<polygon points="68.0,46.2 68.0,52.2 62.8,55.2 57.6,52.2 57.6,46.2 62.8,43.2" fill="#1e1e1e" stroke="#fff" stroke-width="0.6"/>
+<polygon points="21.1,55.2 21.1,61.2 15.8,64.2 10.6,61.2 10.6,55.2 15.8,52.2" fill="#969696" stroke="#fff" stroke-width="0.6"/>
+<polygon points="104.5,55.2 104.5,61.2 99.3,64.2 94.1,61.2 94.1,55.2 99.3,52.2" fill="#969696" stroke="#fff" stroke-width="0.6"/>
+<polygon points="26.3,64.2 26.3,70.3 21.1,73.3 15.8,70.3 15.8,64.2 21.1,61.2" fill="#e6e6e6" stroke="#fff" stroke-width="0.6"/>
+<polygon points="109.7,46.2 109.7,52.2 104.5,55.2 99.3,52.2 99.3,46.2 104.5,43.2" fill="#969696" stroke="#fff" stroke-width="0.6"/>
+<polygon points="15.8,46.2 15.8,52.2 10.6,55.2 5.4,52.2 5.4,46.2 10.6,43.2" fill="#c8c8c8" stroke="#fff" stroke-width="0.6"/>
+<polygon points="78.4,82.3 78.4,88.3 73.2,91.3 68.0,88.3 68.0,82.3 73.2,79.3" fill="#969696" stroke="#fff" stroke-width="0.6"/>
+<polygon points="57.6,82.3 57.6,88.3 52.4,91.3 47.1,88.3 47.1,82.3 52.4,79.3" fill="#969696" stroke="#fff" stroke-width="0.6"/>
+<polygon points="26.3,46.2 26.3,52.2 21.1,55.2 15.8,52.2 15.8,46.2 21.1,43.2" fill="#e6e6e6" stroke="#fff" stroke-width="0.6"/>
+<polygon points="88.9,82.3 88.9,88.3 83.6,91.3 78.4,88.3 78.4,82.3 83.6,79.3" fill="#c8c8c8" stroke="#fff" stroke-width="0.6"/>
+<polygon points="73.2,55.2 73.2,61.2 68.0,64.2 62.8,61.2 62.8,55.2 68.0,52.2" fill="#969696" stroke="#fff" stroke-width="0.6"/>
+<polygon points="135.8,73.3 135.8,79.3 130.6,82.3 125.4,79.3 125.4,73.3 130.6,70.3" fill="#e6e6e6" stroke="#fff" stroke-width="0.6"/>
+<polygon points="31.5,73.3 31.5,79.3 26.3,82.3 21.1,79.3 21.1,73.3 26.3,70.3" fill="#c8c8c8" stroke="#fff" stroke-width="0.6"/>
+<polygon points="31.5,19.1 31.5,25.1 26.3,28.1 21.1,25.1 21.1,19.1 26.3,16.0" fill="#e6e6e6" stroke="#fff" stroke-width="0.6"/>
+<polygon points="99.3,10.0 99.3,16.0 94.1,19.1 88.9,16.0 88.9,10.0 94.1,7.0" fill="#e6e6e6" stroke="#fff" stroke-width="0.6"/>
+<polygon points="120.2,100.4 120.2,106.4 114.9,109.4 109.7,106.4 109.7,100.4 114.9,97.4" fill="#c8c8c8" stroke="#fff" stroke-width="0.6"/>
+<polygon points="68.0,10.0 68.0,16.0 62.8,19.1 57.6,16.0 57.6,10.0 62.8,7.0" fill="#e6e6e6" stroke="#fff" stroke-width="0.6"/>
+<polygon points="52.4,19.1 52.4,25.1 47.1,28.1 41.9,25.1 41.9,19.1 47.1,16.0" fill="#e6e6e6" stroke="#fff" stroke-width="0.6"/>
+<polygon points="52.4,109.4 52.4,115.4 47.1,118.4 41.9,115.4 41.9,109.4 47.1,106.4" fill="#c8c8c8" stroke="#fff" stroke-width="0.6"/>
+<polygon points="36.7,82.3 36.7,88.3 31.5,91.3 26.3,88.3 26.3,82.3 31.5,79.3" fill="#e6e6e6" stroke="#fff" stroke-width="0.6"/>
+<polygon points="125.4,73.3 125.4,79.3 120.2,82.3 114.9,79.3 114.9,73.3 120.2,70.3" fill="#969696" stroke="#fff" stroke-width="0.6"/>
+<polygon points="41.9,91.3 41.9,97.4 36.7,100.4 31.5,97.4 31.5,91.3 36.7,88.3" fill="#c8c8c8" stroke="#fff" stroke-width="0.6"/>
+<polygon points="41.9,19.1 41.9,25.1 36.7,28.1 31.5,25.1 31.5,19.1 36.7,16.0" fill="#e6e6e6" stroke="#fff" stroke-width="0.6"/>
+<polygon points="125.4,91.3 125.4,97.4 120.2,100.4 114.9,97.4 114.9,91.3 120.2,88.3" fill="#c8c8c8" stroke="#fff" stroke-width="0.6"/>
+<polygon points="88.9,64.2 88.9,70.3 83.6,73.3 78.4,70.3 78.4,64.2 83.6,61.2" fill="#969696" stroke="#fff" stroke-width="0.6"/>
+<polygon points="135.8,91.3 135.8,97.4 130.6,100.4 125.4,97.4 125.4,91.3 130.6,88.3" fill="#e6e6e6" stroke="#fff" stroke-width="0.6"/>
+<polygon points="15.8,100.4 15.8,106.4 10.6,109.4 5.4,106.4 5.4,100.4 10.6,97.4" fill="#c8c8c8" stroke="#fff" stroke-width="0.6"/>
+<polygon points="26.3,28.1 26.3,34.1 21.1,37.1 15.8,34.1 15.8,28.1 21.1,25.1" fill="#e6e6e6" stroke="#fff" stroke-width="0.6"/>
+<polygon points="57.6,46.2 57.6,52.2 52.4,55.2 47.1,52.2 47.1,46.2 52.4,43.2" fill="#969696" stroke="#fff" stroke-width="0.6"/>
+<polygon points="52.4,55.2 52.4,61.2 47.1,64.2 41.9,61.2 41.9,55.2 47.1,52.2" fill="#969696" stroke="#fff" stroke-width="0.6"/>
+<polygon points="109.7,100.4 109.7,106.4 104.5,109.4 99.3,106.4 99.3,100.4 104.5,97.4" fill="#c8c8c8" stroke="#fff" stroke-width="0.6"/>
+<polygon points="15.8,64.2 15.8,70.3 10.6,73.3 5.4,70.3 5.4,64.2 10.6,61.2" fill="#c8c8c8" stroke="#fff" stroke-width="0.6"/>
+<polygon points="26.3,100.4 26.3,106.4 21.1,109.4 15.8,106.4 15.8,100.4 21.1,97.4" fill="#c8c8c8" stroke="#fff" stroke-width="0.6"/>
+<polygon points="114.9,19.1 114.9,25.1 109.7,28.1 104.5,25.1 104.5,19.1 109.7,16.0" fill="#e6e6e6" stroke="#fff" stroke-width="0.6"/>
+<polygon points="36.7,64.2 36.7,70.3 31.5,73.3 26.3,70.3 26.3,64.2 31.5,61.2" fill="#5e5e5e" stroke="#fff" stroke-width="0.6"/>
+<polygon points="109.7,82.3 109.7,88.3 104.5,91.3 99.3,88.3 99.3,82.3 104.5,79.3" fill="#c8c8c8" stroke="#fff" stroke-width="0.6"/>
+<polygon points="21.1,109.4 21.1,115.4 15.8,118.4 10.6,115.4 10.6,109.4 15.8,106.4" fill="#969696" stroke="#fff" stroke-width="0.6"/>
+<polygon points="31.5,109.4 31.5,115.4 26.3,118.4 21.1,115.4 21.1,109.4 26.3,106.4" fill="#969696" stroke="#fff" stroke-width="0.6"/>
+<polygon points="57.6,10.0 57.6,16.0 52.4,19.1 47.1,16.0 47.1,10.0 52.4,7.0" fill="#e6e6e6" stroke="#fff" stroke-width="0.6"/>
+<polygon points="47.1,100.4 47.1,106.4 41.9,109.4 36.7,106.4 36.7,100.4 41.9,97.4" fill="#c8c8c8" stroke="#fff" stroke-width="0.6"/>
+<polygon points="88.9,46.2 88.9,52.2 83.6,55.2 78.4,52.2 78.4,46.2 83.6,43.2" fill="#969696" stroke="#fff" stroke-width="0.6"/>
+<polygon points="47.1,10.0 47.1,16.0 41.9,19.1 36.7,16.0 36.7,10.0 41.9,7.0" fill="#e6e6e6" stroke="#fff" stroke-width="0.6"/>
+<polygon points="31.5,55.2 31.5,61.2 26.3,64.2 21.1,61.2 21.1,55.2 26.3,52.2" fill="#c8c8c8" stroke="#fff" stroke-width="0.6"/>
+<polygon points="104.5,109.4 104.5,115.4 99.3,118.4 94.1,115.4 94.1,109.4 99.3,106.4" fill="#c8c8c8" stroke="#fff" stroke-width="0.6"/>
+<polygon points="125.4,55.2 125.4,61.2 120.2,64.2 114.9,61.2 114.9,55.2 120.2,52.2" fill="#e6e6e6" stroke="#fff" stroke-width="0.6"/>
+<polygon points="94.1,19.1 94.1,25.1 88.9,28.1 83.6,25.1 83.6,19.1 88.9,16.0" fill="#e6e6e6" stroke="#fff" stroke-width="0.6"/>
+<polygon points="73.2,109.4 73.2,115.4 68.0,118.4 62.8,115.4 62.8,109.4 68.0,106.4" fill="#e6e6e6" stroke="#fff" stroke-width="0.6"/>
+<polygon points="62.8,73.3 62.8,79.3 57.6,82.3 52.4,79.3 52.4,73.3 57.6,70.3" fill="#969696" stroke="#fff" stroke-width="0.6"/>
+<polygon points="109.7,64.2 109.7,70.3 104.5,73.3 99.3,70.3 99.3,64.2 104.5,61.2" fill="#c8c8c8" stroke="#fff" stroke-width="0.6"/>
+<polygon points="130.6,46.2 130.6,52.2 125.4,55.2 120.2,52.2 120.2,46.2 125.4,43.2" fill="#e6e6e6" stroke="#fff" stroke-width="0.6"/>
+<polygon points="21.1,37.1 21.1,43.2 15.8,46.2 10.6,43.2 10.6,37.1 15.8,34.1" fill="#e6e6e6" stroke="#fff" stroke-width="0.6"/>
+<polygon points="26.3,82.3 26.3,88.3 21.1,91.3 15.8,88.3 15.8,82.3 21.1,79.3" fill="#e6e6e6" stroke="#fff" stroke-width="0.6"/>
+<polygon points="83.6,109.4 83.6,115.4 78.4,118.4 73.2,115.4 73.2,109.4 78.4,106.4" fill="#e6e6e6" stroke="#fff" stroke-width="0.6"/>
+<polygon points="73.2,91.3 73.2,97.4 68.0,100.4 62.8,97.4 62.8,91.3 68.0,88.3" fill="#e6e6e6" stroke="#fff" stroke-width="0.6"/>
+<polygon points="109.7,28.1 109.7,34.1 104.5,37.1 99.3,34.1 99.3,28.1 104.5,25.1" fill="#c8c8c8" stroke="#fff" stroke-width="0.6"/>
+<polygon points="130.6,118.4 130.6,124.5 125.4,127.5 120.2,124.5 120.2,118.4 125.4,115.4" fill="#e6e6e6" stroke="#fff" stroke-width="0.6"/>
+<polygon points="47.1,82.3 47.1,88.3 41.9,91.3 36.7,88.3 36.7,82.3 41.9,79.3" fill="#e6e6e6" stroke="#fff" stroke-width="0.6"/>
+</g>
+<path d="M4.0,116.9 L4.0,46.2 A42.2,42.2 0 0 1 46.2,4.0 L89.8,4.0 A42.2,42.2 0 0 1 132.0,46.2 L132.0,116.9" fill="none" stroke="#8a8a8a" stroke-width="0.7"/>
+<line x1="4.0" y1="116.9" x2="132.0" y2="116.9" stroke="#555" stroke-width="1.6"/>
+<line x1="12.7" y1="20.6" x2="123.3" y2="20.6" fill="none" stroke="#8a8a8a" stroke-width="0.7"/>
+<path d="M59.0,20.6 A9.0,9.0 0 0 0 77.0,20.6" fill="none" stroke="#8a8a8a" stroke-width="0.7"/>
+<rect x="63.5" y="14.5" width="9.0" height="6.0" fill="none" stroke="#8a8a8a" stroke-width="0.7"/>
+<circle cx="34.9" cy="50.7" r="22.6" fill="none" stroke="#8a8a8a" stroke-width="0.7"/>
+<circle cx="34.9" cy="50.7" r="1.5" fill="#8a8a8a"/>
+<circle cx="101.1" cy="50.7" r="22.6" fill="none" stroke="#8a8a8a" stroke-width="0.7"/>
+<circle cx="101.1" cy="50.7" r="1.5" fill="#8a8a8a"/>
+<polyline points="37.9,20.6 38.0,23.7 38.5,26.8 39.4,29.9 40.5,32.8 41.9,35.6 43.6,38.3 45.6,40.7 47.8,42.9 50.3,44.9 52.9,46.6 55.8,48.1 58.7,49.2 61.7,50.0 64.9,50.5 68.0,50.7 71.1,50.5 74.3,50.0 77.3,49.2 80.2,48.1 83.1,46.6 85.7,44.9 88.2,42.9 90.4,40.7 92.4,38.3 94.1,35.6 95.5,32.8 96.6,29.9 97.5,26.8 98.0,23.7 98.1,20.6" fill="none" stroke="#111" stroke-width="0.8" stroke-dasharray="2.5 2"/>
+</svg><div class="sides"><span>shooter's left</span><span>blue line</span><span>right</span></div><div class="sm">20 ft: <b>30.8%</b> (268), 17th</div></div><div><div class="note"><div class="b" style="font-size:10.5px;letter-spacing:.06em;text-transform:uppercase;margin:14px 0 3px">Our matchup</div><div style="margin-bottom:4px"><b>Shot location.</b> TBL allows the lowest share of 5v5 attempts from within 20 ft (26.9%, 1st); CBJ takes the 3rd-lowest share (26.9%).</div><div style="margin-bottom:4px"><b>Our PP v their PK.</b> TBL PP 19.5% (25th), 0.28 xG/2:00 (16th); CBJ PK allows 0.30 (27th).</div><div style="margin-bottom:4px"><b>Their PP v our PK.</b> CBJ PP 17.5% (28th); TBL PK 77.5% (21st), 0.24 xG against/2:00 (6th).</div><div style="margin-bottom:4px"><b>Faceoffs.</b> CBJ 52.6%, TBL 49.2%. Our centers (100+ draws, not on the injury list): Girgensons 55.0% (327), Point 50.8% (197), Guentzel 40.4% (171).</div></div></div></div><div class="legend">attempts per game in each 4-ft cell: <span class="sw" style="background:#e6e6e6"></span><span class="swl">&lt;0.13</span><span class="sw" style="background:#c8c8c8"></span><span class="swl">0.13-0.26</span><span class="sw" style="background:#969696"></span><span class="swl">0.26-0.39</span><span class="sw" style="background:#5e5e5e"></span><span class="swl">0.39-0.52</span><span class="sw" style="background:#1e1e1e"></span><span class="swl">&gt;0.52</span><span class="swl">; not drawn: 30 for and 27 against from outside the zone</span></div></div><div class="foot"><div>Facts from this season, not predictions; sources and definitions as page 1. Units: man-advantage seconds, periods 1-3; attempts (incl. blocked) go to the unit on the ice at that second; first out = on the ice when the PP or PK began. Slot = between the faceoff dots, top of the circles in. Save % by zone over a third of a season moves a lot by chance.</div><div class="pg">sports-projections<br>page 2 of 2</div></div></section></body></html>

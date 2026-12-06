@@ -1,0 +1,7 @@
+n pairs 6191
+IPP (>=20 on-ice GF both yrs)    F: all r=0.270 n=2085 | same r=0.288 n=1771 | changed r=0.144 n=314
+IPP (>=20 on-ice GF both yrs)    D: all r=0.296 n=1303 | same r=0.303 n=1088 | changed r=0.227 n=215
+on-ice GF/60 (>=300 min)         F: all r=0.474 n=2826 | same r=0.484 n=2307 | changed r=0.365 n=519
+on-ice GF/60 (>=300 min)         D: all r=0.264 n=1543 | same r=0.276 n=1261 | changed r=0.171 n=282
+5v5 pts/60 (>=300 min)           F: all r=0.524 n=2826 | same r=0.529 n=2307 | changed r=0.432 n=519
+5v5 pts/60 (>=300 min)           D: all r=0.404 n=1543 | same r=0.418 n=1261 | changed r=0.285 n=282

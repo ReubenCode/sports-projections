@@ -1,0 +1,112 @@
+{
+ "derived_on": [
+  "2013-14",
+  "2014-15",
+  "2015-16",
+  "2016-17",
+  "2017-18",
+  "2018-19",
+  "2019-20",
+  "2020-21",
+  "2021-22",
+  "2022-23"
+ ],
+ "K": {
+  "shots": {
+   "F": 40,
+   "D": 40
+  },
+  "goals": {
+   "F": 105,
+   "D": 160
+  },
+  "points": {
+   "F": 50,
+   "D": 50
+  }
+ },
+ "K_plain": {
+  "shots": {
+   "F": 40,
+   "D": 45
+  },
+  "goals": {
+   "F": 100,
+   "D": 160
+  },
+  "points": {
+   "F": 50,
+   "D": 50
+  }
+ },
+ "use_age": {
+  "shots": true,
+  "goals": true,
+  "points": true
+ },
+ "use_era": {
+  "shots": false,
+  "goals": true,
+  "points": true
+ },
+ "peak_age": 27,
+ "part_a": {
+  "derived_on": [
+   "2013-14",
+   "2014-15",
+   "2015-16",
+   "2016-17",
+   "2017-18",
+   "2018-19",
+   "2019-20",
+   "2020-21",
+   "2021-22",
+   "2022-23",
+   "2023-24",
+   "2024-25",
+   "2025-26"
+  ],
+  "shots": {
+   "age": true,
+   "era": true,
+   "K": {
+    "F": 35,
+    "D": 40
+   },
+   "rmse_by_variant": {
+    "age=False,era=False": 0.387432804037796,
+    "age=True,era=False": 0.37954906241364555,
+    "age=False,era=True": 0.3852641085195925,
+    "age=True,era=True": 0.3776299002486983
+   }
+  },
+  "goals": {
+   "age": true,
+   "era": true,
+   "K": {
+    "F": 105,
+    "D": 160
+   },
+   "rmse_by_variant": {
+    "age=False,era=False": 0.0753599420074418,
+    "age=True,era=False": 0.07481594736217526,
+    "age=False,era=True": 0.07534589701089905,
+    "age=True,era=True": 0.0748051249161179
+   }
+  },
+  "points": {
+   "age": true,
+   "era": true,
+   "K": {
+    "F": 45,
+    "D": 50
+   },
+   "rmse_by_variant": {
+    "age=False,era=False": 0.14843836707604582,
+    "age=True,era=False": 0.14647224047747656,
+    "age=False,era=True": 0.14841487014956248,
+    "age=True,era=True": 0.1464486474100458
+   }
+  }
+ }
+}

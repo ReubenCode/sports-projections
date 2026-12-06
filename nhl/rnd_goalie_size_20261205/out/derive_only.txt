@@ -1,0 +1,124 @@
+AHL regular-season rows 2007-08..2024-25 by shots source: {'none': {'rows': 18, 'gp': 499.0}, 'shotsAgainst': {'rows': 1380, 'gp': 31251.0}}
+  usable share 98.7% (PREREG: AHL candidates dropped if < 90%)
+landing NHL shots == CSV shots for 100.0% of 1529 CSV goalie-seasons (within 2%: 100.0%)
+
+================ PART A (descriptive), seasons through 2022 ================
+
+A1. Goalie height by season (CSV goalies; listed height = one current/final listing per goalie)
+ season  goalies  shot_wtd_H  goalie_mean_H  share_shots_76plus  share_shots_74orless  shot_wtd_Wt  shot_wtd_sd_H
+2010-11       87      73.843         73.828               0.129                 0.728      200.689          1.581
+2011-12       88      73.923         73.807               0.160                 0.708      200.934          1.711
+2012-13       82      74.173         73.793               0.179                 0.668      202.562          1.798
+2013-14       97      74.241         74.186               0.231                 0.628      202.679          1.839
+2014-15       92      74.335         74.228               0.234                 0.591      203.349          1.837
+2015-16       92      74.687         74.467               0.276                 0.532      204.208          1.724
+2016-17       94      74.747         74.479               0.328                 0.491      206.088          1.743
+2017-18       95      74.621         74.432               0.306                 0.519      205.710          1.870
+2018-19       93      74.746         74.366               0.333                 0.503      206.107          1.962
+2019-20       87      74.626         74.575               0.322                 0.500      204.345          1.953
+2020-21       98      74.631         74.510               0.315                 0.529      203.305          1.801
+2021-22      119      74.734         74.588               0.329                 0.474      203.592          1.744
+2022-23      106      74.706         74.642               0.314                 0.483      201.792          1.681
+  change 2010-11 -> 2022-23 in shot-weighted mean height: +0.86 in, goalie-bootstrap 95% CI +0.33 to +1.42
+
+  games-weighted listed height/weight by season (stats REST bios, regular season):
+              goalies  games_wtd_H  games_wtd_Wt  share_games_76plus  share_games_72orless
+season_start                                                                              
+1990             77.0        71.10        184.51                0.04                  0.76
+1991             73.0        71.03        184.89                0.02                  0.76
+1992             72.0        71.17        185.45                0.04                  0.72
+1993             80.0        71.39        187.08                0.05                  0.67
+1994             68.0        71.74        190.84                0.06                  0.56
+1995             78.0        71.87        190.57                0.05                  0.56
+1996             77.0        71.98        189.78                0.03                  0.55
+1997             73.0        72.21        191.89                0.05                  0.50
+1998             85.0        72.16        191.86                0.04                  0.52
+1999             83.0        72.28        193.73                0.05                  0.49
+2000             89.0        72.35        193.84                0.04                  0.50
+2001             89.0        72.77        194.51                0.05                  0.40
+2002             91.0        72.89        196.73                0.04                  0.37
+2003             94.0        72.89        196.46                0.03                  0.35
+2005             91.0        73.07        197.07                0.06                  0.32
+2006             84.0        73.04        195.47                0.06                  0.33
+2007             89.0        73.16        196.92                0.06                  0.30
+2008             89.0        73.33        197.06                0.11                  0.28
+2009             83.0        73.61        198.99                0.12                  0.19
+2010             87.0        73.83        200.67                0.13                  0.13
+2011             89.0        73.89        200.89                0.15                  0.15
+2012             82.0        74.11        202.38                0.17                  0.14
+2013             97.0        74.25        202.84                0.23                  0.14
+2014             92.0        74.34        203.36                0.23                  0.12
+2015             92.0        74.68        204.36                0.28                  0.06
+2016             95.0        74.71        205.73                0.32                  0.08
+2017             95.0        74.62        205.57                0.30                  0.11
+2018             93.0        74.74        205.96                0.33                  0.11
+2019             87.0        74.61        204.15                0.31                  0.14
+2020             98.0        74.63        203.43                0.31                  0.11
+2021            100.0        74.85        204.28                0.34                  0.09
+2022            100.0        74.74        201.65                0.32                  0.08
+
+A2. Spread / restriction of range
+  height (in): 277 goalies, mean 74.26, sd 1.83, p5/25/50/75/95 [71.0, 73.0, 74.0, 75.0, 77.2], min 70, max 79
+  weight (lb): 277 goalies, mean 199.26, sd 15.05, p5/25/50/75/95 [175.8, 188.0, 199.0, 210.0, 223.0], min 163, max 250
+  share 73-78 in (6'1"-6'6"): 82.7% of goalies, 87.2% of shots faced
+  height distribution (goalies; share of shots):
+   70 in: 4 (0.6%), 71 in: 12 (4.7%), 72 in: 29 (5.6%), 73 in: 49 (18.2%), 74 in: 70 (26.9%), 75 in: 49 (17.0%), 76 in: 28 (12.4%), 77 in: 22 (7.9%), 78 in: 11 (4.7%), 79 in: 3 (1.8%)
+  weight-for-height: weight = -128.9 + 4.42 x height (lb per in), sd of WfH 12.6 lb; corr(height, weight) 0.54
+
+A3. Raw relation of size to save % vs league (goalie-seasons, weighted by shots against)
+height  goalies  goalie_seasons  shots     dev      lo     hi  save_pct_equiv
+  <=73       94             396 270578 -0.0003 -0.0023 0.0014          0.9113
+    74       70             328 249575 -0.0011 -0.0030 0.0004          0.9102
+    75       49             210 157398  0.0005 -0.0026 0.0026          0.9115
+    76       28             130 115203  0.0022 -0.0013 0.0047          0.9127
+    77       22              90  73459 -0.0002 -0.0060 0.0027          0.9108
+  >=78       14              76  60772  0.0008 -0.0040 0.0043          0.9118
+  pbp goalie-seasons 598; league GSAx per SOG is 0 by construction (season-scaled xG)
+                                                                  fit    n  goalies    slope       lo       hi
+                                               height, per inch (all) 1230      277 +0.00025 -0.00030 +0.00081
+                                              weight, per 10 lb (all) 1230      277 +0.00026 -0.00038 +0.00093
+                                   weight-for-height, per 10 lb (all) 1230      277 +0.00015 -0.00052 +0.00092
+                                                  BMI, per unit (all) 1230      277 +0.00007 -0.00044 +0.00066
+                               height, per inch (1,000+ shot seasons)  408      105 +0.00031 -0.00035 +0.00095
+            height, per inch (low-history: < 2,000 prior-3 NHL shots)  701      242 -0.00021 -0.00083 +0.00039
+                             height, per inch (established: >= 2,000)  529      112 +0.00053 -0.00016 +0.00130
+                                        two-variable: height per inch 1230      277 +0.00025 -0.00031 +0.00083
+                                    ... + weight-for-height per 10 lb 1230      277 +0.00015 -0.00050 +0.00093
+       height per inch, one row per goalie (1,000+ shots), unweighted  147      147 +0.00049 -0.00017 +0.00122
+height per inch on goals saved above expected per SOG (2017-2022 pbp)  598      186 -0.00016 -0.00104 +0.00061
+  (slope units: save % points per unit; e.g. +0.00100 per inch = +.001 save % per inch)
+
+A4. Listed weights
+  multiples of 5: 40.1%; multiples of 10: 19.9% (of 277 goalies; ~20% / ~10% if uniform)
+  mean listed height / weight by 5-year birth cohort:
+      goalies  height  weight
+dec                          
+1965        1    73.0   170.0
+1970        7    72.4   199.4
+1975       17    72.9   195.1
+1980       43    73.9   196.1
+1985       59    73.8   198.8
+1990       71    74.8   202.6
+1995       64    74.7   200.7
+2000       15    75.1   194.5
+  stats REST bios: goalies with more than one listed height / weight across 1990-91..2025-26 seasons: 0 / 0 of 561
+
+================ PART B (projection; Marcel prior) ================
+derive rows 753 (685485 shots); low-history rows 348 (212786 shots); with recent AHL shots 430 (of them low-history 319)
+
+  derive (targets 2013-14..2022-23) RMSE and tuned parameters:
+   Marcel   all 0.01169 | low-history 0.01341 | established 0.01083 | params {}
+   B1       all 0.01169 | low-history 0.01342 | established 0.01081 | params {"b": 0.0003}
+   B2       all 0.01168 | low-history 0.01343 | established 0.01081 | params {"b": 0.0003, "c": 0.0002}
+   B3       all 0.01163 | low-history 0.01326 | established 0.01082 | params {"a": -0.002, "t": 0.7, "KA": 20000}
+   B3 t=0   all 0.01165 | low-history 0.01332 | established 0.01082 | params {"a": -0.0015, "t": 0.0, "KA": 0}
+   B4       all 0.01163 | low-history 0.01329 | established 0.01080 | params {"size": "B2", "b": 0.0002, "c": 0.0002, "a": -0.002, "t": 0.65, "KA": 20000}
+
+  rookie derive rows 158 (34182 shots; with recent AHL shots 109; 300+ shots 38)
+   R0       derive RMSE 0.02376 | params {}
+   R-level  derive RMSE 0.02353 | params {"aR": -0.0035}
+   R1       derive RMSE 0.02352 | params {"aR": -0.0035, "b": 0.0004}
+   R2       derive RMSE 0.02351 | params {"aR": -0.0035, "b": 0.0003, "c": 0.0006}
+   R3       derive RMSE 0.02335 | params {"aR": -0.005, "a": 0.0025, "t": 0.8, "KA": 10000}
+
+--derive-only: stopping before the test seasons.

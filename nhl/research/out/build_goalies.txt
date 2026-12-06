@@ -1,0 +1,21 @@
+K0 22400 weighted shots, K_in 3184.1 shots; 2025-26 league save % 0.8958
+  self-check Vasilevskiy: preseason 0.9020 (study .9020)
+  self-check Hildeby: preseason 0.8973 (study .8973)
+2026-27 through 2026-12-04: 463 games, 80 goalies, 25137 shots faced, league save % 0.8914; vs practice CSV snapshot: shots within 3% for 1.000 of 80 goalies
+               name team  gp  sa     sv    pre  trust    est     lo     hi
+   Jesper Wallstedt  MIN  26 679 0.9146 0.8990 0.1758 0.8981 0.8842 0.9119
+     Spencer Knight  CHI  23 670 0.8910 0.8975 0.1738 0.8927 0.8786 0.9068
+   Leevi Meriläinen  VAN  22 632 0.8797 0.8938 0.1656 0.8878 0.8735 0.9021
+   Yaroslav Askarov  SJS  21 601 0.8902 0.8931 0.1588 0.8889 0.8746 0.9032
+         Joel Hofer  STL  21 600 0.9200 0.8995 0.1586 0.8990 0.8851 0.9128
+        Juuse Saros  NSH  21 600 0.9150 0.8951 0.1586 0.8945 0.8805 0.9085
+       Ilya Sorokin  NYI  20 575 0.9148 0.8995 0.1530 0.8981 0.8842 0.9120
+     Stuart Skinner  WPG  21 562 0.8879 0.8942 0.1500 0.8895 0.8752 0.9037
+     Jeremy Swayman  BOS  20 534 0.8989 0.8981 0.1436 0.8944 0.8803 0.9084
+Mackenzie Blackwood  COL  20 512 0.9062 0.8983 0.1385 0.8956 0.8815 0.9096
+       Jacob Fowler  MTL  18 503 0.9125 0.8970 0.1364 0.8953 0.8812 0.9093
+     Jake Oettinger  DAL  22 501 0.9102 0.8980 0.1360 0.8958 0.8818 0.9098
+ Andrei Vasilevskiy  TBL  20 486 0.9012 0.9020 0.1324 0.8980 0.8841 0.9119
+     Logan Thompson  WSH  19 482 0.8859 0.9008 0.1315 0.8950 0.8809 0.9091
+     Karel Vejmelka  UTA  20 479 0.8727 0.8961 0.1308 0.8891 0.8748 0.9035
+wrote mlb-app/src/data/research/nhl/goalies.json: 80 goalies

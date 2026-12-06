@@ -1,0 +1,4 @@
+cache/
+out/*.csv
+out/*.parquet
+out/*.pkl
