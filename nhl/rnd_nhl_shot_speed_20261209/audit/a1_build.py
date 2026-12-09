@@ -2,7 +2,7 @@
 Own code (not the study's build.py). Output: out/ps_audit.csv, out/shotlevel_calib.txt"""
 import glob, json, os
 import numpy as np, pandas as pd
-MAIN = '~/projects/MLB2026'
+MAIN = os.path.expanduser(os.environ.get('REPO_DATA_ROOT', '~/sports-projections'))
 CACHE = 'nhl/rnd_nhl_shot_speed_20261209/cache/edge'
 OUT = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'out')
 S = [2021, 2022, 2023, 2024, 2025]
