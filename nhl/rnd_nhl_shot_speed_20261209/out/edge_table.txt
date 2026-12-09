@@ -1,0 +1,2 @@
+pairs 3187, not cached 0, cached 3187, status counts {200: 3187}, with top+avg speed 3186
+with speed by season: {2021: 640, 2022: 644, 2023: 637, 2024: 624, 2025: 641}

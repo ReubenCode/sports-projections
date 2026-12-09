@@ -1,0 +1,28 @@
+qualified player-seasons (>= 50 unblocked attempts): 3,187; with EDGE top+avg speed: 3,186; missing EDGE: 1
+EXPLORATORY (not pre-registered). Shot-mix controls from season s added to every (b) model.
+
+== all skaters: pairs 2139, players 726; R2_oos vs a position-only baseline ==
+  mix            +14.68%  95% [+9.94, +18.37]
+  P              +16.88%  95% [+11.73, +20.63]
+  S:top_mph      +14.96%  95% [+10.08, +18.50]
+  S:avg_mph      +15.66%  95% [+10.82, +19.27]
+  S:hard_rate    +15.30%  95% [+10.41, +18.90]
+  PS:top_mph     +17.17%  95% [+11.90, +20.75]
+  PS:avg_mph     +17.63%  95% [+12.52, +21.15]
+  PS:hard_rate   +17.35%  95% [+12.23, +20.87]
+  speed adds over mix + P (top_mph): +0.28 pts  95% [-0.26, +0.90]
+  speed adds over mix + P (avg_mph): +0.75 pts  95% [+0.11, +1.47]
+  speed adds over mix + P (hard_rate): +0.47 pts  95% [-0.12, +1.24]
+
+== forwards only: pairs 1440, players 480; R2_oos vs a position-only baseline ==
+  mix            +18.25%  95% [+12.63, +22.79]
+  P              +20.36%  95% [+14.42, +24.64]
+  S:top_mph      +18.56%  95% [+12.86, +22.98]
+  S:avg_mph      +19.29%  95% [+13.34, +23.57]
+  S:hard_rate    +19.03%  95% [+13.43, +23.44]
+  PS:top_mph     +20.68%  95% [+14.58, +24.85]
+  PS:avg_mph     +21.12%  95% [+15.03, +25.23]
+  PS:hard_rate   +20.90%  95% [+15.00, +24.91]
+  speed adds over mix + P (top_mph): +0.33 pts  95% [-0.51, +1.27]
+  speed adds over mix + P (avg_mph): +0.76 pts  95% [-0.03, +1.69]
+  speed adds over mix + P (hard_rate): +0.54 pts  95% [-0.23, +1.54]

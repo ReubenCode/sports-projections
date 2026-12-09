@@ -1,0 +1,158 @@
+qualified player-seasons (>= 50 unblocked attempts): 3,187; with EDGE top+avg speed: 3,186; missing EDGE: 1
+by season x group:
+grp       D    F
+season          
+2021    213  427
+2022    208  436
+2023    216  421
+2024    211  413
+2025    206  435
+
+== speed summaries (mph; hard_rate = 80+ mph EDGE attempts per 100 pbp attempts) ==
+            top_mph  avg_mph  hard_rate
+grp season                             
+D   2021      94.30    66.74      19.93
+    2022      93.96    65.97      18.60
+    2023      93.54    66.55      17.59
+    2024      92.46    68.36      14.34
+    2025      92.65    67.52      15.99
+F   2021      89.66    51.83       7.35
+    2022      89.11    51.61       7.33
+    2023      88.95    51.67       6.86
+    2024      87.49    55.97       5.16
+    2025      86.86    52.10       5.47
+SD within group (pooled seasons):
+     top_mph  avg_mph  hard_rate
+grp                             
+D       4.55     3.28       9.05
+F       4.90     5.28       5.66
+corr(hardest, average) within season x group z: {'D': 0.626, 'F': 0.535}
+median unblocked attempts: {'D': 128.0, 'F': 165.0}
+M1 (goals - xG per 100 unblocked attempts), attempt-weighted mean by group: {'D': 0.215, 'F': -0.003}
+
+== descriptive: by within season x group quintile of hardest shot ==
+  speed grp  quintile   n  mph     M1  xg_per100  sh_pct_unb  slap_sh  dist  ow_sh
+top_mph   D         1 214 86.9 -0.053       3.34        3.29    0.176  51.1  0.196
+top_mph   D         2 209 91.0  0.107       3.33        3.43    0.226  51.4  0.221
+top_mph   D         3 211 93.5  0.085       3.34        3.42    0.235  51.9  0.220
+top_mph   D         4 209 95.9  0.279       3.38        3.66    0.262  51.2  0.228
+top_mph   D         5 211 99.6  0.490       3.48        3.96    0.305  51.7  0.221
+top_mph   F         1 429 81.8 -0.773       8.53        7.76    0.041  26.8  0.356
+top_mph   F         2 425 85.8 -0.362       8.41        8.04    0.050  27.4  0.372
+top_mph   F         3 426 88.4 -0.061       8.36        8.29    0.062  27.8  0.380
+top_mph   F         4 425 90.9 -0.012       8.03        8.02    0.079  28.9  0.382
+top_mph   F         5 427 95.2  0.730       7.67        8.40    0.115  30.1  0.416
+  speed grp  quintile   n  mph     M1  xg_per100  sh_pct_unb  slap_sh  dist  ow_sh
+avg_mph   D         1 214 62.8 -0.143       3.64        3.49    0.182  49.9  0.208
+avg_mph   D         2 209 65.3  0.001       3.41        3.42    0.211  51.2  0.219
+avg_mph   D         3 211 66.9  0.275       3.38        3.65    0.249  51.3  0.229
+avg_mph   D         4 209 68.6  0.342       3.31        3.66    0.271  51.8  0.221
+avg_mph   D         5 211 71.6  0.468       3.24        3.71    0.305  52.7  0.214
+avg_mph   F         1 429 45.8 -1.297       9.69        8.39    0.039  24.2  0.339
+avg_mph   F         2 425 49.9 -0.604       8.74        8.14    0.049  26.8  0.360
+avg_mph   F         3 426 52.5 -0.484       8.19        7.70    0.056  28.2  0.369
+avg_mph   F         4 425 55.1  0.475       7.74        8.22    0.074  29.2  0.392
+avg_mph   F         5 427 59.8  1.216       7.02        8.24    0.128  31.8  0.437
+
+== (a) same season: M1 on speed (WLS, weight = unblocked attempts, season x group FE) ==
+  M1      top_mph|A    slope +0.465  95% [+0.355, +0.574]  97.5% [+0.333, +0.589]  (n 3186, players 982)
+  M1      top_mph|B    slope +0.053  95% [-0.045, +0.163]  97.5% [-0.066, +0.180]  (n 3186, players 982)
+  M1      top_mph|C    slope +0.068  95% [-0.032, +0.176]  97.5% [-0.047, +0.191]  (n 3186, players 982)
+  M1      avg_mph|A    slope +0.750  95% [+0.649, +0.844]  97.5% [+0.634, +0.860]  (n 3186, players 982)
+  M1      avg_mph|B    slope +0.288  95% [+0.169, +0.414]  97.5% [+0.156, +0.431]  (n 3186, players 982)
+  M1      avg_mph|C    slope +0.272  95% [+0.154, +0.397]  97.5% [+0.138, +0.415]  (n 3186, players 982)
+  M1      hard_rate|A  slope +0.577  95% [+0.488, +0.662]  97.5% [+0.476, +0.674]  (n 3186, players 982)
+  M1      hard_rate|B  slope +0.179  95% [+0.069, +0.291]  97.5% [+0.054, +0.311]  (n 3186, players 982)
+  M1      hard_rate|C  slope +0.184  95% [+0.072, +0.297]  97.5% [+0.059, +0.316]  (n 3186, players 982)
+  VERDICT (a): {'top_mph': 'EXPLAINED BY SHOT MIX', 'avg_mph': 'RELATES'}
+
+-- (a) secondary: forwards / defencemen separately (models A, C) --
+  M1      top_mph|A    slope +0.570  95% [+0.417, +0.699]  97.5% [+0.389, +0.724]  (n 2132, players 651)
+  M1      top_mph|C    slope +0.086  95% [-0.051, +0.220]  97.5% [-0.066, +0.246]  (n 2132, players 651)
+  M1      avg_mph|A    slope +0.924  95% [+0.798, +1.038]  97.5% [+0.779, +1.057]  (n 2132, players 651)
+  M1      avg_mph|C    slope +0.419  95% [+0.210, +0.624]  97.5% [+0.178, +0.659]  (n 2132, players 651)
+  M1      hard_rate|A  slope +0.713  95% [+0.603, +0.820]  97.5% [+0.584, +0.831]  (n 2132, players 651)
+  M1      hard_rate|C  slope +0.266  95% [+0.128, +0.396]  97.5% [+0.105, +0.416]  (n 2132, players 651)
+  M1      top_mph|A    slope +0.187  95% [+0.077, +0.299]  97.5% [+0.058, +0.315]  (n 1054, players 331)
+  M1      top_mph|C    slope +0.090  95% [-0.030, +0.205]  97.5% [-0.046, +0.225]  (n 1054, players 331)
+  M1      avg_mph|A    slope +0.258  95% [+0.157, +0.365]  97.5% [+0.141, +0.379]  (n 1054, players 331)
+  M1      avg_mph|C    slope +0.197  95% [+0.074, +0.314]  97.5% [+0.061, +0.330]  (n 1054, players 331)
+  M1      hard_rate|A  slope +0.169  95% [+0.076, +0.256]  97.5% [+0.061, +0.271]  (n 1054, players 331)
+  M1      hard_rate|C  slope +0.085  95% [-0.041, +0.198]  97.5% [-0.056, +0.212]  (n 1054, players 331)
+
+-- (a) secondary: M2 (shooting % on target minus xG per shot on target), M3 (accuracy) --
+  M2      top_mph|A    slope +0.629  95% [+0.478, +0.772]  97.5% [+0.459, +0.794]  (n 3186, players 982)
+  M2      top_mph|C    slope +0.154  95% [+0.008, +0.306]  97.5% [-0.009, +0.323]  (n 3186, players 982)
+  M2      avg_mph|A    slope +0.852  95% [+0.703, +0.996]  97.5% [+0.679, +1.014]  (n 3186, players 982)
+  M2      avg_mph|C    slope +0.390  95% [+0.215, +0.570]  97.5% [+0.188, +0.598]  (n 3186, players 982)
+  M2      hard_rate|A  slope +0.728  95% [+0.603, +0.848]  97.5% [+0.579, +0.860]  (n 3186, players 982)
+  M2      hard_rate|C  slope +0.275  95% [+0.109, +0.438]  97.5% [+0.090, +0.460]  (n 3186, players 982)
+  M3      top_mph|A    slope -0.225  95% [-0.428, -0.010]  97.5% [-0.454, +0.019]  (n 3186, players 982)
+  M3      top_mph|C    slope -0.341  95% [-0.569, -0.097]  97.5% [-0.610, -0.066]  (n 3186, players 982)
+  M3      avg_mph|A    slope -0.117  95% [-0.346, +0.111]  97.5% [-0.377, +0.154]  (n 3186, players 982)
+  M3      avg_mph|C    slope -0.387  95% [-0.729, -0.025]  97.5% [-0.777, +0.023]  (n 3186, players 982)
+  M3      hard_rate|A  slope -0.119  95% [-0.342, +0.113]  97.5% [-0.371, +0.162]  (n 3186, players 982)
+  M3      hard_rate|C  slope -0.134  95% [-0.418, +0.182]  97.5% [-0.449, +0.229]  (n 3186, players 982)
+
+-- (a) sensitivity: >= 150 unblocked attempts --
+  M1      top_mph|A    slope +0.507  95% [+0.346, +0.651]  97.5% [+0.314, +0.670]  (n 1612, players 527)
+  M1      top_mph|C    slope +0.125  95% [-0.028, +0.265]  97.5% [-0.047, +0.280]  (n 1612, players 527)
+  M1      avg_mph|A    slope +0.827  95% [+0.699, +0.953]  97.5% [+0.671, +0.970]  (n 1612, players 527)
+  M1      avg_mph|C    slope +0.386  95% [+0.190, +0.572]  97.5% [+0.157, +0.596]  (n 1612, players 527)
+  M1      hard_rate|A  slope +0.626  95% [+0.520, +0.732]  97.5% [+0.507, +0.745]  (n 1612, players 527)
+  M1      hard_rate|C  slope +0.255  95% [+0.105, +0.392]  97.5% [+0.086, +0.417]  (n 1612, players 527)
+
+-- (a) sensitivity: 5v5 only (weight = 5v5 unblocked attempts) --
+  M1_5v5  top_mph|A    slope +0.417  95% [+0.308, +0.529]  97.5% [+0.292, +0.548]  (n 3186, players 982)
+  M1_5v5  top_mph|C    slope +0.082  95% [-0.028, +0.199]  97.5% [-0.038, +0.213]  (n 3186, players 982)
+  M1_5v5  avg_mph|A    slope +0.626  95% [+0.525, +0.729]  97.5% [+0.504, +0.744]  (n 3186, players 982)
+  M1_5v5  avg_mph|C    slope +0.231  95% [+0.115, +0.352]  97.5% [+0.095, +0.368]  (n 3186, players 982)
+  M1_5v5  hard_rate|A  slope +0.507  95% [+0.413, +0.603]  97.5% [+0.399, +0.615]  (n 3186, players 982)
+  M1_5v5  hard_rate|C  slope +0.192  95% [+0.074, +0.312]  97.5% [+0.054, +0.329]  (n 3186, players 982)
+
+-- (a) full model C coefficients (hardest shot), point estimates --
+  z_top_mph +0.068, z_slap_sh +0.094, z_tipdef_sh -0.255, z_backhand_sh -0.142, z_dist_mean -0.109, z_pp_sh +0.330, z_reb_sh -0.439, z_rush_sh +0.066, z_log_att +0.114, z_ow_sh +0.168, z_ce_sh -0.083
+
+== (b) next season: M1(s+1) from prior finishing (P), speed (S), both; leave-one-pair-out CV ==
+  pairs by s: {2021: 533, 2022: 543, 2023: 533, 2024: 530}
+  K on all pairs (info only): split-half r 0.195, Spearman-Brown 0.327, K 376 attempts
+  pairs 2139, players 726
+  R2_oos P                +9.86%  95% [+6.34, +13.17]
+  R2_oos Praw             +8.41%  95% [+5.41, +11.49]
+  R2_oos S:top_mph        +3.85%  95% [+1.75, +6.17]
+  R2_oos S:avg_mph        +10.86%  95% [+7.46, +14.32]
+  R2_oos S:hard_rate      +6.69%  95% [+4.03, +9.61]
+  R2_oos PS:top_mph       +11.70%  95% [+7.99, +15.11]
+  R2_oos PS:avg_mph       +15.15%  95% [+11.20, +18.85]
+  R2_oos PS:hard_rate     +12.81%  95% [+9.22, +16.28]
+  R2_oos PrawS:top_mph    +10.55%  95% [+7.18, +13.73]
+  R2_oos PrawS:avg_mph    +14.55%  95% [+10.81, +18.16]
+  R2_oos PrawS:hard_rate  +11.99%  95% [+8.64, +15.28]
+  d1:top_mph       -6.01 pts  95% [-9.80, -2.22]  97.5% [-10.45, -1.84]
+  d2:top_mph       +1.84 pts  95% [+0.68, +3.12]  97.5% [+0.55, +3.28]
+  d2raw:top_mph    +2.14 pts  95% [+0.85, +3.58]  97.5% [+0.68, +3.77]
+  d1:avg_mph       +1.00 pts  95% [-2.50, +4.87]  97.5% [-3.05, +5.39]
+  d2:avg_mph       +5.29 pts  95% [+3.43, +7.35]  97.5% [+3.20, +7.69]
+  d2raw:avg_mph    +6.14 pts  95% [+4.05, +8.31]  97.5% [+3.76, +8.71]
+  d1:hard_rate     -3.17 pts  95% [-7.04, +0.68]  97.5% [-7.65, +1.21]
+  d2:hard_rate     +2.95 pts  95% [+1.52, +4.50]  97.5% [+1.33, +4.76]
+  d2raw:hard_rate  +3.58 pts  95% [+1.94, +5.30]  97.5% [+1.75, +5.58]
+  VERDICT (b): {'top_mph': 'PRIOR FINISHING BETTER; SPEED ADDS', 'avg_mph': 'SPEED ADDS'}
+
+-- (b) context: is finishing (M1) itself stable? --
+  year-to-year r of M1 (all): 0.293 [0.241, 0.344] n 2139 -> weak
+  year-to-year r of M1 (F): 0.326 [0.268, 0.383] n 1440 -> weak
+  year-to-year r of M1 (D): 0.075 [-0.018, 0.161] n 699 -> not shown
+  split-half (odd/even games) M1 (all): r 0.208, Spearman-Brown 0.344 [0.290, 0.395]
+  split-half (odd/even games) M1 (F): r 0.226, Spearman-Brown 0.368 [0.306, 0.426]
+  split-half (odd/even games) M1 (D): r 0.103, Spearman-Brown 0.186 [0.071, 0.288]
+
+== (c) stability of speed, year to year (raw values, within position group) ==
+  top_mph    F: r 0.628 [0.587, 0.669], Spearman 0.611, n 1440 -> moderately stable
+  top_mph    D: r 0.700 [0.646, 0.747], Spearman 0.691, n 699 -> stable
+  avg_mph    F: r 0.694 [0.653, 0.733], Spearman 0.658, n 1440 -> moderately stable
+  avg_mph    D: r 0.738 [0.689, 0.780], Spearman 0.719, n 699 -> stable
+  hard_rate  F: r 0.854 [0.821, 0.882], Spearman 0.811, n 1440 -> stable
+  hard_rate  D: r 0.809 [0.767, 0.840], Spearman 0.797, n 699 -> stable
+
+wrote out/results.json

@@ -1,0 +1,24 @@
+rows: walk-forward 769,955, shooter table 769,955
+games: walk-forward 6,560, shooter table 6,560
+games in both: 6,560; in one table only: 0; row-count mismatch: 0
+row disagreements: 0 in 0 games (dropped)
+joined rows 769,955, games 6,560
+games per season: {2021: 1312, 2022: 1312, 2023: 1312, 2024: 1312, 2025: 1312}
+attempts by shooter position: {'D': 248661, 'C': 241749, 'L': 146989, 'R': 132464, 'G': 92}
+xG scale (league goals / xG on the shot set): {2021: 0.9881, 2022: 0.9237, 2023: 0.9622, 2024: 0.9737, 2025: 0.9354}
+orientation 2021: left-shot D on y>0 0.736, right-shot D 0.214 -> ok
+orientation 2022: left-shot D on y>0 0.743, right-shot D 0.222 -> ok
+orientation 2023: left-shot D on y>0 0.732, right-shot D 0.211 -> ok
+orientation 2024: left-shot D on y>0 0.740, right-shot D 0.193 -> ok
+orientation 2025: left-shot D on y>0 0.721, right-shot D 0.212 -> ok
+orientation check: PASS (AL = +1)
+player-seasons with any attempt: 4,687; with >= 50 unblocked attempts: 3,187
+qualified by season x group:
+grp       D    F
+season          
+2021    213  428
+2022    208  436
+2023    216  421
+2024    211  413
+2025    206  435
+shot-set totals check: attempts 562,142, goals 38,026, scaled xG 38,026.0 (should equal goals per season by construction)

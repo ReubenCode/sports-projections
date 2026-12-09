@@ -1,0 +1,37 @@
+== synthetic check (PREREG) ==
+planted +0.5 per SD: player-seasons 1376, players 682
+  M1      top_mph|A    slope +0.347  95% [+0.208, +0.485]  97.5% [+0.197, +0.493]  (n 1376, players 682)
+  M1      top_mph|C    slope +0.378  95% [+0.222, +0.526]  97.5% [+0.202, +0.537]  (n 1376, players 682)
+  must-check 1a: A +0.347, C +0.378 within 0.15 of 0.5 and verdict RELATES -> FAIL
+  pairs 676, players 381
+  R2_oos P                +4.87%  95% [+0.58, +10.22]
+  R2_oos Praw             +2.98%  95% [-1.18, +7.40]
+  R2_oos S:top_mph        -0.13%  95% [-4.13, +3.40]
+  R2_oos PS:top_mph       +4.15%  95% [-3.10, +9.71]
+  R2_oos PrawS:top_mph    +2.55%  95% [-4.60, +7.61]
+  d1:top_mph       -4.99 pts  95% [-10.25, -1.00]  97.5% [-11.28, -0.72]
+  d2:top_mph       -0.72 pts  95% [-4.47, +2.03]  97.5% [-5.38, +2.19]
+  d2raw:top_mph    -0.43 pts  95% [-4.18, +2.70]  97.5% [-4.95, +2.81]
+  must-check 1b: d2 = -0.72 pts > 0 -> FAIL  (verdict: PRIOR FINISHING BETTER)
+  null  0: A slope -0.082 [-0.198, +0.057]  (b) CAN'T TELL
+  null  1: A slope -0.048 [-0.200, +0.101]  (b) PRIOR FINISHING BETTER; NO MEANINGFUL GAIN
+  null  2: A slope -0.038 [-0.161, +0.100]  (b) PRIOR FINISHING BETTER; NO MEANINGFUL GAIN
+  null  3: A slope +0.041 [-0.109, +0.172]  (b) CAN'T TELL
+  null  4: A slope -0.015 [-0.175, +0.112]  (b) CAN'T TELL
+  null  5: A slope +0.060 [-0.071, +0.231]  (b) PRIOR FINISHING BETTER
+  null  6: A slope -0.136 [-0.276, +0.008]  (b) CAN'T TELL
+  null  7: A slope +0.088 [-0.049, +0.249]  (b) CAN'T TELL
+  null  8: A slope +0.077 [-0.058, +0.184]  (b) CAN'T TELL
+  null  9: A slope +0.018 [-0.149, +0.180]  (b) PRIOR FINISHING BETTER
+  null 10: A slope -0.064 [-0.164, +0.062]  (b) CAN'T TELL
+  null 11: A slope -0.013 [-0.160, +0.109]  (b) CAN'T TELL
+  null 12: A slope +0.014 [-0.140, +0.162]  (b) CAN'T TELL
+  null 13: A slope -0.022 [-0.182, +0.129]  (b) PRIOR FINISHING BETTER; NO MEANINGFUL GAIN
+  null 14: A slope +0.151 [-0.006, +0.335]  (b) CAN'T TELL
+  null 15: A slope -0.067 [-0.203, +0.063]  (b) PRIOR FINISHING BETTER
+  null 16: A slope -0.030 [-0.181, +0.114]  (b) CAN'T TELL
+  null 17: A slope +0.147 [+0.019, +0.290]  (b) CAN'T TELL
+  null 18: A slope -0.101 [-0.228, +0.067]  (b) CAN'T TELL
+  null 19: A slope -0.023 [-0.151, +0.101]  (b) CAN'T TELL
+  must-check 2: null CI covers 0 in 19/20 (need >= 17); SPEED BEATS in 0/20 (need 0) -> OK
+SYNTHETIC CHECK: FAILED
