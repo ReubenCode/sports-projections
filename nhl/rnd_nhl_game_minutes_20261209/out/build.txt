@@ -1,0 +1,9 @@
+xG scale per season: {2017: 1.003, 2018: 1.031, 2019: 1.012, 2020: 1.014, 2021: 0.989, 2022: 0.925, 2023: 0.964, 2024: 0.975, 2025: 0.936, 2026: 0.985}
+games with shot rows: 11546
+team-games with date: 23092  second night of b2b: 3645
+status: {'ok': 11320, 'no_shifts': 226}
+dropped by season: {'2024': 57, '2026': 169}
+cellsM: 7614910 cells 293393996 person-seconds
+cellsH: 7668658 cells 293393996 person-seconds
+OT skater-games: 90700
+team-games used: 22640  b2b second night: 3592  games without a date: 0

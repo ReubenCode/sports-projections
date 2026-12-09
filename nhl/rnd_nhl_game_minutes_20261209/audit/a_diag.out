@@ -1,0 +1,10 @@
+games 11320  mean 5v5 seconds/game 2909  median 2925.0
+max simultaneous skaters on one team, by game: {5: 1827, 6: 9358, 7: 85, 8: 23, 9: 14, 10: 13}
+OT games share 0.2226
+person-seconds per 5v5 second (10 minus last-5s drops): 8.91
+D share of 5v5 person-time in heavy games 0.1103  of which OT games 0.3872
+   light raw xG share P1 0.5239 P3 0.5231  mean score state P1 2.003 P3 2.014  5v5 person-min P1 603215 P3 568477
+   heavy raw xG share P1 0.5259 P3 0.5339  mean score state P1 1.977 P3 1.897  5v5 person-min P1 72110 P3 74032
+F share of 5v5 person-time in heavy games 0.1431  of which OT games 0.3438
+   light raw xG share P1 0.504 P3 0.5053  mean score state P1 2.012 P3 2.041  5v5 person-min P1 865344 P3 815218
+   heavy raw xG share P1 0.5335 P3 0.5354  mean score state P1 1.921 P3 1.735  5v5 person-min P1 139486 P3 141226

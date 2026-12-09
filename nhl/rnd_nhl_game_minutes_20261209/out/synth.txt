@@ -1,0 +1,5 @@
+  [synth 0.9] cells 245,000 ipf iters 12 B=100 18s
+planted 0.9: fitted 20-25/5-10 xGF 0.902 (target 0.900), xGA 1.117 (target 1.111); raw unadjusted xGA ratio 1.290; fade=20-25
+  [synth 1.0] cells 245,000 ipf iters 11 B=100 17s
+planted 1.0: fitted 20-25/5-10 xGF 1.021 (target 1.000), xGA 1.002 (target 1.000); raw unadjusted xGA ratio 1.149; fade=None
+SYNTH PASS

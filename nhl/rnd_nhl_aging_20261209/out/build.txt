@@ -1,0 +1,10 @@
+xG scale per season: {2017: 1.003, 2018: 1.031, 2019: 1.012, 2020: 1.014, 2021: 0.989, 2022: 0.925, 2023: 0.964, 2024: 0.975, 2025: 0.936, 2026: 0.985}
+games with shot rows 2017-18..2025-26: 11052
+status: {'ok': 10995, 'no_shifts': 57}
+dropped by season: {'2024': 57}
+player-seasons: 8321  without age/position in the season file (dropped): 0
+games used by season: {2017: 1271, 2018: 1271, 2019: 1082, 2020: 868, 2021: 1312, 2022: 1312, 2023: 1312, 2024: 1255, 2025: 1312}
+5v5 person-minutes by season: {2017: 614776, 2018: 616902, 2019: 519438, 2020: 421605, 2021: 637376, 2022: 632952, 2023: 633795, 2024: 616467, 2025: 638402}
+xGF = xGA check (league): 218730.0 218730.0
+5v5 goals (individual) vs on-ice goals check: g5 sum 44029
+qualified (>= 250 5v5 min) player-seasons by group: {'D': 2153, 'F': 3925}

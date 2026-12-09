@@ -1,0 +1,23 @@
+OVERTIME exposure (games that went to OT, regular season 2017-18..2026-27, built games only)
+  OT skater-games: 90700  OT games: 2520
+
+F:
+           n  mean_reg  mean_ot_min  mean_ot_shifts  played_ot   ot_sum  share_of_pos_OT_time  ot_sec_per_reg_min
+bin                                                                                                              
+<15    28563    11.445        0.156           0.230      0.176   268187                 0.138               0.820
+15-20  25553    17.296        0.787           1.040      0.667  1206705                 0.622               2.730
+20-25   5946    21.383        1.273           1.553      0.890   454318                 0.234               3.573
+25+      115    25.848        1.590           1.835      0.974    10973                 0.006               3.691
+  within player-season (>=10 OT games, played OT): corr(reg minutes dev, OT minutes dev) = +0.046, n=24,954
+
+D:
+           n  mean_reg  mean_ot_min  mean_ot_shifts  played_ot  ot_sum  share_of_pos_OT_time  ot_sec_per_reg_min
+bin                                                                                                             
+<15     5798    12.212        0.071           0.095      0.080   24745                 0.024               0.349
+15-20  10074    17.709        0.324           0.416      0.302  195620                 0.186               1.097
+20-25  12035    22.265        0.850           1.045      0.644  613439                 0.584               2.289
+25+     2616    26.468        1.377           1.578      0.876  216173                 0.206               3.122
+  within player-season (>=10 OT games, played OT): corr(reg minutes dev, OT minutes dev) = +0.055, n=12,130
+
+D with 25+ regulation minutes in OT games: 2,616; played any OT: 0.876; mean OT min among them 1.38 (all D who played OT: 1.29)
+F with 20+ regulation minutes in OT games: 6,061; played any OT: 0.892; mean OT min 1.28

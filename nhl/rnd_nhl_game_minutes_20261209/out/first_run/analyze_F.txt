@@ -1,0 +1,374 @@
+=== POSITION F: 5v5 person-hours 48,722; cells 4,611,709; seasons [np.int64(2017), np.int64(2018), np.int64(2019), np.int64(2020), np.int64(2021), np.int64(2022), np.int64(2023), np.int64(2024), np.int64(2025), np.int64(2026)]
+
+RAW (unadjusted) by cumulative-minutes bin:
+             min   xf60   xa60  xG_share_raw
+cum                                         
+0    1114791.017  1.965  1.927         0.505
+1     932298.700  2.040  2.018         0.503
+2     659152.450  1.985  1.896         0.511
+3     205509.583  1.975  1.792         0.524
+4      11531.950  1.854  1.718         0.519
+5         56.883  2.022  1.135         0.640
+
+=== Q1 main ===
+  [Q1 main] cells 3,590,940 ipf iters 50 B=200 838s
+
+Q1 main   (reference bin = 5-10;  share diff in points/100, rates as relative change)
+  exposure min    1,114,791      932,299      659,152      205,510       11,532           57
+  xG_share              0-5         5-10        10-15        15-20        20-25          25+
+    value             0.510        0.507        0.504        0.502        0.482        0.593
+    diff       +0.003(-0.00,+0.01) +0.000(+0.00,+0.00) -0.003(-0.01,-0.00) -0.005(-0.01,+0.00) -0.025(-0.04,-0.01) +0.086(-0.19,+0.25)
+    rel.worse             -            -          YES            -          YES            -
+    material              -            -            -            -          YES            -
+  xGA60                 0-5         5-10        10-15        15-20        20-25          25+
+    value             1.956        1.950        1.929        1.833        1.757        1.158
+    diff       +0.003(-0.01,+0.02) +0.000(+0.00,+0.00) -0.011(-0.02,-0.00) -0.060(-0.07,-0.04) -0.099(-0.14,-0.05) -0.406(-0.67,-0.03)
+    rel.worse             -            -            -            -            -            -
+    material              -            -            -            -            -            -
+  xGF60                 0-5         5-10        10-15        15-20        20-25          25+
+    value             2.035        2.009        1.960        1.848        1.636        1.691
+    diff       +0.013(+0.00,+0.02) +0.000(+0.00,+0.00) -0.025(-0.04,-0.01) -0.080(-0.10,-0.06) -0.186(-0.22,-0.15) -0.158(-0.57,+0.21)
+    rel.worse             -            -          YES          YES          YES            -
+    material              -            -            -          YES          YES          YES
+  FADE = None
+
+=== S1 fly-start only ===
+nhl/rnd_nhl_game_minutes_20261209/analyze.py:59: RuntimeWarning: invalid value encountered in divide
+  nob = mu / X[focus][F[focus]]
+  [S1 fly-start only] cells 2,070,405 ipf iters 52 B=100 126s
+
+S1 fly-start only   (reference bin = 5-10;  share diff in points/100, rates as relative change)
+  exposure min      699,779      548,222      404,861      131,121        7,344           31
+  xG_share              0-5         5-10        10-15        15-20        20-25          25+
+    value             0.513        0.508        0.502        0.502        0.470        0.603
+    diff       +0.005(+nan,+nan) +0.000(+nan,+nan) -0.006(+nan,+nan) -0.006(+nan,+nan) -0.038(+nan,+nan) +0.095(+nan,+nan)
+    rel.worse             -            -            -            -            -            -
+    material              -            -            -            -          YES            -
+  xGA60                 0-5         5-10        10-15        15-20        20-25          25+
+    value             1.999        2.012        2.003        1.913        1.844        1.245
+    diff       -0.006(-0.02,+0.01) +0.000(+0.00,+0.00) -0.005(-0.02,+0.01) -0.049(-0.06,-0.03) -0.084(-0.14,-0.03) -0.381(-0.72,+0.20)
+    rel.worse             -            -            -            -            -            -
+    material              -            -            -            -            -            -
+  xGF60                 0-5         5-10        10-15        15-20        20-25          25+
+    value             2.103        2.077        2.021        1.931        1.632        1.895
+    diff       +0.012(+nan,+nan) +0.000(+nan,+nan) -0.027(+nan,+nan) -0.070(+nan,+nan) -0.214(+nan,+nan) -0.088(+nan,+nan)
+    rel.worse             -            -            -            -            -            -
+    material              -            -            -          YES          YES          YES
+  FADE = None
+
+=== S2 periods 1-2 only ===
+  [S2 periods 1-2 only] cells 2,232,370 ipf iters 10 B=100 126s
+
+S2 periods 1-2 only   (reference bin = 5-10;  share diff in points/100, rates as relative change)
+  exposure min    1,109,861      725,354      130,731          951            0            0
+  xG_share              0-5         5-10        10-15        15-20        20-25          25+
+    value             0.505        0.507        0.507        0.485        0.506        0.506
+    diff       -0.002(-0.01,+0.00) +0.000(+0.00,+0.00) +0.000(-0.01,+0.01) -0.022(-0.08,+0.04) -0.001(-0.00,+0.00) -0.001(-0.00,+0.00)
+    rel.worse             -            -            -            -            -            -
+    material              -            -            -          YES            -            -
+  xGA60                 0-5         5-10        10-15        15-20        20-25          25+
+    value             1.963        2.050        2.008        2.177        1.998        1.998
+    diff       -0.043(-0.05,-0.03) +0.000(+0.00,+0.00) -0.021(-0.03,-0.01) +0.062(-0.10,+0.20) -0.025(-0.03,-0.02) -0.025(-0.03,-0.02)
+    rel.worse             -            -            -            -            -            -
+    material              -            -            -          YES            -            -
+  xGF60                 0-5         5-10        10-15        15-20        20-25          25+
+    value             2.000        2.105        2.064        2.051        2.044        2.044
+    diff       -0.050(-0.06,-0.04) +0.000(+0.00,+0.00) -0.020(-0.04,-0.00) -0.026(-0.15,+0.12) -0.029(-0.03,-0.02) -0.029(-0.03,-0.02)
+    rel.worse           YES            -          YES            -          YES          YES
+    material            YES            -            -            -            -            -
+  FADE = None
+
+=== S3 score within +-1 ===
+  [S3 score within +-1] cells 2,280,465 ipf iters 52 B=100 161s
+
+S3 score within +-1   (reference bin = 5-10;  share diff in points/100, rates as relative change)
+  exposure min      981,156      597,846      364,747      121,504        8,122           44
+  xG_share              0-5         5-10        10-15        15-20        20-25          25+
+    value             0.509        0.505        0.504        0.506        0.489        0.511
+    diff       +0.004(-0.00,+0.01) +0.000(+0.00,+0.00) -0.001(-0.01,+0.00) +0.001(-0.01,+0.01) -0.016(-0.04,+0.00) +0.006(-0.28,+0.17)
+    rel.worse             -            -            -            -            -            -
+    material              -            -            -            -          YES            -
+  xGA60                 0-5         5-10        10-15        15-20        20-25          25+
+    value             1.969        1.965        1.928        1.794        1.726        1.397
+    diff       +0.002(-0.01,+0.02) +0.000(+0.00,+0.00) -0.019(-0.03,-0.01) -0.087(-0.10,-0.07) -0.121(-0.16,-0.09) -0.289(-0.58,+0.22)
+    rel.worse             -            -            -            -            -            -
+    material              -            -            -            -            -            -
+  xGF60                 0-5         5-10        10-15        15-20        20-25          25+
+    value             2.039        2.006        1.963        1.841        1.652        1.459
+    diff       +0.016(+0.00,+0.03) +0.000(+0.00,+0.00) -0.022(-0.03,-0.01) -0.082(-0.10,-0.06) -0.177(-0.23,-0.12) -0.273(-0.75,+0.06)
+    rel.worse             -            -          YES          YES          YES            -
+    material              -            -            -          YES          YES          YES
+  FADE = None
+
+S4 player-seasons with >= 100 person-min in the 20+ bins: 3
+
+=== S4 same players at both ends ===
+nhl/rnd_nhl_game_minutes_20261209/analyze.py:60: RuntimeWarning: invalid value encountered in divide
+  m = (w[:, None] * nob).sum(0) / (w * E).sum()
+nhl/rnd_nhl_game_minutes_20261209/analyze.py:59: RuntimeWarning: invalid value encountered in divide
+  nob = mu / X[focus][F[focus]]
+  [S4 same players at both ends] cells 3,534 ipf iters 80 B=100 0s
+
+S4 same players at both ends   (reference bin = 5-10;  share diff in points/100, rates as relative change)
+  exposure min          972          825          816          802          312            9
+  xG_share              0-5         5-10        10-15        15-20        20-25          25+
+    value             0.482        0.558        0.556        0.588        0.616        0.871
+    diff       -0.076(+nan,+nan) +0.000(+nan,+nan) -0.002(+nan,+nan) +0.030(+nan,+nan) +0.058(+nan,+nan) +0.313(+nan,+nan)
+    rel.worse             -            -            -            -            -            -
+    material            YES            -            -            -            -            -
+  xGA60                 0-5         5-10        10-15        15-20        20-25          25+
+    value             2.446        1.986        2.000        2.032        1.768        0.612
+    diff       +0.232(+nan,+nan) +0.000(+nan,+nan) +0.007(+nan,+nan) +0.023(+nan,+nan) -0.109(+nan,+nan) -0.692(+nan,+nan)
+    rel.worse             -            -            -            -            -            -
+    material            YES            -            -            -            -            -
+  xGF60                 0-5         5-10        10-15        15-20        20-25          25+
+    value             2.272        2.507        2.509        2.900        2.834        4.153
+    diff       -0.094(+nan,+nan) +0.000(+nan,+nan) +0.001(+nan,+nan) +0.157(+nan,+nan) +0.130(+nan,+nan) +0.656(+nan,+nan)
+    rel.worse             -            -            -            -            -            -
+    material            YES            -            -            -            -            -
+  FADE = None
+
+=== S5 player-season effect only ===
+  [S5 player-season effect only] cells 3,590,940 ipf iters 8 B=0 2s
+
+S5 player-season effect only   (reference bin = 5-10;  share diff in points/100, rates as relative change)
+  exposure min    1,114,791      932,299      659,152      205,510       11,532           57
+  xG_share              0-5         5-10        10-15        15-20        20-25          25+
+    value             0.508        0.505        0.508        0.512        0.499        0.615
+  xGA60                 0-5         5-10        10-15        15-20        20-25          25+
+    value             1.942        2.029        1.879        1.732        1.617        1.034
+  xGF60                 0-5         5-10        10-15        15-20        20-25          25+
+    value             2.005        2.068        1.941        1.816        1.609        1.653
+  FADE = None
+
+=== Q1 inside period 1 ===
+nhl/rnd_nhl_game_minutes_20261209/analyze.py:59: RuntimeWarning: invalid value encountered in divide
+  nob = mu / X[focus][F[focus]]
+  [Q1 inside period 1] cells 846,581 ipf iters 8 B=100 41s
+
+Q1 inside period 1   (reference bin = 5-10;  share diff in points/100, rates as relative change)
+  exposure min      951,714       53,114            1            0            0            0
+  xG_share              0-5         5-10        10-15        15-20        20-25          25+
+    value               nan          nan          nan          nan          nan          nan
+    diff       +nan(+nan,+nan) +nan(+nan,+nan) +nan(+nan,+nan) +nan(+nan,+nan) +nan(+nan,+nan) +nan(+nan,+nan)
+    rel.worse             -            -            -            -            -            -
+    material              -            -            -            -            -            -
+  xGA60                 0-5         5-10        10-15        15-20        20-25          25+
+    value             1.915        1.965        1.444        1.918        1.918        1.918
+    diff       -0.025(+nan,+nan) +0.000(+nan,+nan) -0.265(+nan,+nan) -0.024(+nan,+nan) -0.024(+nan,+nan) -0.024(+nan,+nan)
+    rel.worse             -            -            -            -            -            -
+    material              -            -            -            -            -            -
+  xGF60                 0-5         5-10        10-15        15-20        20-25          25+
+    value               nan          nan          nan          nan          nan          nan
+    diff       +nan(+nan,+nan) +nan(+nan,+nan) +nan(+nan,+nan) +nan(+nan,+nan) +nan(+nan,+nan) +nan(+nan,+nan)
+    rel.worse             -            -            -            -            -            -
+    material              -            -            -            -            -            -
+  FADE = None
+
+=== Q1 inside period 2 ===
+  [Q1 inside period 2] cells 1,385,789 ipf iters 13 B=100 66s
+
+Q1 inside period 2   (reference bin = 5-10;  share diff in points/100, rates as relative change)
+  exposure min      158,147      672,239      130,729          951            0            0
+  xG_share              0-5         5-10        10-15        15-20        20-25          25+
+    value             0.504        0.503        0.501        0.474        0.503        0.503
+    diff       +0.001(-0.00,+0.01) +0.000(+0.00,+0.00) -0.003(-0.01,+0.00) -0.029(-0.08,+0.03) -0.000(-0.00,+0.00) -0.000(-0.00,+0.00)
+    rel.worse             -            -            -            -            -            -
+    material              -            -            -          YES            -            -
+  xGA60                 0-5         5-10        10-15        15-20        20-25          25+
+    value             2.091        2.089        2.043        2.245        2.083        2.083
+    diff       +0.001(-0.02,+0.02) +0.000(+0.00,+0.00) -0.022(-0.04,-0.01) +0.075(-0.08,+0.21) -0.003(-0.01,+0.00) -0.003(-0.01,+0.00)
+    rel.worse             -            -            -            -            -            -
+    material              -            -            -          YES            -            -
+  xGF60                 0-5         5-10        10-15        15-20        20-25          25+
+    value             2.128        2.115        2.048        2.026        2.107        2.107
+    diff       +0.006(-0.01,+0.03) +0.000(+0.00,+0.00) -0.032(-0.05,-0.01) -0.042(-0.17,+0.11) -0.004(-0.01,-0.00) -0.004(-0.01,-0.00)
+    rel.worse             -            -          YES            -          YES          YES
+    material              -            -            -            -            -            -
+  FADE = None
+
+=== Q1 inside period 3 ===
+  [Q1 inside period 3] cells 1,358,570 ipf iters 19 B=100 66s
+
+Q1 inside period 3   (reference bin = 5-10;  share diff in points/100, rates as relative change)
+  exposure min        4,930      206,945      528,422      204,558       11,532           57
+  xG_share              0-5         5-10        10-15        15-20        20-25          25+
+    value             0.533        0.515        0.511        0.507        0.483        0.583
+    diff       +0.018(-0.01,+0.04) +0.000(+0.00,+0.00) -0.005(-0.01,+0.00) -0.008(-0.02,-0.00) -0.033(-0.05,-0.01) +0.068(-0.23,+0.20)
+    rel.worse             -            -            -          YES          YES            -
+    material              -            -            -            -          YES            -
+  xGA60                 0-5         5-10        10-15        15-20        20-25          25+
+    value             1.746        1.851        1.842        1.729        1.653        1.123
+    diff       -0.056(-0.11,+0.02) +0.000(+0.00,+0.00) -0.005(-0.02,+0.01) -0.066(-0.09,-0.05) -0.107(-0.16,-0.06) -0.393(-0.65,+0.01)
+    rel.worse             -            -            -            -            -            -
+    material              -            -            -            -            -            -
+  xGF60                 0-5         5-10        10-15        15-20        20-25          25+
+    value             1.993        1.967        1.922        1.778        1.542        1.573
+    diff       +0.013(-0.07,+0.09) +0.000(+0.00,+0.00) -0.023(-0.04,-0.01) -0.096(-0.12,-0.08) -0.216(-0.26,-0.17) -0.201(-0.63,+0.14)
+    rel.worse             -            -          YES          YES          YES            -
+    material              -            -            -          YES          YES          YES
+  FADE = None
+
+=== Q2 heavy-minute games (D >= 25, F >= 20 all-strength min incl OT) ===
+  [Q2 main] player-seasons with both heavy and light: 1,845 (423 players)
+  [Q2 main] cells 1,392,009 ipf iters 11 B=200 144s
+
+Q2 main   exposure min light P1=373,182 light P2=357,667 light P3=354,427 heavy P1=137,581 heavy P2=135,652 heavy P3=139,207
+  share_light P1             +0.5148  [+0.5088, +0.5199]
+  share_light P3             +0.5156  [+0.5093, +0.5204]
+  share_heavy P1             +0.5274  [+0.5217, +0.5356]
+  share_heavy P3             +0.5244  [+0.5179, +0.5316]
+  share_P3_minus_P1_light    +0.0009  [-0.0037, +0.0063]
+  share_P3_minus_P1_heavy    -0.0030  [-0.0121, +0.0052]
+  share_DiD                  -0.0039  [-0.0133, +0.0028]
+  xGA_P3_over_P1_light       +0.9424  [+0.9306, +0.9560]
+  xGA_P3_over_P1_heavy       +0.9556  [+0.9366, +0.9790]
+  xGA_DiD_ratio              +1.0139  [+0.9940, +1.0369]
+  xGF_P3_over_P1_light       +0.9458  [+0.9333, +0.9592]
+  xGF_P3_over_P1_heavy       +0.9440  [+0.9229, +0.9616]
+  xGF_DiD_ratio              +0.9981  [+0.9764, +1.0167]
+  [Q2 no-OT games] player-seasons with both heavy and light: 1,610 (383 players)
+  [Q2 no-OT games] cells 1,122,102 ipf iters 12 B=100 61s
+
+Q2 games without OT   exposure min light P1=262,409 light P2=251,675 light P3=242,607 heavy P1=90,982 heavy P2=89,569 heavy P3=87,966
+  share_light P1             +0.5144  [+0.5081, +0.5197]
+  share_light P3             +0.5171  [+0.5107, +0.5225]
+  share_heavy P1             +0.5242  [+0.5163, +0.5316]
+  share_heavy P3             +0.5238  [+0.5159, +0.5316]
+  share_P3_minus_P1_light    +0.0028  [-0.0036, +0.0096]
+  share_P3_minus_P1_heavy    -0.0004  [-0.0096, +0.0105]
+  share_DiD                  -0.0031  [-0.0144, +0.0069]
+  xGA_P3_over_P1_light       +0.9640  [+0.9480, +0.9813]
+  xGA_P3_over_P1_heavy       +0.9779  [+0.9459, +1.0046]
+  xGA_DiD_ratio              +1.0144  [+0.9853, +1.0462]
+  xGF_P3_over_P1_light       +0.9747  [+0.9576, +0.9908]
+  xGF_P3_over_P1_heavy       +0.9765  [+0.9498, +1.0013]
+  xGF_DiD_ratio              +1.0018  [+0.9791, +1.0235]
+
+=== Q3 second night of a back-to-back vs all other team-games ===
+nhl/rnd_nhl_game_minutes_20261209/analyze.py:59: RuntimeWarning: invalid value encountered in divide
+  nob = mu / X[focus][F[focus]]
+  [Q3 b2b=1] cells 1,283,316 ipf iters 56 B=100 88s
+
+Q3 b2b=1   (reference bin = 5-10;  share diff in points/100, rates as relative change)
+  exposure min      176,985      148,604      105,254       31,738        1,695            9
+  xG_share              0-5         5-10        10-15        15-20        20-25          25+
+    value             0.487        0.489        0.495        0.496        0.470        0.742
+    diff       -0.001(+nan,+nan) +0.000(+nan,+nan) +0.006(+nan,+nan) +0.007(+nan,+nan) -0.019(+nan,+nan) +0.253(+nan,+nan)
+    rel.worse             -            -            -            -            -            -
+    material              -            -            -            -          YES            -
+  xGA60                 0-5         5-10        10-15        15-20        20-25          25+
+    value             2.092        2.019        1.944        1.820        1.825        0.161
+    diff       +0.036(+nan,+nan) +0.000(+nan,+nan) -0.037(+nan,+nan) -0.099(+nan,+nan) -0.096(+nan,+nan) -0.920(+nan,+nan)
+    rel.worse             -            -            -            -            -            -
+    material              -            -            -            -            -            -
+  xGF60                 0-5         5-10        10-15        15-20        20-25          25+
+    value             1.989        1.931        1.908        1.792        1.617        0.464
+    diff       +0.030(+nan,+nan) +0.000(+nan,+nan) -0.012(+nan,+nan) -0.072(+nan,+nan) -0.162(+nan,+nan) -0.760(+nan,+nan)
+    rel.worse             -            -            -            -            -            -
+    material              -            -            -          YES          YES          YES
+  FADE = None
+  [Q3 b2b=0] cells 3,328,393 ipf iters 48 B=100 242s
+
+Q3 b2b=0   (reference bin = 5-10;  share diff in points/100, rates as relative change)
+  exposure min      937,806      783,694      553,898      173,772        9,837           48
+  xG_share              0-5         5-10        10-15        15-20        20-25          25+
+    value             0.514        0.511        0.506        0.503        0.484        0.583
+    diff       +0.003(-0.00,+0.01) +0.000(+0.00,+0.00) -0.005(-0.01,-0.00) -0.008(-0.01,-0.00) -0.027(-0.04,-0.01) +0.072(-0.24,+0.22)
+    rel.worse             -            -          YES          YES          YES            -
+    material              -            -            -            -          YES            -
+  xGA60                 0-5         5-10        10-15        15-20        20-25          25+
+    value             1.931        1.937        1.925        1.835        1.744        1.369
+    diff       -0.003(-0.01,+0.01) +0.000(+0.00,+0.00) -0.006(-0.02,+0.01) -0.053(-0.07,-0.04) -0.100(-0.14,-0.06) -0.293(-0.56,+0.25)
+    rel.worse             -            -            -            -            -            -
+    material              -            -            -            -            -            -
+  xGF60                 0-5         5-10        10-15        15-20        20-25          25+
+    value             2.045        2.024        1.969        1.859        1.637        1.913
+    diff       +0.010(-0.00,+0.02) +0.000(+0.00,+0.00) -0.027(-0.04,-0.02) -0.081(-0.10,-0.06) -0.191(-0.23,-0.15) -0.055(-0.55,+0.33)
+    rel.worse             -            -          YES          YES          YES            -
+    material              -            -            -          YES          YES          YES
+  FADE = None
+
+Q3 difference-of-differences, (b2b minus rested) of (bin - reference) contrast, paired draws:
+  xG_share  0-5:-0.005(+nan,+nan) 10-15:+0.012(+nan,+nan) 15-20:+0.015(+nan,+nan) 20-25:+0.008(+nan,+nan) 25+:+0.181(+nan,+nan)
+  xGA60     0-5:+0.039(+nan,+nan) 10-15:-0.030(+nan,+nan) 15-20:-0.046(+nan,+nan) 20-25:+0.004(+nan,+nan) 25+:-0.627(+nan,+nan)
+  [Q3 heavy b2b=1] player-seasons with both heavy and light: 914 (254 players)
+  [Q3 heavy b2b=1] cells 335,111 ipf iters 10 B=100 16s
+
+Q3 heavy-game fit b2b=1   exposure min light P1=27,066 light P2=26,019 light P3=25,650 heavy P1=17,874 heavy P2=17,678 heavy P3=18,256
+  share_light P1             +0.5016  [+0.4916, +0.5141]
+  share_light P3             +0.5067  [+0.4958, +0.5189]
+  share_heavy P1             +0.5056  [+0.4918, +0.5206]
+  share_heavy P3             +0.5177  [+0.5028, +0.5347]
+  share_P3_minus_P1_light    +0.0050  [-0.0099, +0.0166]
+  share_P3_minus_P1_heavy    +0.0122  [-0.0046, +0.0292]
+  share_DiD                  +0.0072  [-0.0171, +0.0289]
+  xGA_P3_over_P1_light       +0.9450  [+0.9113, +0.9975]
+  xGA_P3_over_P1_heavy       +0.9330  [+0.8867, +0.9813]
+  xGA_DiD_ratio              +0.9873  [+0.9160, +1.0539]
+  xGF_P3_over_P1_light       +0.9642  [+0.9254, +1.0074]
+  xGF_P3_over_P1_heavy       +0.9796  [+0.9323, +1.0170]
+  xGF_DiD_ratio              +1.0160  [+0.9562, +1.0645]
+  [Q3 heavy b2b=0] player-seasons with both heavy and light: 1,772 (409 players)
+  [Q3 heavy b2b=0] cells 1,275,406 ipf iters 11 B=100 61s
+
+Q3 heavy-game fit b2b=0   exposure min light P1=301,106 light P2=288,293 light P3=285,192 heavy P1=116,219 heavy P2=114,499 heavy P3=117,378
+  share_light P1             +0.5180  [+0.5120, +0.5229]
+  share_light P3             +0.5191  [+0.5124, +0.5243]
+  share_heavy P1             +0.5323  [+0.5248, +0.5404]
+  share_heavy P3             +0.5265  [+0.5192, +0.5345]
+  share_P3_minus_P1_light    +0.0011  [-0.0039, +0.0067]
+  share_P3_minus_P1_heavy    -0.0059  [-0.0162, +0.0042]
+  share_DiD                  -0.0069  [-0.0176, +0.0014]
+  xGA_P3_over_P1_light       +0.9390  [+0.9253, +0.9532]
+  xGA_P3_over_P1_heavy       +0.9592  [+0.9364, +0.9852]
+  xGA_DiD_ratio              +1.0214  [+0.9982, +1.0497]
+  xGF_P3_over_P1_light       +0.9432  [+0.9285, +0.9582]
+  xGF_P3_over_P1_heavy       +0.9369  [+0.9156, +0.9589]
+  xGF_DiD_ratio              +0.9934  [+0.9653, +1.0119]
+  heavy share DiD (P3-P1 heavy minus light), b2b minus rested: +0.0141 [-0.0088, +0.0380]
+
+=== Q5 2026-27 only ===
+nhl/rnd_nhl_game_minutes_20261209/analyze.py:59: RuntimeWarning: invalid value encountered in divide
+  nob = mu / X[focus][F[focus]]
+  [Q5 Q1-model 2026-27] cells 186,240 ipf iters 60 B=200 22s
+
+Q5 cumulative-minutes curve, 2026-27   (reference bin = 5-10;  share diff in points/100, rates as relative change)
+  exposure min       31,691       26,761       18,718        5,843          306            2
+  xG_share              0-5         5-10        10-15        15-20        20-25          25+
+    value               nan          nan          nan          nan          nan          nan
+    diff       +nan(+nan,+nan) +nan(+nan,+nan) +nan(+nan,+nan) +nan(+nan,+nan) +nan(+nan,+nan) +nan(+nan,+nan)
+    rel.worse             -            -            -            -            -            -
+    material              -            -            -            -            -            -
+  xGA60                 0-5         5-10        10-15        15-20        20-25          25+
+    value               nan          nan          nan          nan          nan          nan
+    diff       +nan(+nan,+nan) +nan(+nan,+nan) +nan(+nan,+nan) +nan(+nan,+nan) +nan(+nan,+nan) +nan(+nan,+nan)
+    rel.worse             -            -            -            -            -            -
+    material              -            -            -            -            -            -
+  xGF60                 0-5         5-10        10-15        15-20        20-25          25+
+    value               nan          nan          nan          nan          nan          nan
+    diff       +nan(+nan,+nan) +nan(+nan,+nan) +nan(+nan,+nan) +nan(+nan,+nan) +nan(+nan,+nan) +nan(+nan,+nan)
+    rel.worse             -            -            -            -            -            -
+    material              -            -            -            -            -            -
+  FADE = None
+  xG_share: 2017-26 point estimate inside the 2026-27 CI by bin: [False, False, False, False, False, False]
+  xGA60: 2017-26 point estimate inside the 2026-27 CI by bin: [False, False, False, False, False, False]
+  [Q5 heavy 2026-27] player-seasons with both heavy and light: 121 (121 players)
+  [Q5 heavy 2026-27] cells 57,551 ipf iters 12 B=200 5s
+
+Q5 heavy-game fit 2026-27   exposure min light P1=5,771 light P2=5,490 light P3=5,431 heavy P1=3,939 heavy P2=3,859 heavy P3=3,897
+  share_light P1             +0.5065  [+0.4772, +0.5326]
+  share_light P3             +0.5342  [+0.5012, +0.5678]
+  share_heavy P1             +0.5435  [+0.5049, +0.5783]
+  share_heavy P3             +0.5174  [+0.4872, +0.5525]
+  share_P3_minus_P1_light    +0.0277  [-0.0080, +0.0748]
+  share_P3_minus_P1_heavy    -0.0261  [-0.0726, +0.0267]
+  share_DiD                  -0.0538  [-0.1063, +0.0013]
+  xGA_P3_over_P1_light       +0.8229  [+0.7339, +0.9176]
+  xGA_P3_over_P1_heavy       +0.9466  [+0.8252, +1.0471]
+  xGA_DiD_ratio              +1.1502  [+1.0179, +1.3250]
+  xGF_P3_over_P1_light       +0.9196  [+0.8305, +1.0000]
+  xGF_P3_over_P1_heavy       +0.8524  [+0.7703, +0.9753]
+  xGF_DiD_ratio              +0.9270  [+0.8157, +1.0908]
+
+total runtime 2081s
