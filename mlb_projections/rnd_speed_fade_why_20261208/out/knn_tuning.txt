@@ -1,0 +1,14 @@
+kNN tuning on 2022 tracked BIP (n=123333), 5-fold out-of-fold MSE of woba_value; inputs EV and w x LA only
+k  50  w 0.5  MSE 0.186722
+k  50  w 1.0  MSE 0.186726
+k  50  w 2.0  MSE 0.186723
+k 100  w 0.5  MSE 0.185065
+k 100  w 1.0  MSE 0.184906
+k 100  w 2.0  MSE 0.184955
+k 200  w 0.5  MSE 0.184308
+k 200  w 1.0  MSE 0.184191
+k 200  w 2.0  MSE 0.184414
+k 400  w 0.5  MSE 0.184157
+k 400  w 1.0  MSE 0.183980
+k 400  w 2.0  MSE 0.184537
+CHOSEN k 400 w 1.0 (MSE 0.183980); variance of woba_value 0.323382

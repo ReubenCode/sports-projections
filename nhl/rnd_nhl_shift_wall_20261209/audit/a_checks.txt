@@ -1,0 +1,1 @@
+{'rows': 163753, 'shifts': 163368, 'face': 68203, 'fly': 95165, 'fly_near_faceoff_le2s': 1441, 'len>=150': 1822, 'merged': 385} {'len>=90': 8127, 'n': 163368}

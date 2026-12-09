@@ -1,0 +1,15 @@
+player-seasons 9119
+F FE xGsh [0.508, 0.545, 0.515, 0.468, 0.405, 0.33, 0.254] xGA60 [1.58, 1.96, 2.09, 2.59, 3.23, 3.84, 4.37] n_ps 5961
+F FE 2026-27 only [0.514, 0.546, 0.516, 0.446, 0.41, 0.348, 0.253]
+F FE 2017-26 [0.508, 0.545, 0.515, 0.469, 0.405, 0.33, 0.254]
+D FE xGsh [0.704, 0.557, 0.5, 0.39, 0.294, 0.219, 0.157] xGA60 [1.19, 1.92, 2.18, 2.72, 3.26, 3.73, 4.1] n_ps 3158
+D FE 2026-27 only [0.722, 0.558, 0.498, 0.378, 0.313, 0.233, 0.18]
+D FE 2017-26 [0.704, 0.557, 0.5, 0.39, 0.294, 0.218, 0.156]
+F qualifying (>=600 min both) n= 139  (late>=300 min) n= 351
+F 600/600 n 139 n_both_parities 139 mean -0.066 SD obs 0.036 SD noise 0.015 implied talent SD 0.032 odd/even r 0.61
+F 600/300 n 351 n_both_parities 351 mean -0.087 SD obs 0.043 SD noise 0.018 implied talent SD 0.039 odd/even r 0.62
+F 600/150 n 510 n_both_parities 510 mean -0.098 SD obs 0.049 SD noise 0.02 implied talent SD 0.045 odd/even r 0.58
+D qualifying (>=600 min both) n= 146  (late>=300 min) n= 244
+D 600/600 n 146 n_both_parities 146 mean -0.182 SD obs 0.038 SD noise 0.014 implied talent SD 0.035 odd/even r 0.62
+D 600/300 n 244 n_both_parities 244 mean -0.194 SD obs 0.042 SD noise 0.016 implied talent SD 0.038 odd/even r 0.58
+D 600/150 n 308 n_both_parities 308 mean -0.205 SD obs 0.047 SD noise 0.019 implied talent SD 0.043 odd/even r 0.57

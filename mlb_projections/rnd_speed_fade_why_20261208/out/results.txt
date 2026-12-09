@@ -1,0 +1,143 @@
+population rows (300+ PA, 2020 111+, with speed): 3319; missing per-PA aggregates: 0
+identity checks (max abs error): G_sav = G_own+A+B+C 0.00e+00 ; G_own = sum of class parts 2.13e-06
+C = wOBA lb - wOBA e: mean -0.0031 sd 0.0032; G_sav - G_evt (= B + C): mean -0.0027 sd 0.0033
+alignment: mean |PA leaderboard - PA per-PA file| 0.75, rows with |diff|>5: 5; mean |wOBA lb - wOBA e| 0.0036, max 0.0187
+
+== Reproduction: r(speed, xwOBA - wOBA) per season (prior study: -.23..-.33 2015-19, -.13..-.18 2021-24, -.065 2025, -.058 2026)
+  2015 -0.283  2016 -0.329  2017 -0.232  2018 -0.254  2019 -0.299  2021 -0.177  2022 -0.158  2023 -0.125  2024 -0.151  2025 -0.065  2026 -0.058
+
+== Per season (n, r and slope x1000 wOBA per ft/s with 95% player-bootstrap CI). 2020 = 111+ PA, flagged, not in eras.
+2015 n= 268 | r G_sav +0.283 [+0.165,+0.392]  r G_own +0.477 [+0.381,+0.564] | slopes x1000: sav +4.02 own +7.16 A -3.18 B -0.03 C +0.07 | own by class: bunt +0.09 untr +0.98 GB +5.11 LD +1.04 FB/PU -0.06 | sd G_sav 0.0209 G_own 0.0220
+2016 n= 268 | r G_sav +0.329 [+0.201,+0.440]  r G_own +0.486 [+0.373,+0.577] | slopes x1000: sav +4.62 own +7.29 A -2.69 B -0.04 C +0.06 | own by class: bunt +0.16 untr +0.83 GB +4.88 LD +1.45 FB/PU -0.03 | sd G_sav 0.0208 G_own 0.0222
+2017 n= 287 | r G_sav +0.232 [+0.124,+0.336]  r G_own +0.443 [+0.349,+0.531] | slopes x1000: sav +3.18 own +6.57 A -3.49 B -0.01 C +0.11 | own by class: bunt +0.03 untr +0.91 GB +4.70 LD +0.89 FB/PU +0.04 | sd G_sav 0.0202 G_own 0.0219
+2018 n= 278 | r G_sav +0.254 [+0.137,+0.366]  r G_own +0.433 [+0.331,+0.527] | slopes x1000: sav +3.57 own +6.46 A -3.03 B -0.01 C +0.15 | own by class: bunt +0.07 untr +0.48 GB +4.99 LD +1.55 FB/PU -0.63 | sd G_sav 0.0200 G_own 0.0213
+2019 n= 273 | r G_sav +0.299 [+0.188,+0.396]  r G_own +0.478 [+0.384,+0.562] | slopes x1000: sav +3.87 own +6.92 A -2.91 B -0.03 C -0.11 | own by class: bunt +0.07 untr +0.52 GB +4.25 LD +1.99 FB/PU +0.10 | sd G_sav 0.0190 G_own 0.0213
+2020 n= 283 | r G_sav -0.011 [-0.118,+0.099]  r G_own +0.169 [+0.061,+0.275] | slopes x1000: sav -0.20 own +3.18 A -3.52 B +0.02 C +0.12 | own by class: bunt +0.72 untr +0.00 GB +4.16 LD -0.10 FB/PU -1.60 | sd G_sav 0.0261 G_own 0.0267
+2021 n= 262 | r G_sav +0.177 [+0.062,+0.290]  r G_own +0.372 [+0.267,+0.471] | slopes x1000: sav +2.51 own +5.72 A -3.12 B -0.00 C -0.08 | own by class: bunt +0.24 untr +0.00 GB +4.40 LD +0.36 FB/PU +0.73 | sd G_sav 0.0184 G_own 0.0199
+2022 n= 277 | r G_sav +0.158 [+0.052,+0.261]  r G_own +0.370 [+0.271,+0.464] | slopes x1000: sav +2.02 own +4.98 A -2.93 B -0.03 C +0.00 | own by class: bunt +0.26 untr +0.00 GB +3.83 LD +0.87 FB/PU +0.02 | sd G_sav 0.0184 G_own 0.0193
+2023 n= 293 | r G_sav +0.125 [+0.028,+0.225]  r G_own +0.283 [+0.191,+0.375] | slopes x1000: sav +1.75 own +4.13 A -2.43 B -0.01 C +0.06 | own by class: bunt +0.33 untr +0.00 GB +3.50 LD +0.83 FB/PU -0.53 | sd G_sav 0.0190 G_own 0.0197
+2024 n= 286 | r G_sav +0.151 [+0.036,+0.259]  r G_own +0.319 [+0.209,+0.413] | slopes x1000: sav +2.09 own +4.56 A -2.38 B -0.04 C -0.06 | own by class: bunt +0.29 untr +0.00 GB +3.74 LD +1.59 FB/PU -1.05 | sd G_sav 0.0178 G_own 0.0185
+2025 n= 277 | r G_sav +0.065 [-0.064,+0.180]  r G_own +0.246 [+0.122,+0.355] | slopes x1000: sav +0.93 own +3.63 A -2.59 B -0.03 C -0.07 | own by class: bunt +0.21 untr +0.00 GB +3.85 LD +0.66 FB/PU -1.09 | sd G_sav 0.0181 G_own 0.0186
+2026 n= 267 | r G_sav +0.058 [-0.083,+0.197]  r G_own +0.245 [+0.103,+0.372] | slopes x1000: sav +0.81 own +3.46 A -2.54 B -0.00 C -0.10 | own by class: bunt +0.49 untr +0.00 GB +4.17 LD +0.26 FB/PU -1.47 | sd G_sav 0.0185 G_own 0.0188
+
+== Eras (mean of season values). Slopes x1000 wOBA per ft/s. Fade = later era minus early.
+G_sav        slope early +3.85 [+2.95, +4.75] | mid +2.09 [+1.24, +2.96] | late +0.87 [-0.53, +2.22] | fade late-early -2.99 [-4.68, -1.41] | mid-early -1.76 [-2.93, -0.57]
+             r     early +0.279 [+0.216, +0.339] | mid +0.153 [+0.092, +0.211] | late +0.061 [-0.037, +0.160] | fade late-early -0.218 [-0.334, -0.105]
+G_own        slope early +6.88 [+6.00, +7.72] | mid +4.85 [+3.99, +5.74] | late +3.54 [+2.14, +4.85] | fade late-early -3.34 [-4.99, -1.81] | mid-early -2.03 [-3.21, -0.88]
+             r     early +0.463 [+0.408, +0.515] | mid +0.336 [+0.277, +0.390] | late +0.246 [+0.149, +0.334] | fade late-early -0.217 [-0.324, -0.115]
+A            slope early -3.06 [-3.24, -2.88] | mid -2.71 [-2.90, -2.52] | late -2.57 [-2.79, -2.36] | fade late-early +0.49 [+0.21, +0.77] | mid-early +0.35 [+0.09, +0.60]
+             r     early -0.810 [-0.835, -0.781] | mid -0.789 [-0.819, -0.752] | late -0.777 [-0.813, -0.737] | fade late-early +0.033 [-0.012, +0.079]
+B            slope early -0.02 [-0.05, +0.00] | mid -0.02 [-0.04, +0.00] | late -0.02 [-0.05, +0.01] | fade late-early +0.00 [-0.03, +0.04] | mid-early +0.00 [-0.03, +0.03]
+             r     early -0.075 [-0.146, +0.003] | mid -0.065 [-0.135, +0.012] | late -0.057 [-0.147, +0.037] | fade late-early +0.018 [-0.104, +0.137]
+C            slope early +0.06 [-0.07, +0.20] | mid -0.02 [-0.09, +0.05] | late -0.09 [-0.18, +0.01] | fade late-early -0.14 [-0.31, +0.02] | mid-early -0.08 [-0.22, +0.06]
+             r     early +0.033 [-0.032, +0.100] | mid -0.018 [-0.089, +0.050] | late -0.080 [-0.166, +0.011] | fade late-early -0.113 [-0.220, -0.003]
+c_bunt       slope early +0.09 [+0.02, +0.15] | mid +0.28 [+0.18, +0.38] | late +0.35 [+0.21, +0.50] | fade late-early +0.26 [+0.10, +0.44] | mid-early +0.19 [+0.08, +0.31]
+             r     early +0.097 [+0.022, +0.163] | mid +0.188 [+0.121, +0.251] | late +0.202 [+0.134, +0.270] | fade late-early +0.105 [+0.005, +0.211]
+c_untracked  slope early +0.74 [+0.61, +0.88] | mid +0.00 [+0.00, +0.00] | late +0.00 [+0.00, +0.00] | fade late-early -0.74 [-0.88, -0.61] | mid-early -0.74 [-0.88, -0.61]
+             r     early +0.342 [+0.289, +0.392] | mid +nan [+nan, +nan] | late +nan [+nan, +nan] | fade late-early +nan [+nan, +nan]
+c_gb         slope early +4.79 [+4.27, +5.38] | mid +3.87 [+3.34, +4.43] | late +4.01 [+3.24, +4.77] | fade late-early -0.78 [-1.73, +0.17] | mid-early -0.92 [-1.61, -0.26]
+             r     early +0.527 [+0.477, +0.572] | mid +0.430 [+0.374, +0.483] | late +0.450 [+0.377, +0.511] | fade late-early -0.077 [-0.164, +0.001]
+c_ld         slope early +1.38 [+1.02, +1.77] | mid +0.91 [+0.49, +1.32] | late +0.46 [-0.12, +1.02] | fade late-early -0.92 [-1.64, -0.24] | mid-early -0.47 [-1.02, +0.09]
+             r     early +0.196 [+0.142, +0.249] | mid +0.133 [+0.071, +0.194] | late +0.066 [-0.019, +0.149] | fade late-early -0.129 [-0.234, -0.031]
+c_fbpu       slope early -0.12 [-0.70, +0.41] | mid -0.21 [-0.85, +0.44] | late -1.28 [-2.27, -0.32] | fade late-early -1.16 [-2.28, -0.07] | mid-early -0.09 [-0.89, +0.67]
+             r     early -0.015 [-0.088, +0.056] | mid -0.023 [-0.093, +0.048] | late -0.134 [-0.227, -0.035] | fade late-early -0.119 [-0.237, -0.003]
+G_evt        slope early +3.82 [+2.94, +4.71] | mid +2.14 [+1.28, +3.01] | late +0.97 [-0.42, +2.35] | fade late-early -2.85 [-4.51, -1.27] | mid-early -1.69 [-2.84, -0.51]
+             r     early +0.276 [+0.211, +0.335] | mid +0.155 [+0.093, +0.213] | late +0.069 [-0.030, +0.168] | fade late-early -0.207 [-0.322, -0.094]
+G_k50        slope early +6.87 [+5.99, +7.75] | mid +4.83 [+3.94, +5.75] | late +3.54 [+2.11, +4.89] | fade late-early -3.33 [-4.97, -1.78] | mid-early -2.03 [-3.22, -0.85]
+             r     early +0.459 [+0.404, +0.511] | mid +0.331 [+0.271, +0.386] | late +0.241 [+0.142, +0.332] | fade late-early -0.218 [-0.326, -0.118]
+G_pool       slope early +6.29 [+5.43, +7.11] | mid +4.97 [+4.08, +5.89] | late +3.88 [+2.38, +5.29] | fade late-early -2.41 [-4.07, -0.82] | mid-early -1.32 [-2.47, -0.17]
+             r     early +0.433 [+0.377, +0.484] | mid +0.335 [+0.276, +0.389] | late +0.254 [+0.156, +0.345] | fade late-early -0.178 [-0.283, -0.077]
+
+== Shares of the slope fade (exact partition G_sav = G_own + A + B + C; class split of G_own)
+late vs early: Delta b_sav x1000 -2.99 [-4.68, -1.41]
+   measurement (A+B)              Delta x1000 +0.50 [+0.22, +0.77]   share -17% [-44%, -6%]
+     A per-event Savant vs own    Delta x1000 +0.49 [+0.21, +0.77]   share -16% [-44%, -6%]
+     B leaderboard vs per-event   Delta x1000 +0.00 [-0.03, +0.04]   share -0% [-2%, +1%]
+   real (G_own)                   Delta x1000 -3.34 [-4.99, -1.81]   share +112% [+102%, +136%]
+     bunts                        Delta x1000 +0.26 [+0.10, +0.44]   share -9% [-23%, -3%]
+     untracked BIP                Delta x1000 -0.74 [-0.88, -0.61]   share +25% [+15%, +53%]
+     ground balls                 Delta x1000 -0.78 [-1.73, +0.17]   share +26% [-8%, +57%]
+     line drives                  Delta x1000 -0.92 [-1.64, -0.24]   share +31% [+10%, +59%]
+     fly/pop                      Delta x1000 -1.16 [-2.28, -0.07]   share +39% [+3%, +69%]
+   alignment C                    Delta x1000 -0.14 [-0.31, +0.02]   share +5% [-1%, +13%]
+mid vs early: Delta b_sav x1000 -1.76 [-2.93, -0.57]
+   measurement (A+B)              Delta x1000 +0.35 [+0.10, +0.60]   share -20% [-77%, -5%]
+     A per-event Savant vs own    Delta x1000 +0.35 [+0.09, +0.60]   share -20% [-77%, -5%]
+     B leaderboard vs per-event   Delta x1000 +0.00 [-0.03, +0.03]   share -0% [-3%, +2%]
+   real (G_own)                   Delta x1000 -2.03 [-3.21, -0.88]   share +115% [+100%, +165%]
+     bunts                        Delta x1000 +0.19 [+0.08, +0.31]   share -11% [-40%, -4%]
+     untracked BIP                Delta x1000 -0.74 [-0.88, -0.61]   share +42% [+24%, +132%]
+     ground balls                 Delta x1000 -0.92 [-1.61, -0.26]   share +52% [+18%, +127%]
+     line drives                  Delta x1000 -0.47 [-1.02, +0.09]   share +27% [-9%, +62%]
+     fly/pop                      Delta x1000 -0.09 [-0.89, +0.67]   share +5% [-86%, +42%]
+   alignment C                    Delta x1000 -0.08 [-0.22, +0.06]   share +4% [-4%, +19%]
+
+== r fade split (G_sav): Delta ln r = Delta ln slope + Delta ln sd(speed) - Delta ln sd(G); point values, era means of season logs
+  G_sav mid-early: Delta ln r -0.603 = slope -0.610 + sd(speed) -0.085 - sd(G) -0.093
+  G_sav late-early: Delta ln r -1.508 = slope -1.486 + sd(speed) -0.118 - sd(G) -0.097
+  G_own mid-early: Delta ln r -0.326 = slope -0.356 + sd(speed) -0.085 - sd(G) -0.115
+  G_own late-early: Delta ln r -0.632 = slope -0.663 + sd(speed) -0.118 - sd(G) -0.149
+
+== H1-b verdict inputs (fixed in PREREG)
+  Delta b_own CI includes 0: False ; |Delta b_own| < half |Delta b_sav|: False -> 'stays at old strength': False
+  measurement share -17% [-44, -6] -> explains none: CI below 0, measurement works AGAINST the fade (case the PREREG rule did not name)
+
+== Sensitivity: slope fade (late-early, x1000) for other x-stats; r late-early
+  G_own   slope fade -3.34 [-4.99, -1.81]  r early +0.463 late +0.246
+  G_k50   slope fade -3.33 [-4.97, -1.78]  r early +0.459 late +0.241
+  G_pool  slope fade -2.41 [-4.07, -0.82]  r early +0.433 late +0.254
+  G_evt   slope fade -2.85 [-4.51, -1.27]  r early +0.276 late +0.069
+
+== H1-a: Savant per-event minus own value on topped/weak balls (lsa 1-2), WLS on speed (weights = balls) x1000 per ft/s; and slope of B (leaderboard - per-event) on speed
+  2015 topped/weak: +12.58 [+12.00, +13.19] (mean per-event minus own -0.0027) | other BIP: -0.51 [-0.98, -0.04] | B slope: -0.03 [-0.07, +0.01]
+  2016 topped/weak: +11.20 [+10.52, +11.93] (mean per-event minus own -0.0081) | other BIP: -0.05 [-0.43, +0.36] | B slope: -0.04 [-0.07, -0.00]
+  2017 topped/weak: +13.55 [+12.76, +14.45] (mean per-event minus own -0.0083) | other BIP: +0.22 [-0.14, +0.60] | B slope: -0.01 [-0.04, +0.02]
+  2018 topped/weak: +12.49 [+11.78, +13.27] (mean per-event minus own -0.0001) | other BIP: +0.03 [-0.45, +0.50] | B slope: -0.01 [-0.05, +0.03]
+  2019 topped/weak: +11.07 [+10.45, +11.82] (mean per-event minus own 0.0014) | other BIP: +0.41 [+0.05, +0.74] | B slope: -0.03 [-0.07, +0.01]
+  2020 topped/weak: +14.04 [+13.05, +15.15] (mean per-event minus own 0.0042) | other BIP: +0.29 [-0.36, +0.95] | B slope: +0.02 [-0.02, +0.05]
+  2021 topped/weak: +13.14 [+12.40, +13.93] (mean per-event minus own 0.0057) | other BIP: -0.13 [-0.59, +0.31] | B slope: -0.00 [-0.04, +0.04]
+  2022 topped/weak: +11.55 [+10.99, +12.15] (mean per-event minus own -0.0010) | other BIP: +0.11 [-0.29, +0.51] | B slope: -0.03 [-0.07, +0.01]
+  2023 topped/weak: +10.66 [+10.13, +11.21] (mean per-event minus own 0.0016) | other BIP: -0.33 [-0.70, +0.01] | B slope: -0.01 [-0.04, +0.02]
+  2024 topped/weak: +10.55 [+9.88, +11.18] (mean per-event minus own 0.0109) | other BIP: -0.51 [-0.86, -0.13] | B slope: -0.04 [-0.07, +0.00]
+  2025 topped/weak: +11.51 [+10.88, +12.10] (mean per-event minus own -0.0009) | other BIP: -0.22 [-0.65, +0.22] | B slope: -0.03 [-0.07, +0.01]
+  2026 topped/weak: +10.80 [+10.20, +11.38] (mean per-event minus own 0.0014) | other BIP: -0.27 [-0.61, +0.07] | B slope: -0.00 [-0.04, +0.03]
+
+== H2/H3 by speed fifth (within season). GB = non-bunt ground balls; resid = mean (woba_value - own x) per tracked GB
+  fifth 1: 2015 BABIP 0.222 IFH 0.043 resid -0.038 GB/PA 0.314 shift 0.34 | 2016 BABIP 0.229 IFH 0.046 resid -0.031 GB/PA 0.303 shift 0.33 | 2017 BABIP 0.229 IFH 0.043 resid -0.033 GB/PA 0.286 shift 0.30 | 2018 BABIP 0.214 IFH 0.046 resid -0.042 GB/PA 0.276 shift 0.40 | 2019 BABIP 0.214 IFH 0.048 resid -0.033 GB/PA 0.284 shift 0.46 | 2020 BABIP 0.208 IFH 0.044 resid -0.030 GB/PA 0.273 shift 0.53 | 2021 BABIP 0.226 IFH 0.051 resid -0.025 GB/PA 0.276 shift 0.44 | 2022 BABIP 0.221 IFH 0.056 resid -0.028 GB/PA 0.283 shift 0.49 | 2023 BABIP 0.232 IFH 0.059 resid -0.019 GB/PA 0.281 shift 0.09 | 2024 BABIP 0.237 IFH 0.058 resid -0.013 GB/PA 0.285 shift 0.12 | 2025 BABIP 0.235 IFH 0.053 resid -0.020 GB/PA 0.278 shift 0.12 | 2026 BABIP 0.229 IFH 0.048 resid -0.024 GB/PA 0.275 shift 0.13
+  fifth 5: 2015 BABIP 0.284 IFH 0.096 resid +0.036 GB/PA 0.331 shift 0.12 | 2016 BABIP 0.279 IFH 0.088 resid +0.035 GB/PA 0.323 shift 0.12 | 2017 BABIP 0.283 IFH 0.098 resid +0.038 GB/PA 0.307 shift 0.10 | 2018 BABIP 0.269 IFH 0.093 resid +0.032 GB/PA 0.300 shift 0.14 | 2019 BABIP 0.272 IFH 0.093 resid +0.036 GB/PA 0.299 shift 0.22 | 2020 BABIP 0.264 IFH 0.100 resid +0.027 GB/PA 0.282 shift 0.32 | 2021 BABIP 0.272 IFH 0.098 resid +0.032 GB/PA 0.288 shift 0.29 | 2022 BABIP 0.262 IFH 0.097 resid +0.026 GB/PA 0.296 shift 0.32 | 2023 BABIP 0.269 IFH 0.091 resid +0.028 GB/PA 0.289 shift 0.07 | 2024 BABIP 0.276 IFH 0.098 resid +0.031 GB/PA 0.293 shift 0.09 | 2025 BABIP 0.273 IFH 0.093 resid +0.028 GB/PA 0.300 shift 0.09 | 2026 BABIP 0.277 IFH 0.100 resid +0.032 GB/PA 0.289 shift 0.10
+
+== H2 contrasts 2021-22 -> 2023-24 (Hawk-Eye both sides); early era shown for reference
+  resid  fastest   early +0.0354 | 21-22 +0.0291 | 23-24 +0.0291 | 25-26 +0.0297 | change 23-24 minus 21-22 -0.0000 [-0.0090, +0.0088]
+  resid  slowest   early -0.0354 | 21-22 -0.0263 | 23-24 -0.0161 | 25-26 -0.0221 | change 23-24 minus 21-22 +0.0102 [+0.0007, +0.0196]
+  resid  fast-slow early +0.0708 | 21-22 +0.0554 | 23-24 +0.0452 | 25-26 +0.0518 | change 23-24 minus 21-22 -0.0102 [-0.0231, +0.0028]
+  babip  fastest   early +0.2776 | 21-22 +0.2672 | 23-24 +0.2724 | 25-26 +0.2752 | change 23-24 minus 21-22 +0.0052 [-0.0049, +0.0151]
+  babip  slowest   early +0.2215 | 21-22 +0.2235 | 23-24 +0.2345 | 25-26 +0.2319 | change 23-24 minus 21-22 +0.0110 [-0.0008, +0.0227]
+  babip  fast-slow early +0.0562 | 21-22 +0.0437 | 23-24 +0.0379 | 25-26 +0.0434 | change 23-24 minus 21-22 -0.0058 [-0.0215, +0.0097]
+  ifh    fastest   early +0.0935 | 21-22 +0.0973 | 23-24 +0.0947 | 25-26 +0.0966 | change 23-24 minus 21-22 -0.0026 [-0.0092, +0.0039]
+  ifh    slowest   early +0.0450 | 21-22 +0.0535 | 23-24 +0.0581 | 25-26 +0.0506 | change 23-24 minus 21-22 +0.0046 [-0.0015, +0.0104]
+  ifh    fast-slow early +0.0485 | 21-22 +0.0438 | 23-24 +0.0366 | 25-26 +0.0460 | change 23-24 minus 21-22 -0.0072 [-0.0160, +0.0016]
+
+== H2 slow pull hitters (slowest fifth AND top third pulled share of GB) vs everyone else
+  pbabip slow-pull early 0.1516 21-22 0.1483 23-24 0.1792 25-26 0.1653 | others 0.1963 0.1897 0.1992 0.1973 | diff-in-diff (23-24 vs 21-22) +0.0213 [+0.0048, +0.0406]
+  presid slow-pull early -0.0999 21-22 -0.0926 23-24 -0.0608 25-26 -0.0813 | others -0.0385 -0.0368 -0.0302 -0.0335 | diff-in-diff (23-24 vs 21-22) +0.0252 [+0.0108, +0.0405]
+  babip  slow-pull early 0.2070 21-22 0.2016 23-24 0.2296 25-26 0.2179 | others 0.2534 0.2466 0.2527 0.2512 | diff-in-diff (23-24 vs 21-22) +0.0219 [+0.0046, +0.0402]
+  resid  slow-pull early -0.0542 21-22 -0.0508 23-24 -0.0225 25-26 -0.0408 | others 0.0046 0.0041 0.0055 0.0038 | diff-in-diff (23-24 vs 21-22) +0.0268 [+0.0138, +0.0404]
+  slow-pull group size by season: 2015:27 2016:22 2017:22 2018:23 2019:18 2020:25 2021:22 2022:22 2023:23 2024:21 2025:20 2026:20
+
+== H3 composition: speed distribution and fastest-fifth batted-ball mix
+  2015 n  268 speed mean 26.91 sd 1.47 share>=28.5 0.149 | fastest fifth GB/PA 0.331 GB/BIP 0.478 | slowest GB/PA 0.314
+  2016 n  268 speed mean 26.94 sd 1.48 share>=28.5 0.149 | fastest fifth GB/PA 0.323 GB/BIP 0.475 | slowest GB/PA 0.303
+  2017 n  287 speed mean 27.05 sd 1.48 share>=28.5 0.167 | fastest fifth GB/PA 0.307 GB/BIP 0.457 | slowest GB/PA 0.286
+  2018 n  278 speed mean 27.13 sd 1.43 share>=28.5 0.169 | fastest fifth GB/PA 0.300 GB/BIP 0.446 | slowest GB/PA 0.276
+  2019 n  273 speed mean 27.03 sd 1.47 share>=28.5 0.176 | fastest fifth GB/PA 0.299 GB/BIP 0.443 | slowest GB/PA 0.284
+  2020 n  283 speed mean 26.90 sd 1.42 share>=28.5 0.113 | fastest fifth GB/PA 0.282 GB/BIP 0.436 | slowest GB/PA 0.273
+  2021 n  262 speed mean 27.19 sd 1.30 share>=28.5 0.168 | fastest fifth GB/PA 0.288 GB/BIP 0.429 | slowest GB/PA 0.276
+  2022 n  277 speed mean 27.25 sd 1.44 share>=28.5 0.188 | fastest fifth GB/PA 0.296 GB/BIP 0.435 | slowest GB/PA 0.283
+  2023 n  293 speed mean 27.38 sd 1.35 share>=28.5 0.218 | fastest fifth GB/PA 0.289 GB/BIP 0.432 | slowest GB/PA 0.281
+  2024 n  286 speed mean 27.34 sd 1.29 share>=28.5 0.199 | fastest fifth GB/PA 0.293 GB/BIP 0.431 | slowest GB/PA 0.285
+  2025 n  277 speed mean 27.31 sd 1.27 share>=28.5 0.191 | fastest fifth GB/PA 0.300 GB/BIP 0.432 | slowest GB/PA 0.278
+  2026 n  267 speed mean 27.34 sd 1.34 share>=28.5 0.206 | fastest fifth GB/PA 0.289 GB/BIP 0.426 | slowest GB/PA 0.275
+
+== Kitagawa split of D = c_GB(fastest) - c_GB(slowest), c = (tracked GB per PA-denom) x (resid per GB); era means
+  late-early: D early +0.0195 -> +0.0150; Delta D -0.0045 [-0.0085, -0.0005] = rate (composition) +0.0008 [+0.0001, +0.0015] + per-ball -0.0053 [-0.0093, -0.0014]; composition share -17% [-102%, +1%]
+  mid-early: D early +0.0195 -> +0.0146; Delta D -0.0050 [-0.0081, -0.0019] = rate (composition) +0.0008 [+0.0002, +0.0013] + per-ball -0.0057 [-0.0088, -0.0027]; composition share -16% [-49%, -4%]

@@ -1,0 +1,8 @@
+F 90-105 hours 89.3 xGsh 0.258 xGA60 4.31
+F 105-120 hours 27.2 xGsh 0.201 xGA60 4.83
+F 120+ hours 16.7 xGsh 0.327 xGA60 4.25
+F exposure share age>=45: 0.148  >=60: 0.049  >=90: 0.0045
+D 90-105 hours 140.7 xGsh 0.17 xGA60 3.98
+D 105-120 hours 53.5 xGsh 0.146 xGA60 4.29
+D 120+ hours 38.0 xGsh 0.134 xGA60 4.31
+D exposure share age>=45: 0.18  >=60: 0.074  >=90: 0.011
