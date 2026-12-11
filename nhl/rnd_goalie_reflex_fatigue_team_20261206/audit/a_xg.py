@@ -1,8 +1,11 @@
 """Audit: own xG (no rush feature), season scaling, drift on quick rebounds. Writes ra/shots_xg.pkl"""
+import os
 import numpy as np, pandas as pd
 from sklearn.linear_model import LogisticRegression
 from sklearn.preprocessing import StandardScaler
-SCR = '/tmp/claude-1000/s/842663643334/scratchpad/ra/'
+SCRATCH = os.environ.get('AUDIT_SCRATCH') or os.path.join(os.path.dirname(os.path.abspath(__file__)), 'scratch')  # audit intermediates, not committed
+os.makedirs(SCRATCH, exist_ok=True)
+SCR = os.path.join(SCRATCH, '')
 df = pd.read_pickle(SCR + 'shots.pkl')
 S = df[df.ok].copy()
 STY = ['snap', 'slap', 'backhand', 'tip-in', 'deflected', 'wrap-around']

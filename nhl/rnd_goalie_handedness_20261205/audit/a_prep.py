@@ -1,5 +1,8 @@
+import os
 import pandas as pd, numpy as np
-S='/tmp/claude-1000/s/842663643334/scratchpad/'
+SCRATCH = os.environ.get('AUDIT_SCRATCH') or os.path.join(os.path.dirname(os.path.abspath(__file__)), 'scratch')  # audit intermediates, not committed
+os.makedirs(SCRATCH, exist_ok=True)
+S=os.path.join(SCRATCH, '')
 df=pd.read_pickle(S+'aud_raw.pkl')
 med=df.groupby(['game','per','team']).x.transform('median')
 df['sign_med']=np.where(med>=0,1,-1)

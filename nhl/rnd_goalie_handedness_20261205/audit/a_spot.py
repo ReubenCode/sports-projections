@@ -1,5 +1,8 @@
+import os
 import pandas as pd, urllib.request, json, time, random
-S='/tmp/claude-1000/s/842663643334/scratchpad/'
+SCRATCH = os.environ.get('AUDIT_SCRATCH') or os.path.join(os.path.dirname(os.path.abspath(__file__)), 'scratch')  # audit intermediates, not committed
+os.makedirs(SCRATCH, exist_ok=True)
+S=os.path.join(SCRATCH, '')
 h=pd.read_csv(S+'hand_study.csv'); d=pd.read_pickle(S+'aud_shots.pkl')
 gl=set(d[d.goalie.notna()].goalie.astype(int))
 ids_g=h[h.player_id.isin(gl)]

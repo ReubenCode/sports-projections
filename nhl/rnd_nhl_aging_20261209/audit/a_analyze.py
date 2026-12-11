@@ -1,9 +1,12 @@
 #!/usr/bin/env python3
 """AUDIT analysis (independent of analyze.py): delta-method aging curves S and IMP from primary data rebuilt in a_build/a_fetch.
 Usage: a_analyze.py [B]   -> prints peak / decline ages (+ bootstrap CIs if B>0) and curves; writes out/a_curves.csv"""
+import os
 import sys
 import numpy as np, pandas as pd
-SCR = '/tmp/claude-1000/s/359203471800/scratchpad'
+SCRATCH = os.environ.get('AUDIT_SCRATCH') or os.path.join(os.path.dirname(os.path.abspath(__file__)), 'scratch')  # audit intermediates, not committed
+os.makedirs(SCRATCH, exist_ok=True)
+SCR = SCRATCH
 OUT = 'nhl/rnd_nhl_aging_20261209/audit/out'
 B = int(sys.argv[1]) if len(sys.argv) > 1 else 0
 

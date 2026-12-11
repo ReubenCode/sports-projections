@@ -14,8 +14,9 @@ Failures and nulls are reported as plainly as wins.
 > original reasoning. Commits where Claude wrote the code carry a `Co-Authored-By: Claude` line.
 
 Data is public (NHL web and stats APIs, MLB Stats API, Baseball Savant; for soccer, API-Football, football-data.co.uk
-results files and the American Soccer Analysis API). No data files of any size are checked in apart
-from small results tables; the fetchers below rebuild everything.
+results files and the American Soccer Analysis API; ESPN's public injury lists and box scores for the NHL report's
+injury section and a soccer data cross-check). Raw API responses are never checked in: the repository holds results
+tables and a few derived study tables (season-level aggregates); the fetchers below rebuild everything.
 
 ## How the studies are run
 
@@ -101,7 +102,9 @@ Python 3.10+; `pip install -r requirements.txt`. Node and a headless Chrome are 
 - Some scripts import helper modules from a larger private codebase (`sog_features`, `train_nhl_sog_rnd`,
   `predict_nhl_sog`). Those studies' committed tables and write-ups can be read and checked, but the affected steps will
   not rerun from this repository alone.
-- Documents refer to "the author"; paths in code are relative or set through `DATA_DIR` / `REPO_DATA_ROOT`.
+- Documents refer to "the author" (some study notes say "the owner", meaning the same person). Paths in code are
+  relative or set through `DATA_DIR` / `REPO_DATA_ROOT` / `AUDIT_SCRATCH`; a few older scripts still point at the
+  author's local research checkout under `~/projects/` and need that path changed to rerun elsewhere.
 - Preregistration files are kept byte-identical to their hashes.
 - The soccer team-ratings study was two folders and two audit folders in the original research tree; here they sit in
   one folder as `v1/`, `v2/`, `audit_v1/` and `audit_v2/`. Their documents still cite the original folder names.
@@ -109,4 +112,5 @@ Python 3.10+; `pip install -r requirements.txt`. Node and a headless Chrome are 
 
 ## License
 
-MIT, see `LICENSE`.
+Code and write-ups: MIT, see `LICENSE`. The fonts in `nhl/scouting_reports/fonts/` (IBM Plex Sans, Source Serif 4)
+are under the SIL Open Font License 1.1. Data belongs to its providers above and is used under their terms.

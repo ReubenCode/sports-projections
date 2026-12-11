@@ -1,8 +1,11 @@
 """Audit: build the study-shot table with own flags + own xG. Writes ra/shots.pkl"""
+import os
 import numpy as np, pandas as pd, math
 from sklearn.linear_model import LogisticRegression
 from sklearn.preprocessing import StandardScaler
-SCR = '/tmp/claude-1000/s/842663643334/scratchpad/ra/'
+SCRATCH = os.environ.get('AUDIT_SCRATCH') or os.path.join(os.path.dirname(os.path.abspath(__file__)), 'scratch')  # audit intermediates, not committed
+os.makedirs(SCRATCH, exist_ok=True)
+SCR = os.path.join(SCRATCH, '')
 df = pd.read_pickle(SCR + 'att.pkl').reset_index(drop=True)
 # previous attempt by same team in same period (df is in game/play order)
 df['key'] = df['game'].astype(str) + '_' + df['team'].astype(str) + '_' + df['per'].astype(str)

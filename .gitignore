@@ -6,3 +6,4 @@ cache*/
 nhl/data/
 *.duckdb
 .env
+**/audit/scratch/

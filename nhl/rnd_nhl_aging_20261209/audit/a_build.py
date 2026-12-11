@@ -3,11 +3,13 @@
 import gzip, json, os
 import numpy as np, pandas as pd
 from multiprocessing import Pool
+SCRATCH = os.environ.get('AUDIT_SCRATCH') or os.path.join(os.path.dirname(os.path.abspath(__file__)), 'scratch')  # audit intermediates, not committed
+os.makedirs(SCRATCH, exist_ok=True)
 MAIN = os.path.expanduser(os.environ.get('REPO_DATA_ROOT', '~/sports-projections'))
 SC = f'{MAIN}/nhl/cache_shiftcharts'
 PB = [f'{MAIN}/nhl/rnd_season_improvements_20261205/cache_pbp', f'{MAIN}/nhl/rnd_shots_goalies_st_20261119/cache_pbp']
 HT = [f'{MAIN}/nhl/scouting_reports/cache/shifts_html']
-SCR = '/tmp/claude-1000/s/359203471800/scratchpad'
+SCR = SCRATCH
 ATT = {'goal', 'shot-on-goal', 'missed-shot', 'blocked-shot'}
 G = {}
 

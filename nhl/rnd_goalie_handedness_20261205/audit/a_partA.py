@@ -1,6 +1,9 @@
+import os
 import pandas as pd, numpy as np
 from sklearn.linear_model import LogisticRegression
-S='/tmp/claude-1000/s/842663643334/scratchpad/'
+SCRATCH = os.environ.get('AUDIT_SCRATCH') or os.path.join(os.path.dirname(os.path.abspath(__file__)), 'scratch')  # audit intermediates, not committed
+os.makedirs(SCRATCH, exist_ok=True)
+S=os.path.join(SCRATCH, '')
 d=pd.read_pickle(S+'aud_shots.pkl'); h=pd.read_csv(S+'hand_study.csv').set_index('player_id')
 d['sh']=d.shooter.map(h.shoots_catches); d['spos']=d.shooter.map(h.position)
 d['gc']=d.goalie.astype('Int64').map(h.shoots_catches)

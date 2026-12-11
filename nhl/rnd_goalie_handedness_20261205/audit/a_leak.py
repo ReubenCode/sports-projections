@@ -1,5 +1,8 @@
+import os
 import pandas as pd, numpy as np
-S='/tmp/claude-1000/s/842663643334/scratchpad/'
+SCRATCH = os.environ.get('AUDIT_SCRATCH') or os.path.join(os.path.dirname(os.path.abspath(__file__)), 'scratch')  # audit intermediates, not committed
+os.makedirs(SCRATCH, exist_ok=True)
+S=os.path.join(SCRATCH, '')
 d=pd.read_pickle(S+'aud_shots2.pkl')
 print('kept shots with <=2 skaters either side:',((d.osk<=2)|(d.psk<=2)).sum())
 print(d[(d.osk<=2)|(d.psk<=2)].groupby(['osk','psk']).agg(n=('goal','size'),gr=('goal','mean')).to_string())

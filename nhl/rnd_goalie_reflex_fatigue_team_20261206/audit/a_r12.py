@@ -1,7 +1,9 @@
 """Audit: R1/R2 re-implementation with own xG; controls (bias-removed, centred, constant shift, re-levelled)."""
 import os
 import numpy as np, pandas as pd
-SCR = '/tmp/claude-1000/s/842663643334/scratchpad/ra/'
+SCRATCH = os.environ.get('AUDIT_SCRATCH') or os.path.join(os.path.dirname(os.path.abspath(__file__)), 'scratch')  # audit intermediates, not committed
+os.makedirs(SCRATCH, exist_ok=True)
+SCR = os.path.join(SCRATCH, '')
 S = pd.read_pickle(SCR + 'shots_xg.pkl')
 close = S.stype.isin(['slap', 'snap']) & (S.dist <= 25) & ~S.tip & ~S.reb
 S['refl'] = S.tip | S.reb | close

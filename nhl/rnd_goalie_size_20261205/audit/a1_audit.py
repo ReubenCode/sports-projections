@@ -2,10 +2,12 @@
 import json, gzip, glob, os, sys, itertools
 import numpy as np
 import pandas as pd
+SCRATCH = os.environ.get('AUDIT_SCRATCH') or os.path.join(os.path.dirname(os.path.abspath(__file__)), 'scratch')  # audit intermediates, not committed
+os.makedirs(SCRATCH, exist_ok=True)
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 INP = os.path.join(HERE, '..', 'inputs')
-LAND = '/tmp/claude-1000/s/842663643334/scratchpad/c/cache/landing/'
+LAND = os.path.join(os.environ.get('LANDING_CACHE') or os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'cache', 'landing'), '')
 CSV = os.path.expanduser('~/sql_practice/nhl/nhl_goalies.csv')
 W = {1: 5, 2: 4, 3: 3}
 K0 = 22400.0
@@ -273,8 +275,8 @@ def partB():
         sh = te['p_' + k] - te.p_Marcel
         print(k, 'mean shift %.5f (shot-weighted)' % np.average(sh, weights=te.n), 'share rows lowered', float((sh < -1e-9).mean()))
     print('league sv by season', {y: round(LG[y], 4) for y in range(2019, 2026)})
-    te.to_pickle(os.path.join('/tmp/claude-1000/s/842663643334/scratchpad', 'te.pkl'))
-    dv.to_pickle(os.path.join('/tmp/claude-1000/s/842663643334/scratchpad', 'dv.pkl'))
+    te.to_pickle(os.path.join(SCRATCH, 'te.pkl'))
+    dv.to_pickle(os.path.join(SCRATCH, 'dv.pkl'))
 
 
 if __name__ == '__main__':

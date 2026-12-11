@@ -1,6 +1,9 @@
 """Audit: starts, back-to-back, tandem r."""
+import os
 import numpy as np, pandas as pd
-SCR = '/tmp/claude-1000/s/842663643334/scratchpad/ra/'
+SCRATCH = os.environ.get('AUDIT_SCRATCH') or os.path.join(os.path.dirname(os.path.abspath(__file__)), 'scratch')  # audit intermediates, not committed
+os.makedirs(SCRATCH, exist_ok=True)
+SCR = os.path.join(SCRATCH, '')
 S = pd.read_pickle(SCR + 'shots_xg.pkl')
 S['def'] = np.where(S.team == S.home, S.away, S.home)
 S = S.reset_index().rename(columns={'index': 'idx'}).sort_values('idx')

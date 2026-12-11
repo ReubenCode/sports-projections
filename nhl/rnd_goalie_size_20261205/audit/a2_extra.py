@@ -2,11 +2,13 @@
 import sys, os, json, gzip, glob
 import numpy as np
 import pandas as pd
+SCRATCH = os.environ.get('AUDIT_SCRATCH') or os.path.join(os.path.dirname(os.path.abspath(__file__)), 'scratch')  # audit intermediates, not committed
+os.makedirs(SCRATCH, exist_ok=True)
 sys.argv = ['x', 'none']
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import a1_audit as A
 
-SP = '/tmp/claude-1000/s/842663643334/scratchpad/'
+SP = os.path.join(SCRATCH, '')
 te = pd.read_pickle(SP + 'te.pkl')
 dv = pd.read_pickle(SP + 'dv.pkl')
 rmse = A.rmse

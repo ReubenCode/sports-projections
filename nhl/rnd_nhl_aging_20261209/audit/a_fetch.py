@@ -1,8 +1,11 @@
 #!/usr/bin/env python3
 """AUDIT: re-fetch NHL stats API skater summary + bios 2010-11..2025-26 (own code); writes scratch pickle + audit/out/a_fetch.txt stats."""
+import os
 import json, time, urllib.request
 import pandas as pd
-SCR = '/tmp/claude-1000/s/359203471800/scratchpad'
+SCRATCH = os.environ.get('AUDIT_SCRATCH') or os.path.join(os.path.dirname(os.path.abspath(__file__)), 'scratch')  # audit intermediates, not committed
+os.makedirs(SCRATCH, exist_ok=True)
+SCR = SCRATCH
 U = ("https://api.nhle.com/stats/rest/en/skater/%s?isAggregate=false&isGame=false&start=%d&limit=100"
      "&sort=%%5B%%7B%%22property%%22:%%22playerId%%22,%%22direction%%22:%%22ASC%%22%%7D%%5D&cayenneExp=seasonId=%s%%20and%%20gameTypeId=2")
 

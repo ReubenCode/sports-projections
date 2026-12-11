@@ -2,7 +2,7 @@
 import json, gzip, glob, os, random, time, urllib.request
 import pandas as pd
 
-C = '/tmp/claude-1000/s/842663643334/scratchpad/c/cache/landing/'
+C = os.path.join(os.environ.get('LANDING_CACHE') or os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'cache', 'landing'), '')
 HERE = os.path.dirname(os.path.abspath(__file__))
 ids = sorted(int(os.path.basename(f).split('.')[0]) for f in glob.glob(C + '*.gz'))
 random.seed(11)

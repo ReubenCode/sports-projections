@@ -2,8 +2,10 @@
 import glob, gzip, json, math, os, sys
 from multiprocessing import Pool
 import numpy as np, pandas as pd
+SCRATCH = os.environ.get('AUDIT_SCRATCH') or os.path.join(os.path.dirname(os.path.abspath(__file__)), 'scratch')  # audit intermediates, not committed
+os.makedirs(SCRATCH, exist_ok=True)
 M = os.path.expanduser('~/projects/MLB2026/nhl/')
-SCR = '/tmp/claude-1000/s/842663643334/scratchpad/ra/'
+SCR = os.path.join(SCRATCH, '')
 DIRS = {y: M + f'rnd_season_improvements_20261205/cache_pbp/{y}{y+1}' for y in (2017, 2018, 2019)}
 for y in range(2020, 2026):
     DIRS[y] = M + f'rnd_shots_goalies_st_20261119/cache_pbp/{y}{y+1}'

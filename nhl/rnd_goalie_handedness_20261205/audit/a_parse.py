@@ -3,6 +3,8 @@ import os
 import glob, gzip, json, math, sys
 import pandas as pd, numpy as np
 from multiprocessing import Pool
+SCRATCH = os.environ.get('AUDIT_SCRATCH') or os.path.join(os.path.dirname(os.path.abspath(__file__)), 'scratch')  # audit intermediates, not committed
+os.makedirs(SCRATCH, exist_ok=True)
 M=os.path.expanduser('~/projects/MLB2026/nhl/')
 DIRS={}
 for s in (20172018,20182019,20192020): DIRS[s]=M+f'rnd_season_improvements_20261205/cache_pbp/{s}'
@@ -41,6 +43,6 @@ if __name__=='__main__':
     rows=[]; 
     for (s,_),(r,_x) in zip(files,res): rows+=[(s//10000,)+x for x in r]
     df=pd.DataFrame(rows,columns='season ,game,eid,per,shooter,team,goalie,type,x,y,sign,osk,psk,og,shot_type,sc,date'.replace(' ','').split(','))
-    df.to_pickle('/tmp/claude-1000/s/842663643334/scratchpad/aud_raw.pkl')
+    df.to_pickle(os.path.join(SCRATCH, 'aud_raw.pkl'))
     print(len(df), df.groupby('season').size().to_dict())
     print('dup (game,eid):',df.duplicated(['game','eid']).sum(),'sign missing',df.sign.isna().sum(),'goalie null',df.goalie.isna().sum())
