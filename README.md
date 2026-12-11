@@ -8,7 +8,10 @@ deliberately simple projection system (three seasons of weighted history, regres
 age adjustment), and if so by how much, for which players, and is the gain skill or just a shift in the league level?
 Failures and nulls are reported as plainly as wins.
 
-> Built with AI-assisted coding; designed, specified, reviewed and run by the author.
+> **How this was built.** I chose the questions, the methods to test, the pass/fail rules and what each result means;
+> the code and the computation were written with Claude (Anthropic) as a coding and analysis partner, under my direction.
+> The independent audits in step 4 are also run by a fresh Claude session that sees only the study folder, not the
+> original reasoning. Commits where Claude wrote the code carry a `Co-Authored-By: Claude` line.
 
 Data is public (NHL web and stats APIs, MLB Stats API, Baseball Savant; for soccer, API-Football, football-data.co.uk
 results files and the American Soccer Analysis API). No data files of any size are checked in apart
@@ -23,7 +26,7 @@ from small results tables; the fetchers below rebuild everything.
 3. **Tune on older seasons only; read the test seasons once.** Results are reported pooled and per season, with
    bias-removed gains (how much of a gain is just getting the league level right) and bootstrap intervals. Each
    RESULTS file says what the intervals do not cover (for example season-to-season swings with only three test seasons).
-4. **Blind recomputation audit.** A separate reviewer, given only the study folder and the data paths, recomputes the
+4. **Blind recomputation audit.** A separate reviewer (a fresh Claude session, see above), given only the study folder and the data paths, recomputes the
    headline numbers with its own code, hunts for leakage, and checks the preregistration hash and commit order. Its
    notes are in each study's `audit/` folder or at the end of RESULTS.md, and wording fixes are applied back.
 
