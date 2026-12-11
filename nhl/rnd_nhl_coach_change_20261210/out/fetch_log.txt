@@ -1,0 +1,114 @@
+20052006: summary 2460 rows, shooting 0 rows
+20062007: summary 2460 rows, shooting 0 rows
+20072008: summary 2460 rows, shooting 0 rows
+20082009: summary 2460 rows, shooting 0 rows
+20092010: summary 2460 rows, shooting 0 rows
+20102011: summary 2460 rows, shooting 2460 rows
+20112012: summary 2460 rows, shooting 2460 rows
+20122013: summary 1440 rows, shooting 1440 rows
+20132014: summary 2460 rows, shooting 2460 rows
+20142015: summary 2460 rows, shooting 2460 rows
+20152016: summary 2460 rows, shooting 2460 rows
+20162017: summary 2460 rows, shooting 2460 rows
+20172018: summary 2542 rows, shooting 2542 rows
+20182019: summary 2542 rows, shooting 2542 rows
+20192020: summary 2164 rows, shooting 2164 rows
+20202021: summary 1736 rows, shooting 1736 rows
+20212022: summary 2624 rows, shooting 2624 rows
+20222023: summary 2624 rows, shooting 2624 rows
+20232024: summary 2624 rows, shooting 2624 rows
+20242025: summary 2624 rows, shooting 2624 rows
+20252026: summary 2624 rows, shooting 2624 rows
+20262027: summary 996 rows, shooting 996 rows
+19851986 (history): summary 1680 rows
+19861987 (history): summary 1680 rows
+19871988 (history): summary 1680 rows
+19881989 (history): summary 1680 rows
+19891990 (history): summary 1680 rows
+19901991 (history): summary 1680 rows
+19911992 (history): summary 1760 rows
+19921993 (history): summary 2016 rows
+19931994 (history): summary 2184 rows
+19941995 (history): summary 1248 rows
+19951996 (history): summary 2132 rows
+19961997 (history): summary 2132 rows
+19971998 (history): summary 2132 rows
+19981999 (history): summary 2214 rows
+19992000 (history): summary 2296 rows
+20002001 (history): summary 2460 rows
+20012002 (history): summary 2460 rows
+20022003 (history): summary 2460 rows
+20032004 (history): summary 2460 rows
+25800 games, 25800 to fetch
+  500/25800
+25800 games, 25041 to fetch
+  500/25041
+  1000/25041
+  1500/25041
+  2000/25041
+  2500/25041
+  3000/25041
+  3500/25041
+  4000/25041
+  4500/25041
+  5000/25041
+  5500/25041
+  6000/25041
+  6500/25041
+  7000/25041
+  7500/25041
+  8000/25041
+  8500/25041
+  9000/25041
+  9500/25041
+  10000/25041
+  10500/25041
+  11000/25041
+  11500/25041
+  12000/25041
+  12500/25041
+  13000/25041
+  13500/25041
+  14000/25041
+  14500/25041
+  15000/25041
+  15500/25041
+  16000/25041
+  16500/25041
+  17000/25041
+  17500/25041
+  18000/25041
+  18500/25041
+  19000/25041
+  19500/25041
+  20000/25041
+  20500/25041
+  21000/25041
+  21500/25041
+  22000/25041
+  22500/25041
+  23000/25041
+  23500/25041
+  24000/25041
+  24500/25041
+  25000/25041
+coaches done
+19851986 (history): 21 teams, 61 team-game lookups
+19861987 (history): 21 teams, 90 team-game lookups
+19871988 (history): 21 teams, 69 team-game lookups
+19881989 (history): 21 teams, 75 team-game lookups
+19891990 (history): 21 teams, 61 team-game lookups
+19901991 (history): 21 teams, 61 team-game lookups
+19911992 (history): 22 teams, 72 team-game lookups
+19921993 (history): 24 teams, 61 team-game lookups
+19931994 (history): 26 teams, 71 team-game lookups
+19941995 (history): 26 teams, 69 team-game lookups
+19951996 (history): 26 teams, 105 team-game lookups
+19961997 (history): 26 teams, 75 team-game lookups
+19971998 (history): 26 teams, 91 team-game lookups
+19981999 (history): 27 teams, 82 team-game lookups
+19992000 (history): 28 teams, 84 team-game lookups
+20002001 (history): 30 teams, 111 team-game lookups
+20012002 (history): 30 teams, 93 team-game lookups
+20022003 (history): 30 teams, 120 team-game lookups
+20032004 (history): 30 teams, 110 team-game lookups

@@ -1,0 +1,13 @@
+EXPLORATORY (post-hoc). Changes 2010-11 on with shot attempts in both windows: n=49
+-- M1 (preregistered matching), same 2010-11+ changes, controls with shot data
+   points %                   n=49 beyond control +4.81 [+0.89, +8.58]   (before-window shot share: changes 49.73, controls 48.56)
+   goal diff / game           n=49 beyond control +0.27 [+0.07, +0.48]   (before-window shot share: changes 49.73, controls 48.56)
+   5v5 shot-attempt share %   n=49 beyond control -0.12 [-1.00, +0.76]   (before-window shot share: changes 49.73, controls 48.56)
+-- M1 + before-window 5v5 shot share
+   points %                   n=49 beyond control +4.36 [+0.35, +8.35]   (before-window shot share: changes 49.73, controls 49.74)
+   goal diff / game           n=49 beyond control +0.33 [+0.11, +0.54]   (before-window shot share: changes 49.73, controls 49.74)
+   5v5 shot-attempt share %   n=49 beyond control +0.23 [-0.66, +1.09]   (before-window shot share: changes 49.73, controls 49.74)
+-- M1 + before-window shot share + before-window goal diff
+   points %                   n=49 beyond control +4.95 [+1.29, +8.59]   (before-window shot share: changes 49.73, controls 49.73)
+   goal diff / game           n=49 beyond control +0.33 [+0.15, +0.51]   (before-window shot share: changes 49.73, controls 49.73)
+   5v5 shot-attempt share %   n=49 beyond control +0.28 [-0.56, +1.06]   (before-window shot share: changes 49.73, controls 49.73)

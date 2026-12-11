@@ -1,0 +1,185 @@
+20052006: 1230 games, 2460 team-games, coach missing on 0, 5v5 shot attempts on 0, last date 2006-04-18
+20062007: 1230 games, 2460 team-games, coach missing on 0, 5v5 shot attempts on 0, last date 2007-04-08
+20072008: 1230 games, 2460 team-games, coach missing on 0, 5v5 shot attempts on 0, last date 2008-04-06
+20082009: 1230 games, 2460 team-games, coach missing on 0, 5v5 shot attempts on 0, last date 2009-04-12
+20092010: 1230 games, 2460 team-games, coach missing on 0, 5v5 shot attempts on 0, last date 2010-04-11
+20102011: 1230 games, 2460 team-games, coach missing on 0, 5v5 shot attempts on 2460, last date 2011-04-10
+20112012: 1230 games, 2460 team-games, coach missing on 0, 5v5 shot attempts on 2460, last date 2012-04-07
+20122013: 720 games, 1440 team-games, coach missing on 2, 5v5 shot attempts on 1440, last date 2013-04-28
+20132014: 1230 games, 2460 team-games, coach missing on 0, 5v5 shot attempts on 2460, last date 2014-04-13
+20142015: 1230 games, 2460 team-games, coach missing on 0, 5v5 shot attempts on 2460, last date 2015-04-11
+20152016: 1230 games, 2460 team-games, coach missing on 0, 5v5 shot attempts on 2460, last date 2016-04-10
+20162017: 1230 games, 2460 team-games, coach missing on 0, 5v5 shot attempts on 2460, last date 2017-04-09
+20172018: 1271 games, 2542 team-games, coach missing on 0, 5v5 shot attempts on 2542, last date 2018-04-08
+20182019: 1271 games, 2542 team-games, coach missing on 0, 5v5 shot attempts on 2542, last date 2019-04-06
+20192020: 1082 games, 2164 team-games, coach missing on 0, 5v5 shot attempts on 2164, last date 2020-03-11
+20202021: 868 games, 1736 team-games, coach missing on 0, 5v5 shot attempts on 1736, last date 2021-05-19
+20212022: 1312 games, 2624 team-games, coach missing on 0, 5v5 shot attempts on 2624, last date 2022-05-01
+20222023: 1312 games, 2624 team-games, coach missing on 0, 5v5 shot attempts on 2624, last date 2023-04-14
+20232024: 1312 games, 2624 team-games, coach missing on 0, 5v5 shot attempts on 2624, last date 2024-04-18
+20242025: 1312 games, 2624 team-games, coach missing on 0, 5v5 shot attempts on 2624, last date 2025-04-17
+20252026: 1312 games, 2624 team-games, coach missing on 0, 5v5 shot attempts on 2624, last date 2026-04-16
+20262027: 498 games, 996 team-games, coach missing on 0, 5v5 shot attempts on 996, last date 2026-12-09
+19851986 (history, bisection): 21 teams, team-games with no coach inferred 0
+19861987 (history, bisection): 21 teams, team-games with no coach inferred 0
+19871988 (history, bisection): 21 teams, team-games with no coach inferred 0
+19881989 (history, bisection): 21 teams, team-games with no coach inferred 0
+19891990 (history, bisection): 21 teams, team-games with no coach inferred 0
+19901991 (history, bisection): 21 teams, team-games with no coach inferred 0
+19911992 (history, bisection): 22 teams, team-games with no coach inferred 0
+19921993 (history, bisection): 24 teams, team-games with no coach inferred 0
+19931994 (history, bisection): 26 teams, team-games with no coach inferred 0
+19941995 (history, bisection): 26 teams, team-games with no coach inferred 0
+19951996 (history, bisection): 26 teams, team-games with no coach inferred 0
+19961997 (history, bisection): 26 teams, team-games with no coach inferred 0
+19971998 (history, bisection): 26 teams, team-games with no coach inferred 0
+19981999 (history, bisection): 27 teams, team-games with no coach inferred 0
+19992000 (history, bisection): 28 teams, team-games with no coach inferred 0
+20002001 (history, bisection): 30 teams, team-games with no coach inferred 0
+20012002 (history, bisection): 30 teams, team-games with no coach inferred 0
+20022003 (history, bisection): 30 teams, team-games with no coach inferred 0
+20032004 (history, bisection): 30 teams, team-games with no coach inferred 0
+
+raw spellings that normalize to one name: {}
+all normalized coach names 2005-06 .. 2026-27 (139): adam foote, adam oates, al arbour, alain nasreddine, alain vigneault, anders sorensen, andre tourigny, andrew brunette, andy murray, barry melrose, barry trotz, bill peters, bob boughner, bob gainey, bob hartley, bob murray, brad larsen, brad shaw, brent sutter, bruce boudreau, bruce cassidy, bryan murray, claude julien, claude noel, cory clouston, craig berube, craig hartsburg, craig mactavish, craig ramsay, d j smith, dale hunter, dallas eakins, dan bylsma, dan muse, darryl sutter, dave cameron, dave hakstol, dave lewis, dave lowry, dave tippett, david quinn, davis payne, dean evason, denis savard, derek king, derek lalonde, dominique ducharme, don granato, don waddell, doug weight, drew bannister, ed olczyk, gary agnew, geoff ward, gerard gallant, glen gulutzan, glen hanlon, greg cronin, guy boucher, guy carbonneau, jack capuano, jacques lemaire, jacques martin, jared bednar, jay woodcroft, jeff blashill, jeremy colliton, jim hiller, jim montgomery, jim playfair, joe sacco, joel quenneville, john anderson, john hynes, john maclean, john paddock, john stevens, john torchetti, john tortorella, jon cooper, ken hitchcock, kevin dineen, kirk muller, kris knoblauch, lane lambert, larry robinson, lindy ruff, lou lamoriello, luke richardson, manny malhotra, marc crawford, marco sturm, martin st louis, michel therrien, mike babcock, mike johnston, mike keenan, mike kitchen, mike sullivan, mike yeo, pascal vincent, pat quinn, patrick roy, paul maclean, paul maurice, peter deboer, peter horachek, peter laviolette, phil housley, ralph krueger, randy carlyle, randy cunneyworth, rick bowness, rick tocchet, rod brind amour, ron rolston, ron wilson, ryan craig, ryan huska, ryan warsofsky, scott arniel, scott gordon, scott stevens/adam oates, sheldon keefe, spencer carbery, steve stirling, ted nolan, terry murray, todd mclellan, todd nelson, todd reirden, todd richards, tom renney, tom rowe, tony granato, travis green, trent yawney, wayne gretzky, willie desjardins
+
+candidate changes 99: fill-ins (regular coach returned) 1, mid-season changes 98
+
+20052006:
+  NJD after game 32/82 (2005-12-17): Larry Robinson (32 g) -> Lou Lamoriello
+  NYI after game 42/82 (2006-01-10): Steve Stirling (42 g) -> Brad Shaw
+  PIT after game 31/82 (2005-12-13): Ed Olczyk (31 g) -> Michel Therrien
+  MTL after game 41/82 (2006-01-11): Claude Julien (41 g) -> Bob Gainey
+  LAK after game 70/82 (2006-03-20): Andy Murray (70 g) -> John Torchetti
+
+20062007:
+  NJD after game 79/82 (2007-04-01): Claude Julien (79 g) -> Lou Lamoriello
+  PHI after game  8/82 (2006-10-20): Ken Hitchcock (8 g) -> John Stevens
+  CHI after game 21/82 (2006-11-24): Trent Yawney (21 g) -> Denis Savard
+  STL after game 28/82 (2006-12-09): Mike Kitchen (28 g) -> Andy Murray
+  CBJ after game 15/82 (2006-11-12): Gerard Gallant (15 g) -> Gary Agnew
+  CBJ after game 20/82 (2006-11-22): Gary Agnew (5 g) -> Ken Hitchcock
+
+20072008:
+  NYI after game 10/82 (2007-11-01): Al Arbour (1 g) -> Ted Nolan  FILL-IN inside ted nolan
+  OTT after game 64/82 (2008-02-26): John Paddock (64 g) -> Bryan Murray
+  ATL after game  6/82 (2007-10-16): Bob Hartley (6 g) -> Don Waddell
+  WSH after game 21/82 (2007-11-21): Glen Hanlon (21 g) -> Bruce Boudreau
+
+20082009:
+  NYR after game 61/82 (2009-02-22): Tom Renney (61 g) -> John Tortorella
+  PIT after game 57/82 (2009-02-14): Michel Therrien (57 g) -> Dan Bylsma
+  MTL after game 66/82 (2009-03-08): Guy Carbonneau (66 g) -> Bob Gainey
+  OTT after game 48/82 (2009-02-01): Craig Hartsburg (48 g) -> Cory Clouston
+  CAR after game 25/82 (2008-11-30): Peter Laviolette (25 g) -> Paul Maurice
+  TBL after game 16/82 (2008-11-13): Barry Melrose (16 g) -> Rick Tocchet
+  CHI after game  4/82 (2008-10-15): Denis Savard (4 g) -> Joel Quenneville
+
+20092010:
+  PHI after game 25/82 (2009-12-03): John Stevens (25 g) -> Peter Laviolette
+  STL after game 40/82 (2009-12-31): Andy Murray (40 g) -> Davis Payne
+  CBJ after game 58/82 (2010-02-02): Ken Hitchcock (58 g) -> Claude Noel
+
+20102011:
+  NJD after game 33/82 (2010-12-21): John MacLean (33 g) -> Jacques Lemaire
+  NYI after game 17/82 (2010-11-13): Scott Gordon (17 g) -> Jack Capuano
+
+20112012:
+  MTL after game 32/82 (2011-12-15): Jacques Martin (32 g) -> Randy Cunneyworth
+  TOR after game 64/82 (2012-02-29): Ron Wilson (64 g) -> Randy Carlyle
+  CAR after game 25/82 (2011-11-27): Paul Maurice (25 g) -> Kirk Muller
+  WSH after game 22/82 (2011-11-26): Bruce Boudreau (22 g) -> Dale Hunter
+  STL after game 13/82 (2011-11-05): Davis Payne (13 g) -> Ken Hitchcock
+  ANA after game 24/82 (2011-11-30): Randy Carlyle (24 g) -> Bruce Boudreau
+  LAK after game 29/82 (2011-12-10): Terry Murray (29 g) -> John Stevens
+  LAK after game 33/82 (2011-12-19): John Stevens (4 g) -> Darryl Sutter
+  CBJ after game 41/82 (2012-01-08): Scott Arniel (41 g) -> Todd Richards
+
+20122013:
+  BUF after game 17/48 (2013-02-19): Lindy Ruff (17 g) -> Ron Rolston
+  TBL after game 31/48 (2013-03-23): Guy Boucher (31 g) -> Jon Cooper
+
+20132014:
+  PHI after game  3/82 (2013-10-06): Peter Laviolette (3 g) -> Craig Berube
+  BUF after game 20/82 (2013-11-12): Ron Rolston (20 g) -> Ted Nolan
+  FLA after game 16/82 (2013-11-07): Kevin Dineen (16 g) -> Peter Horachek
+  WPG after game 47/82 (2014-01-11): Claude Noel (47 g) -> Paul Maurice
+
+20142015:
+  NJD after game 36/82 (2014-12-23): Peter DeBoer (36 g) -> Lou Lamoriello
+  NJD after game 77/82 (2015-03-31): Lou Lamoriello (6 g) -> Scott Stevens/Adam Oates
+  OTT after game 27/82 (2014-12-07): Paul MacLean (27 g) -> Dave Cameron
+  TOR after game 40/82 (2015-01-03): Randy Carlyle (40 g) -> Peter Horachek
+  EDM after game 31/82 (2014-12-14): Dallas Eakins (31 g) -> Craig MacTavish
+  EDM after game 36/82 (2014-12-27): Craig MacTavish (5 g) -> Todd Nelson
+
+20152016:
+  PIT after game 28/82 (2015-12-11): Mike Johnston (28 g) -> Mike Sullivan
+  CBJ after game  7/82 (2015-10-20): Todd Richards (7 g) -> John Tortorella
+  MIN after game 55/82 (2016-02-13): Mike Yeo (55 g) -> John Torchetti
+
+20162017:
+  NYI after game 42/82 (2017-01-16): Jack Capuano (42 g) -> Doug Weight
+  BOS after game 55/82 (2017-02-04): Claude Julien (55 g) -> Bruce Cassidy
+  MTL after game 58/82 (2017-02-12): Michel Therrien (58 g) -> Claude Julien
+  FLA after game 22/82 (2016-11-27): Gerard Gallant (22 g) -> Tom Rowe
+  STL after game 50/82 (2017-01-31): Ken Hitchcock (50 g) -> Mike Yeo
+
+20182019:
+  PHI after game 31/82 (2018-12-15): Dave Hakstol (31 g) -> Scott Gordon
+  OTT after game 64/82 (2019-02-28): Guy Boucher (64 g) -> Marc Crawford
+  CHI after game 15/82 (2018-11-03): Joel Quenneville (15 g) -> Jeremy Colliton
+  STL after game 19/82 (2018-11-19): Mike Yeo (19 g) -> Craig Berube
+  EDM after game 20/82 (2018-11-18): Todd McLellan (20 g) -> Ken Hitchcock
+  ANA after game 56/82 (2019-02-09): Randy Carlyle (56 g) -> Bob Murray
+  LAK after game 13/82 (2018-11-03): John Stevens (13 g) -> Willie Desjardins
+
+20192020:
+  NJD after game 26/69 (2019-12-02): John Hynes (26 g) -> Alain Nasreddine
+  TOR after game 23/70 (2019-11-19): Mike Babcock (23 g) -> Sheldon Keefe
+  NSH after game 41/69 (2020-01-05): Peter Laviolette (41 g) -> John Hynes
+  CGY after game 27/70 (2019-11-25): Bill Peters (27 g) -> Geoff Ward
+  DAL after game 31/69 (2019-12-07): Jim Montgomery (31 g) -> Rick Bowness
+  SJS after game 33/70 (2019-12-10): Peter DeBoer (33 g) -> Bob Boughner
+  MIN after game 57/69 (2020-02-13): Bruce Boudreau (57 g) -> Dean Evason
+  VGK after game 49/71 (2020-01-14): Gerard Gallant (49 g) -> Peter DeBoer
+
+20202021:
+  BUF after game 28/56 (2021-03-16): Ralph Krueger (28 g) -> Don Granato
+  MTL after game 18/56 (2021-02-23): Claude Julien (18 g) -> Dominique Ducharme
+  CGY after game 24/56 (2021-03-04): Geoff Ward (24 g) -> Ryan Huska
+  CGY after game 26/56 (2021-03-07): Ryan Huska (2 g) -> Darryl Sutter
+
+20212022:
+  PHI after game 22/82 (2021-12-05): Alain Vigneault (22 g) -> Mike Yeo
+  MTL after game 45/82 (2022-02-08): Dominique Ducharme (45 g) -> Martin St. Louis
+  FLA after game  7/82 (2021-10-27): Joel Quenneville (7 g) -> Andrew Brunette
+  CHI after game 12/82 (2021-11-05): Jeremy Colliton (12 g) -> Derek King
+  EDM after game 44/82 (2022-02-09): Dave Tippett (44 g) -> Jay Woodcroft
+  VAN after game 25/82 (2021-12-04): Travis Green (25 g) -> Bruce Boudreau
+  WPG after game 28/82 (2021-12-14): Paul Maurice (28 g) -> Dave Lowry
+
+20222023:
+  VAN after game 46/82 (2023-01-21): Bruce Boudreau (46 g) -> Rick Tocchet
+
+20232024:
+  NJD after game 61/82 (2024-03-03): Lindy Ruff (61 g) -> Travis Green
+  NYI after game 45/82 (2024-01-19): Lane Lambert (45 g) -> Patrick Roy
+  OTT after game 26/82 (2023-12-17): D.J. Smith (26 g) -> Jacques Martin
+  STL after game 28/82 (2023-12-12): Craig Berube (28 g) -> Drew Bannister
+  EDM after game 13/82 (2023-11-11): Jay Woodcroft (13 g) -> Kris Knoblauch
+  LAK after game 48/82 (2024-01-31): Todd McLellan (48 g) -> Jim Hiller
+  MIN after game 19/82 (2023-11-26): Dean Evason (19 g) -> John Hynes
+
+20242025:
+  PHI after game 73/82 (2025-03-25): John Tortorella (73 g) -> Brad Shaw
+  BOS after game 20/82 (2024-11-18): Jim Montgomery (20 g) -> Joe Sacco
+  CHI after game 26/82 (2024-12-04): Luke Richardson (26 g) -> Anders Sorensen
+  DET after game 34/82 (2024-12-23): Derek Lalonde (34 g) -> Todd McLellan
+  STL after game 22/82 (2024-11-23): Drew Bannister (22 g) -> Jim Montgomery
+
+20252026:
+  NYI after game 78/82 (2026-04-04): Patrick Roy (78 g) -> Peter DeBoer
+  LAK after game 59/82 (2026-02-28): Jim Hiller (59 g) -> D.J. Smith
+  CBJ after game 45/82 (2026-01-11): Dean Evason (45 g) -> Rick Bowness
+  VGK after game 74/82 (2026-03-28): Bruce Cassidy (74 g) -> John Tortorella

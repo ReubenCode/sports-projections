@@ -1,0 +1,360 @@
+===== synthetic world "null" seed 7 (bounce +0.00 log-odds) =====
+true points-% gain of the changing teams over their next 20 games: +0.00
+PREREG sha256 none (synthetic run)
+mid-season changes (fill-ins removed): 119, seasons 20052006 .. 20242025
+
+=== PRIMARY: N=20, K=5, match on pre-window points % + season-to-date points %, +-5 games, controls = same coach through the change point (later changes allowed)
+events in the test: 119; excluded: {}
+control pool: 23821 team positions from 600 team-seasons
+points %                   n=119  beyond control  -0.58 [ -2.83,  +1.70]
+    changes: before 35.53 -> after 49.01 (change +13.49) | matched controls: before 35.58 -> after 49.65 (change +14.07)
+    match quality: changes pre-window pts% 35.5, season pts% 42.2 | controls 35.6, 42.2 | mean z-distance 0.06 | controls that changed coach inside their after window 33.6%
+goal diff / game           n=119  beyond control  +0.01 [ -0.11,  +0.13]
+    changes: before -0.80 -> after -0.33 (change +0.48) | matched controls: before -0.76 -> after -0.30 (change +0.46)
+    match quality: changes pre-window pts% 35.5, season pts% 42.2 | controls 35.6, 42.2 | mean z-distance 0.06 | controls that changed coach inside their after window 33.6%
+5v5 shot-attempt share %   n= 86  beyond control  +0.12 [ -0.31,  +0.54]
+    changes: before 48.02 -> after 48.21 (change +0.19) | matched controls: before 48.11 -> after 48.18 (change +0.07)
+    match quality: changes pre-window pts% 35.5, season pts% 42.3 | controls 35.6, 42.3 | mean z-distance 0.08 | controls that changed coach inside their after window 37.0%
+
+PASS RULE (points %, 95% CI lower bound > 0): FAIL
+  points %: minimum detectable effect (2.8 x bootstrap SE) = 3.24
+  goal diff / game: minimum detectable effect (2.8 x bootstrap SE) = 0.17
+  5v5 shot-attempt share %: minimum detectable effect (2.8 x bootstrap SE) = 0.60
+
+=== SENSITIVITIES (none replaces the primary)
+-- K=10
+   points %                   n=119  beyond control  -0.65 [ -2.98,  +1.68]
+   goal diff / game           n=119  beyond control  +0.02 [ -0.09,  +0.14]
+   5v5 shot-attempt share %   n= 86  beyond control  +0.15 [ -0.24,  +0.54]
+-- M2: also match on the pre-window value of the outcome
+   points %                   n=119  beyond control  -0.58 [ -2.83,  +1.70]
+   goal diff / game           n=119  beyond control  +0.01 [ -0.11,  +0.12]
+   5v5 shot-attempt share %   n= 86  beyond control  -0.10 [ -0.47,  +0.26]
+-- same-season controls only
+   points %                   n=119  beyond control  -1.25 [ -3.72,  +1.26]
+   goal diff / game           n=119  beyond control  +0.02 [ -0.10,  +0.15]
+   5v5 shot-attempt share %   n= 86  beyond control  +0.10 [ -0.28,  +0.48]
+-- strict controls (same coach through the whole after window)
+   points %                   n=119  beyond control  -3.23 [ -5.54,  -0.94]
+   goal diff / game           n=119  beyond control  -0.03 [ -0.14,  +0.09]
+   5v5 shot-attempt share %   n= 86  beyond control  +0.14 [ -0.28,  +0.55]
+-- regression baseline (OLS over the primary pool: delta ~ pre outcome + pre pts% + season pts% + game number)
+   points %                   n=119  beyond control  -0.43 [ -2.62,  +1.78]
+   goal diff / game           n=119  beyond control  +0.02 [ -0.10,  +0.13]
+   5v5 shot-attempt share %   n= 86  beyond control  +0.04 [ -0.29,  +0.38]
+-- without 2026-27 (season in progress)
+   points %                   n=119  beyond control  -0.58 [ -2.83,  +1.70]
+   goal diff / game           n=119  beyond control  +0.01 [ -0.11,  +0.13]
+   5v5 shot-attempt share %   n= 86  beyond control  +0.12 [ -0.31,  +0.54]
+   [N=10: 119 events; excluded {}]
+-- N=10
+   points %                   n=119  beyond control  +0.71 [ -2.48,  +3.89]
+   goal diff / game           n=119  beyond control  +0.12 [ -0.04,  +0.28]
+   5v5 shot-attempt share %   n= 86  beyond control  +0.15 [ -0.38,  +0.69]
+   [N=30: 68 events; excluded {'fewer than 30 games after (in season / played so far)': 20, 'fewer than 30 games before': 31}]
+-- N=30
+   points %                   n= 68  beyond control  -3.26 [ -6.01,  -0.41]
+   goal diff / game           n= 68  beyond control  -0.01 [ -0.14,  +0.11]
+   5v5 shot-attempt share %   n= 53  beyond control  +0.16 [ -0.25,  +0.57]
+
+=== PERSISTENCE (descriptive): beyond-control change in after-window games 1-10 and 11-20 (pre window = 20 games)
+-- after games 1-10
+   points %                   n=119  beyond control  -0.37 [ -3.53,  +2.75]
+   goal diff / game           n=119  beyond control  +0.00 [ -0.15,  +0.15]
+   5v5 shot-attempt share %   n= 86  beyond control  +0.16 [ -0.31,  +0.65]
+-- after games 11-20
+   points %                   n=119  beyond control  -0.79 [ -3.94,  +2.33]
+   goal diff / game           n=119  beyond control  +0.03 [ -0.12,  +0.17]
+   5v5 shot-attempt share %   n= 86  beyond control  +0.09 [ -0.43,  +0.57]
+
+=== PLACEBO (validity check): fake "changes" at no-change pool positions with a similar slump, same method
+   points %                   placebo mean -0.28, 95% of placebo sets in [-2.88, +2.19]; share of placebo sets >= the real estimate: 0.610
+   goal diff / game           placebo mean -0.01, 95% of placebo sets in [-0.12, +0.09]; share of placebo sets >= the real estimate: 0.335
+   5v5 shot-attempt share %   placebo mean +0.06, 95% of placebo sets in [-0.31, +0.44]; share of placebo sets >= the real estimate: 0.350
+
+=== DESCRIPTIVE: all mid-season changes
+changes per season: 2005-06 9, 2006-07 7, 2007-08 6, 2008-09 4, 2009-10 7, 2010-11 6, 2011-12 6, 2012-13 4, 2013-14 3, 2014-15 8, 2015-16 4, 2016-17 10, 2017-18 6, 2018-19 1, 2019-20 9, 2020-21 8, 2021-22 7, 2022-23 5, 2023-24 4, 2024-25 5
+outgoing coach's last game number: median 39, quartiles 28-48; buckets {'games 1-20': 4, 'games 21-41': 65, 'games 42-61': 46, 'games 62-82': 4}
+by month of the last game: {'10': 119}
+record at the change: season points % median 42.9 (IQR 36.4-47.8); last-10 points % median 35.0; season goal diff / game median -0.51; league rank by points % median 27; in the bottom 5: 74 of 119; in the top half: 3; at .500 or better: 22
+new coach kept into next season (proxy for permanent vs interim): {'not kept': 114, 'unknown (team abbreviation changed)': 5}
+new coach first-time vs experienced NHL head coach (games since 1985-86): {'first-time': 119}
+
+subgroups of the primary test (descriptive only, small n; bootstrap 95% CI by change, B=2000):
+  kept into next season        points % n=0 (too few) | goal diff / game n=0 (too few) | 5v5 shot-attempt share % n=0 (too few)
+  not kept / replaced again    points % n=114 -0.28 [-2.65, +1.99] | goal diff / game n=114 +0.02 [-0.11, +0.14] | 5v5 shot-attempt share % n=81 +0.08 [-0.35, +0.52]
+  experienced new coach        points % n=0 (too few) | goal diff / game n=0 (too few) | 5v5 shot-attempt share % n=0 (too few)
+  first-time new coach         points % n=119 -0.58 [-2.89, +1.77] | goal diff / game n=119 +0.01 [-0.11, +0.13] | 5v5 shot-attempt share % n=86 +0.12 [-0.30, +0.54]
+  change in games 20-41        points % n=69 -0.25 [-3.40, +2.66] | goal diff / game n=69 +0.03 [-0.14, +0.19] | 5v5 shot-attempt share % n=51 +0.08 [-0.48, +0.65]
+  change in games 42-62        points % n=50 -1.03 [-4.49, +2.30] | goal diff / game n=50 -0.01 [-0.18, +0.16] | 5v5 shot-attempt share % n=35 +0.18 [-0.48, +0.81]
+
+===== synthetic world "null" seed 8 (bounce +0.00 log-odds) =====
+true points-% gain of the changing teams over their next 20 games: +0.00
+PREREG sha256 none (synthetic run)
+mid-season changes (fill-ins removed): 148, seasons 20052006 .. 20242025
+
+=== PRIMARY: N=20, K=5, match on pre-window points % + season-to-date points %, +-5 games, controls = same coach through the change point (later changes allowed)
+events in the test: 148; excluded: {}
+control pool: 23355 team positions from 600 team-seasons
+points %                   n=148  beyond control  +1.39 [ -0.73,  +3.59]
+    changes: before 35.93 -> after 50.76 (change +14.83) | matched controls: before 36.10 -> after 49.54 (change +13.44)
+    match quality: changes pre-window pts% 35.9, season pts% 42.1 | controls 36.1, 42.1 | mean z-distance 0.07 | controls that changed coach inside their after window 42.6%
+goal diff / game           n=148  beyond control  -0.03 [ -0.13,  +0.08]
+    changes: before -0.69 -> after -0.29 (change +0.41) | matched controls: before -0.76 -> after -0.32 (change +0.44)
+    match quality: changes pre-window pts% 35.9, season pts% 42.1 | controls 36.1, 42.1 | mean z-distance 0.07 | controls that changed coach inside their after window 42.6%
+5v5 shot-attempt share %   n=107  beyond control  +0.06 [ -0.34,  +0.46]
+    changes: before 48.29 -> after 48.66 (change +0.36) | matched controls: before 48.30 -> after 48.60 (change +0.31)
+    match quality: changes pre-window pts% 36.0, season pts% 42.8 | controls 36.2, 42.8 | mean z-distance 0.08 | controls that changed coach inside their after window 39.3%
+
+PASS RULE (points %, 95% CI lower bound > 0): FAIL
+  points %: minimum detectable effect (2.8 x bootstrap SE) = 3.07
+  goal diff / game: minimum detectable effect (2.8 x bootstrap SE) = 0.15
+  5v5 shot-attempt share %: minimum detectable effect (2.8 x bootstrap SE) = 0.57
+
+=== SENSITIVITIES (none replaces the primary)
+-- K=10
+   points %                   n=148  beyond control  +1.83 [ -0.29,  +4.00]
+   goal diff / game           n=148  beyond control  +0.00 [ -0.11,  +0.11]
+   5v5 shot-attempt share %   n=107  beyond control  +0.12 [ -0.26,  +0.52]
+-- M2: also match on the pre-window value of the outcome
+   points %                   n=148  beyond control  +1.39 [ -0.73,  +3.59]
+   goal diff / game           n=148  beyond control  +0.02 [ -0.09,  +0.12]
+   5v5 shot-attempt share %   n=107  beyond control  +0.04 [ -0.30,  +0.39]
+-- same-season controls only
+   points %                   n=148  beyond control  +1.93 [ -0.33,  +4.25]
+   goal diff / game           n=148  beyond control  +0.03 [ -0.08,  +0.14]
+   5v5 shot-attempt share %   n=107  beyond control  +0.18 [ -0.20,  +0.56]
+-- strict controls (same coach through the whole after window)
+   points %                   n=148  beyond control  -0.40 [ -2.54,  +1.78]
+   goal diff / game           n=148  beyond control  -0.12 [ -0.23,  -0.01]
+   5v5 shot-attempt share %   n=107  beyond control  +0.10 [ -0.28,  +0.49]
+-- regression baseline (OLS over the primary pool: delta ~ pre outcome + pre pts% + season pts% + game number)
+   points %                   n=148  beyond control  +2.15 [ +0.18,  +4.16]
+   goal diff / game           n=148  beyond control  +0.04 [ -0.05,  +0.13]
+   5v5 shot-attempt share %   n=107  beyond control  +0.39 [ +0.08,  +0.71]
+-- without 2026-27 (season in progress)
+   points %                   n=148  beyond control  +1.39 [ -0.73,  +3.59]
+   goal diff / game           n=148  beyond control  -0.03 [ -0.13,  +0.08]
+   5v5 shot-attempt share %   n=107  beyond control  +0.06 [ -0.34,  +0.46]
+   [N=10: 148 events; excluded {}]
+-- N=10
+   points %                   n=148  beyond control  +1.39 [ -1.37,  +4.22]
+   goal diff / game           n=148  beyond control  -0.09 [ -0.22,  +0.04]
+   5v5 shot-attempt share %   n=107  beyond control  +0.52 [ +0.05,  +1.01]
+   [N=30: 76 events; excluded {'fewer than 30 games before': 46, 'fewer than 30 games after (in season / played so far)': 26}]
+-- N=30
+   points %                   n= 76  beyond control  +1.16 [ -1.40,  +3.75]
+   goal diff / game           n= 76  beyond control  +0.02 [ -0.11,  +0.13]
+   5v5 shot-attempt share %   n= 52  beyond control  +0.13 [ -0.26,  +0.55]
+
+=== PERSISTENCE (descriptive): beyond-control change in after-window games 1-10 and 11-20 (pre window = 20 games)
+-- after games 1-10
+   points %                   n=148  beyond control  +1.79 [ -0.90,  +4.55]
+   goal diff / game           n=148  beyond control  -0.05 [ -0.17,  +0.07]
+   5v5 shot-attempt share %   n=107  beyond control  +0.16 [ -0.28,  +0.59]
+-- after games 11-20
+   points %                   n=148  beyond control  +0.99 [ -1.93,  +3.98]
+   goal diff / game           n=148  beyond control  -0.01 [ -0.14,  +0.13]
+   5v5 shot-attempt share %   n=107  beyond control  -0.05 [ -0.56,  +0.45]
+
+=== PLACEBO (validity check): fake "changes" at no-change pool positions with a similar slump, same method
+   points %                   placebo mean +0.06, 95% of placebo sets in [-1.88, +1.89]; share of placebo sets >= the real estimate: 0.105
+   goal diff / game           placebo mean -0.00, 95% of placebo sets in [-0.10, +0.09]; share of placebo sets >= the real estimate: 0.690
+   5v5 shot-attempt share %   placebo mean -0.00, 95% of placebo sets in [-0.40, +0.32]; share of placebo sets >= the real estimate: 0.405
+
+=== DESCRIPTIVE: all mid-season changes
+changes per season: 2005-06 9, 2006-07 9, 2007-08 10, 2008-09 6, 2009-10 7, 2010-11 6, 2011-12 9, 2012-13 12, 2013-14 5, 2014-15 6, 2015-16 3, 2016-17 7, 2017-18 7, 2018-19 6, 2019-20 6, 2020-21 9, 2021-22 7, 2022-23 9, 2023-24 8, 2024-25 7
+outgoing coach's last game number: median 38, quartiles 27-50; buckets {'games 1-20': 6, 'games 21-41': 83, 'games 42-61': 55, 'games 62-82': 4}
+by month of the last game: {'10': 148}
+record at the change: season points % median 40.9 (IQR 37.5-46.5); last-10 points % median 35.0; season goal diff / game median -0.52; league rank by points % median 27; in the bottom 5: 95 of 148; in the top half: 5; at .500 or better: 19
+new coach kept into next season (proxy for permanent vs interim): {'not kept': 141, 'unknown (team abbreviation changed)': 7}
+new coach first-time vs experienced NHL head coach (games since 1985-86): {'first-time': 148}
+
+subgroups of the primary test (descriptive only, small n; bootstrap 95% CI by change, B=2000):
+  kept into next season        points % n=0 (too few) | goal diff / game n=0 (too few) | 5v5 shot-attempt share % n=0 (too few)
+  not kept / replaced again    points % n=141 +1.62 [-0.63, +3.84] | goal diff / game n=141 -0.03 [-0.14, +0.08] | 5v5 shot-attempt share % n=100 +0.10 [-0.33, +0.53]
+  experienced new coach        points % n=0 (too few) | goal diff / game n=0 (too few) | 5v5 shot-attempt share % n=0 (too few)
+  first-time new coach         points % n=148 +1.39 [-0.70, +3.74] | goal diff / game n=148 -0.03 [-0.14, +0.08] | 5v5 shot-attempt share % n=107 +0.06 [-0.34, +0.45]
+  change in games 20-41        points % n=89 +1.98 [-0.72, +4.92] | goal diff / game n=89 -0.00 [-0.15, +0.14] | 5v5 shot-attempt share % n=66 -0.02 [-0.48, +0.41]
+  change in games 42-62        points % n=59 +0.51 [-3.06, +4.03] | goal diff / game n=59 -0.06 [-0.23, +0.09] | 5v5 shot-attempt share % n=41 +0.18 [-0.57, +0.91]
+
+===== synthetic world "null" seed 9 (bounce +0.00 log-odds) =====
+true points-% gain of the changing teams over their next 20 games: +0.00
+PREREG sha256 none (synthetic run)
+mid-season changes (fill-ins removed): 119, seasons 20052006 .. 20242025
+
+=== PRIMARY: N=20, K=5, match on pre-window points % + season-to-date points %, +-5 games, controls = same coach through the change point (later changes allowed)
+events in the test: 119; excluded: {}
+control pool: 23887 team positions from 600 team-seasons
+points %                   n=119  beyond control  -0.08 [ -2.42,  +2.17]
+    changes: before 35.88 -> after 49.98 (change +14.10) | matched controls: before 36.04 -> after 50.22 (change +14.18)
+    match quality: changes pre-window pts% 35.9, season pts% 42.7 | controls 36.0, 42.7 | mean z-distance 0.07 | controls that changed coach inside their after window 27.2%
+goal diff / game           n=119  beyond control  -0.03 [ -0.15,  +0.08]
+    changes: before -0.72 -> after -0.30 (change +0.42) | matched controls: before -0.71 -> after -0.26 (change +0.45)
+    match quality: changes pre-window pts% 35.9, season pts% 42.7 | controls 36.0, 42.7 | mean z-distance 0.07 | controls that changed coach inside their after window 27.2%
+5v5 shot-attempt share %   n= 92  beyond control  +0.28 [ -0.13,  +0.69]
+    changes: before 48.17 -> after 48.44 (change +0.26) | matched controls: before 48.29 -> after 48.28 (change -0.01)
+    match quality: changes pre-window pts% 36.0, season pts% 42.4 | controls 36.2, 42.5 | mean z-distance 0.08 | controls that changed coach inside their after window 29.6%
+
+PASS RULE (points %, 95% CI lower bound > 0): FAIL
+  points %: minimum detectable effect (2.8 x bootstrap SE) = 3.29
+  goal diff / game: minimum detectable effect (2.8 x bootstrap SE) = 0.16
+  5v5 shot-attempt share %: minimum detectable effect (2.8 x bootstrap SE) = 0.58
+
+=== SENSITIVITIES (none replaces the primary)
+-- K=10
+   points %                   n=119  beyond control  -0.71 [ -2.88,  +1.41]
+   goal diff / game           n=119  beyond control  -0.04 [ -0.15,  +0.06]
+   5v5 shot-attempt share %   n= 92  beyond control  +0.20 [ -0.18,  +0.59]
+-- M2: also match on the pre-window value of the outcome
+   points %                   n=119  beyond control  -0.08 [ -2.42,  +2.17]
+   goal diff / game           n=119  beyond control  -0.04 [ -0.14,  +0.06]
+   5v5 shot-attempt share %   n= 92  beyond control  +0.10 [ -0.25,  +0.47]
+-- same-season controls only
+   points %                   n=119  beyond control  +0.22 [ -2.11,  +2.57]
+   goal diff / game           n=119  beyond control  -0.03 [ -0.14,  +0.08]
+   5v5 shot-attempt share %   n= 92  beyond control  +0.27 [ -0.10,  +0.65]
+-- strict controls (same coach through the whole after window)
+   points %                   n=119  beyond control  -3.00 [ -5.28,  -0.74]
+   goal diff / game           n=119  beyond control  -0.13 [ -0.24,  -0.02]
+   5v5 shot-attempt share %   n= 92  beyond control  +0.27 [ -0.13,  +0.67]
+-- regression baseline (OLS over the primary pool: delta ~ pre outcome + pre pts% + season pts% + game number)
+   points %                   n=119  beyond control  -0.22 [ -2.30,  +1.79]
+   goal diff / game           n=119  beyond control  -0.03 [ -0.12,  +0.07]
+   5v5 shot-attempt share %   n= 92  beyond control  +0.19 [ -0.14,  +0.52]
+-- without 2026-27 (season in progress)
+   points %                   n=119  beyond control  -0.08 [ -2.42,  +2.17]
+   goal diff / game           n=119  beyond control  -0.03 [ -0.15,  +0.08]
+   5v5 shot-attempt share %   n= 92  beyond control  +0.28 [ -0.13,  +0.69]
+   [N=10: 119 events; excluded {}]
+-- N=10
+   points %                   n=119  beyond control  -0.87 [ -3.93,  +2.14]
+   goal diff / game           n=119  beyond control  -0.07 [ -0.21,  +0.07]
+   5v5 shot-attempt share %   n= 92  beyond control  +0.17 [ -0.33,  +0.65]
+   [N=30: 55 events; excluded {'fewer than 30 games before': 40, 'fewer than 30 games after (in season / played so far)': 24}]
+-- N=30
+   points %                   n= 55  beyond control  +1.30 [ -1.84,  +4.35]
+   goal diff / game           n= 55  beyond control  +0.08 [ -0.07,  +0.23]
+   5v5 shot-attempt share %   n= 43  beyond control  +0.13 [ -0.43,  +0.70]
+
+=== PERSISTENCE (descriptive): beyond-control change in after-window games 1-10 and 11-20 (pre window = 20 games)
+-- after games 1-10
+   points %                   n=119  beyond control  -0.57 [ -3.74,  +2.51]
+   goal diff / game           n=119  beyond control  -0.03 [ -0.18,  +0.11]
+   5v5 shot-attempt share %   n= 92  beyond control  +0.02 [ -0.44,  +0.47]
+-- after games 11-20
+   points %                   n=119  beyond control  +0.40 [ -2.71,  +3.49]
+   goal diff / game           n=119  beyond control  -0.03 [ -0.18,  +0.12]
+   5v5 shot-attempt share %   n= 92  beyond control  +0.54 [ +0.04,  +1.06]
+
+=== PLACEBO (validity check): fake "changes" at no-change pool positions with a similar slump, same method
+   points %                   placebo mean -0.38, 95% of placebo sets in [-2.96, +1.88]; share of placebo sets >= the real estimate: 0.415
+   goal diff / game           placebo mean -0.01, 95% of placebo sets in [-0.11, +0.09]; share of placebo sets >= the real estimate: 0.640
+   5v5 shot-attempt share %   placebo mean -0.03, 95% of placebo sets in [-0.46, +0.35]; share of placebo sets >= the real estimate: 0.055
+
+=== DESCRIPTIVE: all mid-season changes
+changes per season: 2005-06 7, 2006-07 5, 2007-08 5, 2008-09 4, 2009-10 6, 2010-11 2, 2011-12 9, 2012-13 6, 2013-14 4, 2014-15 8, 2015-16 8, 2016-17 3, 2017-18 5, 2018-19 5, 2019-20 5, 2020-21 9, 2021-22 8, 2022-23 8, 2023-24 3, 2024-25 9
+outgoing coach's last game number: median 39, quartiles 26-51; buckets {'games 1-20': 3, 'games 21-41': 65, 'games 42-61': 48, 'games 62-82': 3}
+by month of the last game: {'10': 119}
+record at the change: season points % median 42.3 (IQR 38.3-47.2); last-10 points % median 35.0; season goal diff / game median -0.45; league rank by points % median 27; in the bottom 5: 78 of 119; in the top half: 2; at .500 or better: 19
+new coach kept into next season (proxy for permanent vs interim): {'not kept': 110, 'unknown (team abbreviation changed)': 9}
+new coach first-time vs experienced NHL head coach (games since 1985-86): {'first-time': 119}
+
+subgroups of the primary test (descriptive only, small n; bootstrap 95% CI by change, B=2000):
+  kept into next season        points % n=0 (too few) | goal diff / game n=0 (too few) | 5v5 shot-attempt share % n=0 (too few)
+  not kept / replaced again    points % n=110 +0.49 [-1.85, +2.89] | goal diff / game n=110 -0.03 [-0.14, +0.07] | 5v5 shot-attempt share % n=83 +0.41 [+0.03, +0.82]
+  experienced new coach        points % n=0 (too few) | goal diff / game n=0 (too few) | 5v5 shot-attempt share % n=0 (too few)
+  first-time new coach         points % n=119 -0.08 [-2.51, +2.20] | goal diff / game n=119 -0.03 [-0.15, +0.08] | 5v5 shot-attempt share % n=92 +0.28 [-0.13, +0.70]
+  change in games 20-41        points % n=68 -2.96 [-5.88, -0.04] | goal diff / game n=68 -0.04 [-0.19, +0.11] | 5v5 shot-attempt share % n=54 +0.48 [-0.06, +1.00]
+  change in games 42-62        points % n=51 +3.75 [+0.19, +7.42] | goal diff / game n=51 -0.02 [-0.19, +0.15] | 5v5 shot-attempt share % n=38 -0.01 [-0.65, +0.62]
+
+===== synthetic world "real" seed 7 (bounce +0.35 log-odds) =====
+true points-% gain of the changing teams over their next 20 games: +7.43
+PREREG sha256 none (synthetic run)
+mid-season changes (fill-ins removed): 127, seasons 20052006 .. 20242025
+
+=== PRIMARY: N=20, K=5, match on pre-window points % + season-to-date points %, +-5 games, controls = same coach through the change point (later changes allowed)
+events in the test: 127; excluded: {}
+control pool: 23626 team positions from 600 team-seasons
+points %                   n=127  beyond control  +4.48 [ +2.47,  +6.50]
+    changes: before 35.26 -> after 55.79 (change +20.53) | matched controls: before 35.33 -> after 51.38 (change +16.05)
+    match quality: changes pre-window pts% 35.3, season pts% 41.9 | controls 35.3, 42.0 | mean z-distance 0.08 | controls that changed coach inside their after window 40.0%
+goal diff / game           n=127  beyond control  +0.36 [ +0.25,  +0.47]
+    changes: before -0.84 -> after 0.09 (change +0.93) | matched controls: before -0.77 -> after -0.21 (change +0.56)
+    match quality: changes pre-window pts% 35.3, season pts% 41.9 | controls 35.3, 42.0 | mean z-distance 0.08 | controls that changed coach inside their after window 40.0%
+5v5 shot-attempt share %   n= 96  beyond control  +1.46 [ +1.11,  +1.82]
+    changes: before 47.93 -> after 50.06 (change +2.13) | matched controls: before 48.14 -> after 48.81 (change +0.67)
+    match quality: changes pre-window pts% 35.4, season pts% 42.2 | controls 35.5, 42.3 | mean z-distance 0.10 | controls that changed coach inside their after window 34.0%
+
+PASS RULE (points %, 95% CI lower bound > 0): PASS
+  points %: minimum detectable effect (2.8 x bootstrap SE) = 2.89
+  goal diff / game: minimum detectable effect (2.8 x bootstrap SE) = 0.15
+  5v5 shot-attempt share %: minimum detectable effect (2.8 x bootstrap SE) = 0.50
+
+=== SENSITIVITIES (none replaces the primary)
+-- K=10
+   points %                   n=127  beyond control  +4.48 [ +2.54,  +6.41]
+   goal diff / game           n=127  beyond control  +0.37 [ +0.27,  +0.47]
+   5v5 shot-attempt share %   n= 96  beyond control  +1.45 [ +1.09,  +1.82]
+-- M2: also match on the pre-window value of the outcome
+   points %                   n=127  beyond control  +4.48 [ +2.47,  +6.50]
+   goal diff / game           n=127  beyond control  +0.35 [ +0.25,  +0.45]
+   5v5 shot-attempt share %   n= 96  beyond control  +1.38 [ +1.03,  +1.72]
+-- same-season controls only
+   points %                   n=127  beyond control  +6.19 [ +3.83,  +8.52]
+   goal diff / game           n=127  beyond control  +0.44 [ +0.33,  +0.55]
+   5v5 shot-attempt share %   n= 96  beyond control  +1.68 [ +1.30,  +2.07]
+-- strict controls (same coach through the whole after window)
+   points %                   n=127  beyond control  +4.33 [ +2.24,  +6.42]
+   goal diff / game           n=127  beyond control  +0.45 [ +0.35,  +0.56]
+   5v5 shot-attempt share %   n= 96  beyond control  +1.89 [ +1.52,  +2.26]
+-- regression baseline (OLS over the primary pool: delta ~ pre outcome + pre pts% + season pts% + game number)
+   points %                   n=127  beyond control  +5.80 [ +3.98,  +7.62]
+   goal diff / game           n=127  beyond control  +0.41 [ +0.32,  +0.49]
+   5v5 shot-attempt share %   n= 96  beyond control  +1.67 [ +1.37,  +1.99]
+-- without 2026-27 (season in progress)
+   points %                   n=127  beyond control  +4.48 [ +2.47,  +6.50]
+   goal diff / game           n=127  beyond control  +0.36 [ +0.25,  +0.47]
+   5v5 shot-attempt share %   n= 96  beyond control  +1.46 [ +1.11,  +1.82]
+   [N=10: 127 events; excluded {}]
+-- N=10
+   points %                   n=127  beyond control  +5.23 [ +2.59,  +7.89]
+   goal diff / game           n=127  beyond control  +0.48 [ +0.34,  +0.62]
+   5v5 shot-attempt share %   n= 96  beyond control  +1.76 [ +1.30,  +2.24]
+   [N=30: 74 events; excluded {'fewer than 30 games after (in season / played so far)': 14, 'fewer than 30 games before': 39}]
+-- N=30
+   points %                   n= 74  beyond control  +5.86 [ +3.43,  +8.31]
+   goal diff / game           n= 74  beyond control  +0.32 [ +0.20,  +0.45]
+   5v5 shot-attempt share %   n= 59  beyond control  +1.35 [ +0.92,  +1.76]
+
+=== PERSISTENCE (descriptive): beyond-control change in after-window games 1-10 and 11-20 (pre window = 20 games)
+-- after games 1-10
+   points %                   n=127  beyond control  +5.50 [ +2.83,  +8.16]
+   goal diff / game           n=127  beyond control  +0.46 [ +0.33,  +0.59]
+   5v5 shot-attempt share %   n= 96  beyond control  +1.78 [ +1.38,  +2.19]
+-- after games 11-20
+   points %                   n=127  beyond control  +3.46 [ +0.25,  +6.74]
+   goal diff / game           n=127  beyond control  +0.27 [ +0.13,  +0.41]
+   5v5 shot-attempt share %   n= 96  beyond control  +1.14 [ +0.67,  +1.61]
+
+=== PLACEBO (validity check): fake "changes" at no-change pool positions with a similar slump, same method
+   points %                   placebo mean -0.47, 95% of placebo sets in [-2.96, +1.45]; share of placebo sets >= the real estimate: 0.000
+   goal diff / game           placebo mean -0.00, 95% of placebo sets in [-0.11, +0.10]; share of placebo sets >= the real estimate: 0.000
+   5v5 shot-attempt share %   placebo mean +0.07, 95% of placebo sets in [-0.30, +0.42]; share of placebo sets >= the real estimate: 0.000
+
+=== DESCRIPTIVE: all mid-season changes
+changes per season: 2005-06 6, 2006-07 7, 2007-08 6, 2008-09 8, 2009-10 4, 2010-11 5, 2011-12 9, 2012-13 3, 2013-14 6, 2014-15 8, 2015-16 9, 2016-17 5, 2017-18 3, 2018-19 4, 2019-20 9, 2020-21 5, 2021-22 7, 2022-23 5, 2023-24 11, 2024-25 7
+outgoing coach's last game number: median 37, quartiles 26-48; buckets {'games 1-20': 4, 'games 21-41': 71, 'games 42-61': 52, 'games 62-82': 0}
+by month of the last game: {'10': 127}
+record at the change: season points % median 42.6 (IQR 37.5-46.8); last-10 points % median 35.0; season goal diff / game median -0.57; league rank by points % median 27; in the bottom 5: 85 of 127; in the top half: 1; at .500 or better: 19
+new coach kept into next season (proxy for permanent vs interim): {'not kept': 120, 'unknown (team abbreviation changed)': 7}
+new coach first-time vs experienced NHL head coach (games since 1985-86): {'first-time': 127}
+
+subgroups of the primary test (descriptive only, small n; bootstrap 95% CI by change, B=2000):
+  kept into next season        points % n=0 (too few) | goal diff / game n=0 (too few) | 5v5 shot-attempt share % n=0 (too few)
+  not kept / replaced again    points % n=120 +4.25 [+2.12, +6.32] | goal diff / game n=120 +0.35 [+0.24, +0.46] | 5v5 shot-attempt share % n=89 +1.44 [+1.07, +1.81]
+  experienced new coach        points % n=0 (too few) | goal diff / game n=0 (too few) | 5v5 shot-attempt share % n=0 (too few)
+  first-time new coach         points % n=127 +4.48 [+2.45, +6.46] | goal diff / game n=127 +0.36 [+0.26, +0.47] | 5v5 shot-attempt share % n=96 +1.46 [+1.11, +1.82]
+  change in games 20-41        points % n=75 +2.22 [-0.22, +4.69] | goal diff / game n=75 +0.28 [+0.15, +0.42] | 5v5 shot-attempt share % n=51 +1.53 [+1.01, +1.99]
+  change in games 42-62        points % n=52 +7.75 [+4.54, +11.06] | goal diff / game n=52 +0.48 [+0.32, +0.64] | 5v5 shot-attempt share % n=45 +1.39 [+0.87, +1.91]
+
