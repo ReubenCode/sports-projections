@@ -1,0 +1,63 @@
+
+EU pooled elo: tuning mean log loss, study's grid (top 5) | n=16434
+   (10, 50, 0.2) 0.99291
+   (10, 75, 0.2) 0.99300
+   (10, 100, 0.2) 0.99312
+   (20, 50, 0.0) 0.99361
+   (20, 75, 0.0) 0.99364
+   within 0.0005 of grid best: [(10, 50, 0.2), (10, 75, 0.2), (10, 100, 0.2)]
+   grid-best (10, 50, 0.2); whole-table best (incl. outside-grid points) (10, 50, 0.2) 0.99291
+   best outside-grid points: (14, 50, 0.2) 0.99309; (8, 50, 0.2) 0.99317; (6, 50, 0.4) 0.99329; (14, 50, 0.0) 0.99337
+
+EU pooled dc: tuning mean log loss, study's grid (top 5) | n=16434
+   (365, 0.4) 0.99232
+   (730, 0.4) 0.99280
+   (730, 0.2) 0.99370
+   (180, 0.4) 0.99410
+   (365, 0.2) 0.99489
+   within 0.0005 of grid best: [(365, 0.4), (730, 0.4)]
+   grid-best (365, 0.4); whole-table best (incl. outside-grid points) (365, 0.4) 0.99232
+   best outside-grid points: (1095, 0.4) 0.99326; (365, 0.6) 0.99364; (730, 0.6) 0.99415; (1095, 0.6) 0.99464
+
+MLS elo: tuning mean log loss, study's grid (top 5) | n=1445
+   (10, 100, 0.4) 1.00903
+   (10, 75, 0.4) 1.00917
+   (10, 50, 0.4) 1.00934
+   (20, 100, 0.4) 1.00944
+   (20, 100, 0.2) 1.00949
+   within 0.0005 of grid best: [(10, 100, 0.4), (10, 75, 0.4), (10, 50, 0.4), (20, 100, 0.4), (20, 100, 0.2)]
+   grid-best (10, 100, 0.4); whole-table best (incl. outside-grid points) (10, 100, 0.4) 1.00903
+   best outside-grid points: (4, 50, 0.6) 1.00918; (6, 50, 0.6) 1.00924; (8, 50, 0.6) 1.00934; (8, 50, 0.4) 1.00935
+
+MLS dc: tuning mean log loss, study's grid (top 5) | n=1445
+   (365, 0.2) 1.00405
+   (180, 0.2) 1.00458
+   (730, 0.2) 1.00461
+   (730, 0.1) 1.00523
+   (365, 0.1) 1.00586
+   within 0.0005 of grid best: [(365, 0.2)]
+   grid-best (365, 0.2); whole-table best (incl. outside-grid points) (365, 0.2) 1.00405
+   best outside-grid points: (1095, 0.4) 1.00751; (365, 0.6) 1.00885; (730, 0.6) 1.00900; (1095, 0.6) 1.00930
+
+POST-HOC (labelled exploratory): TEST-season log loss with the study's tuned values vs outside-grid alternatives
+ EU elo (mean over five leagues; b3 = mean(pred 3+ - obs 3+) for dc)
+     (10, 50, 0.2): LL 0.98434
+     (20, 50, 0.0): LL 0.98451
+     (6, 50, 0.2): LL 0.98499
+     (8, 50, 0.4): LL 0.98563
+ EU dc (mean over five leagues; b3 = mean(pred 3+ - obs 3+) for dc)
+     (365, 0.4): LL 0.98311  3+ bias -0.0208
+     (730, 0.4): LL 0.98413  3+ bias -0.0202
+     (1095, 0.4): LL 0.98480  3+ bias -0.0201
+     (730, 0.8): LL 0.98527  3+ bias -0.0184
+     (730, 1.2): LL 0.98623  3+ bias -0.0181
+ MLS elo (mean over MLS; b3 = mean(pred 3+ - obs 3+) for dc)
+     (6, 50, 0.8): LL 1.04273
+     (10, 50, 0.4): LL 1.04296
+     (10, 50, 0.8): LL 1.04301
+     (6, 50, 0.4): LL 1.04371
+ MLS dc (mean over MLS; b3 = mean(pred 3+ - obs 3+) for dc)
+     (365, 0.2): LL 1.04393  3+ bias -0.0476
+     (365, 0.4): LL 1.04493  3+ bias -0.0368
+     (730, 0.2): LL 1.04598  3+ bias -0.0429
+     (365, 0.8): LL 1.04687  3+ bias -0.0319

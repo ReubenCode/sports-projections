@@ -1,0 +1,53 @@
+EXPLORATORY page sample (no new fit)
+EPL model (c), refit week 2026-11-30 (data through 2026-11-29), 20 current clubs; league level home 1.51 / away 1.27 goals for an average v average match
+  Manchester City              attack  +36.1%  concede  -22.8%
+  Arsenal                      attack  +31.4%  concede  -36.3%
+  Liverpool                    attack  +27.6%  concede  -13.1%
+  Chelsea                      attack  +13.6%  concede   +2.1%
+  Brentford                    attack  +10.1%  concede   -0.4%
+  Newcastle                    attack   +8.6%  concede   +3.4%
+  Brighton                     attack   +7.4%  concede   -6.4%
+  Bournemouth                  attack   +6.2%  concede   -3.0%
+  Aston Villa                  attack   +4.1%  concede   +0.9%
+  Manchester United            attack   +1.4%  concede   +8.7%
+  Tottenham                    attack   -2.3%  concede   +8.5%
+  Leeds                        attack   -2.5%  concede   -5.8%
+  Hull City                    attack   -4.9%  concede   -1.3%
+  Nottingham Forest            attack   -7.4%  concede   +0.8%
+  Fulham                       attack   -8.6%  concede   +0.9%
+  Crystal Palace               attack  -10.6%  concede  +13.0%
+  Everton                      attack  -15.3%  concede   -5.4%
+  Sunderland                   attack  -20.3%  concede   +3.8%
+  Coventry                     attack  -22.5%  concede  +34.7%
+  Ipswich                      attack  -25.2%  concede  +45.9%
+MLS model (c), refit week 2026-11-02 (data through 2026-11-01), 30 current clubs; league level home 1.75 / away 1.39 goals for an average v average match
+  Inter Miami                  attack  +34.0%  concede   -0.6%
+  Vancouver Whitecaps          attack  +19.7%  concede  -18.3%
+  Orlando City SC              attack  +12.6%  concede  +14.4%
+  Nashville SC                 attack  +12.6%  concede  -22.2%
+  Philadelphia Union           attack  +12.4%  concede   -9.5%
+  Chicago Fire                 attack   +9.9%  concede   +1.4%
+  FC Cincinnati                attack   +9.8%  concede   +6.6%
+  Charlotte                    attack   +8.3%  concede   -9.4%
+  San Diego                    attack   +7.8%  concede   +2.8%
+  Columbus Crew                attack   +7.5%  concede   -6.4%
+  Los Angeles FC               attack   +5.5%  concede  -15.8%
+  FC Dallas                    attack   +4.8%  concede   -0.6%
+  Minnesota United FC          attack   +4.1%  concede   -1.3%
+  Portland Timbers             attack   +2.9%  concede   +4.8%
+  St. Louis City               attack   +2.3%  concede   +2.1%
+  San Jose Earthquakes         attack   +0.4%  concede   +6.5%
+  Los Angeles Galaxy           attack   -1.2%  concede   +7.3%
+  New England Revolution       attack   -3.8%  concede   -0.8%
+  New York City FC             attack   -3.9%  concede   -9.3%
+  Real Salt Lake               attack   -4.5%  concede   -2.4%
+  Seattle Sounders             attack   -5.2%  concede   -8.5%
+  New York Red Bulls           attack   -7.7%  concede   +3.5%
+  Colorado Rapids              attack   -7.7%  concede   -0.2%
+  Toronto FC                   attack   -9.0%  concede   +5.9%
+  Houston Dynamo               attack  -10.7%  concede   -8.7%
+  Atlanta United FC            attack  -13.2%  concede   +6.7%
+  Sporting Kansas City         attack  -13.9%  concede  +32.4%
+  Austin                       attack  -14.7%  concede   +6.2%
+  DC United                    attack  -18.7%  concede  +15.3%
+  CF Montreal                  attack  -19.8%  concede  +15.4%

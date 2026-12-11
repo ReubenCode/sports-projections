@@ -1,0 +1,335 @@
+TEST RUN (one real run). v1 settings {'EU': (730, 0.4), 'MLS': (365, 0.2)}; tuned kappa {'EU': 8, 'MLS': 2}
+compute 10 s
+
+=== EPL [main] seasons 2016-17..2025-26  matches 3800
+  base 1X2 LL 1.0654  total-goals LL 1.8925  P(3+) 0.536/0.544 bands ok mean ok  total 2.804/2.835 slope 0.46 [-0.02, 0.94]
+       team goals: home 1.547/1.555 away 1.257/1.280 (bias CI home [-0.049, +0.033] away [-0.064, +0.019]) slope 0.85 [0.66, 1.02] bands ok  MAE 1.010  draw 0.232/0.232
+  a    1X2 LL 0.9697  total-goals LL 1.8823  P(3+) 0.520/0.544 bands FAIL mean FAIL  total 2.778/2.835 slope 0.62 [0.50, 0.75]
+       team goals: home 1.543/1.555 away 1.235/1.280 (bias CI home [-0.052, +0.028] away [-0.086, -0.004]) slope 0.92 [0.86, 0.98] bands ok  MAE 0.923  draw 0.240/0.232
+       1X2 gain vs base +0.0957 [+0.0830, +0.1086]
+  b    1X2 LL 0.9697  total-goals LL 1.8820  P(3+) 0.524/0.544 bands FAIL mean FAIL  total 2.796/2.835 slope 0.62 [0.50, 0.75]
+       team goals: home 1.541/1.555 away 1.254/1.280 (bias CI home [-0.053, +0.026] away [-0.066, +0.016]) slope 0.93 [0.87, 0.99] bands ok  MAE 0.924  draw 0.239/0.232
+       1X2 gain vs base +0.0956 [+0.0829, +0.1084]  1X2 LL minus v1(a) +0.0000 [-0.0005, +0.0005] (non-inferiority 0.003: ok)  total-goals LL gain vs a +0.0003 [-0.0001, +0.0008]
+       VERDICT FAIL (failed: p3_bands, p3_mean, tot_slope)
+  c    1X2 LL 0.9698  total-goals LL 1.8771  P(3+) 0.526/0.544 bands FAIL mean ok  total 2.798/2.835 slope 0.83 [0.67, 1.00]
+       team goals: home 1.543/1.555 away 1.256/1.280 (bias CI home [-0.052, +0.026] away [-0.065, +0.016]) slope 0.98 [0.91, 1.04] bands ok  MAE 0.922  draw 0.237/0.232
+       1X2 gain vs base +0.0956 [+0.0828, +0.1082]  1X2 LL minus v1(a) +0.0001 [-0.0007, +0.0009] (non-inferiority 0.003: ok)  total-goals LL gain vs a +0.0052 [+0.0024, +0.0080]
+       VERDICT FAIL (failed: p3_bands)
+  P(3+) bands base: 0.5-0.6 n3800 0.536/0.544
+  team-goal bands base: 1.0-1.2 n1124 1.179/1.221; 1.2-1.4 n2667 1.289/1.307; 1.4-1.6 n2936 1.520/1.549; 1.6-1.9 n873 1.638/1.567
+  P(3+) bands a: 0.2-0.3 n64 0.273/0.297 (n<100); 0.3-0.4 n414 0.364/0.437 FAIL; 0.4-0.5 n1047 0.455/0.500 FAIL; 0.5-0.6 n1482 0.549/0.574; 0.6-0.7 n690 0.637/0.610; 0.7-0.8 n94 0.731/0.713 (n<100); 0.8-0.9 n9 0.817/0.556 (n<100)
+  team-goal bands a: 0.0-0.8 n684 0.686/0.785; 0.8-1.0 n1134 0.908/0.938; 1.0-1.2 n1323 1.099/1.157; 1.2-1.4 n1265 1.295/1.346; 1.4-1.6 n1005 1.499/1.543; 1.6-1.9 n1009 1.737/1.669; 1.9-2.3 n718 2.069/2.124; 2.3-up n462 2.641/2.550
+  P(3+) bands b: 0.2-0.3 n58 0.274/0.293 (n<100); 0.3-0.4 n381 0.364/0.433 FAIL; 0.4-0.5 n1026 0.455/0.497 FAIL; 0.5-0.6 n1471 0.549/0.574; 0.6-0.7 n754 0.636/0.598 FAIL; 0.7-0.8 n101 0.729/0.733; 0.8-0.9 n9 0.818/0.556 (n<100)
+  team-goal bands b: 0.0-0.8 n621 0.688/0.763; 0.8-1.0 n1089 0.907/0.928; 1.0-1.2 n1356 1.099/1.139; 1.2-1.4 n1291 1.296/1.345; 1.4-1.6 n1021 1.500/1.541; 1.6-1.9 n1024 1.736/1.679; 1.9-2.3 n747 2.070/2.084; 2.3-up n451 2.640/2.568
+  P(3+) bands c: 0.3-0.4 n158 0.377/0.323; 0.4-0.5 n1242 0.459/0.493 FAIL; 0.5-0.6 n1802 0.547/0.566; 0.6-0.7 n538 0.634/0.641; 0.7-0.8 n56 0.732/0.661 (n<100); 0.8-0.9 n4 0.817/0.500 (n<100)
+  team-goal bands c: 0.0-0.8 n540 0.694/0.720; 0.8-1.0 n1050 0.911/0.939; 1.0-1.2 n1418 1.101/1.115; 1.2-1.4 n1326 1.296/1.343; 1.4-1.6 n1084 1.496/1.501; 1.6-1.9 n1057 1.737/1.711; 1.9-2.3 n706 2.073/2.159; 2.3-up n419 2.624/2.570
+  by season a total pred/obs: 2016-17 2.63/2.80  2017-18 2.65/2.68  2018-19 2.76/2.82  2019-20 2.77/2.72  2020-21 2.74/2.69  2021-22 2.75/2.82  2022-23 2.78/2.85  2023-24 2.85/3.28  2024-25 2.97/2.93  2025-26 2.88/2.75
+  by season a 1X2 gain vs base: 2016-17 +0.107  2017-18 +0.106  2018-19 +0.143  2019-20 +0.092  2020-21 +0.058  2021-22 +0.120  2022-23 +0.050  2023-24 +0.130  2024-25 +0.095  2025-26 +0.055
+  by season b total pred/obs: 2016-17 2.64/2.80  2017-18 2.66/2.68  2018-19 2.77/2.82  2019-20 2.78/2.72  2020-21 2.76/2.69  2021-22 2.77/2.82  2022-23 2.80/2.85  2023-24 2.88/3.28  2024-25 3.00/2.93  2025-26 2.91/2.75
+  by season b 1X2 gain vs base: 2016-17 +0.106  2017-18 +0.106  2018-19 +0.143  2019-20 +0.092  2020-21 +0.061  2021-22 +0.119  2022-23 +0.049  2023-24 +0.129  2024-25 +0.094  2025-26 +0.056
+  by season c total pred/obs: 2016-17 2.67/2.80  2017-18 2.68/2.68  2018-19 2.75/2.82  2019-20 2.75/2.72  2020-21 2.75/2.69  2021-22 2.75/2.82  2022-23 2.77/2.85  2023-24 2.90/3.28  2024-25 3.03/2.93  2025-26 2.93/2.75
+  by season c 1X2 gain vs base: 2016-17 +0.107  2017-18 +0.106  2018-19 +0.143  2019-20 +0.092  2020-21 +0.061  2021-22 +0.119  2022-23 +0.050  2023-24 +0.129  2024-25 +0.092  2025-26 +0.056
+
+=== EPL [xg] seasons 2024-25..2025-26  matches 760
+  base 1X2 LL 1.0833  total-goals LL 1.8697  P(3+) 0.581/0.558 bands ok mean FAIL  total 3.012/2.842 slope -6.59 [-13.29, -0.11]
+       team goals: home 1.641/1.520 away 1.371/1.322 (bias CI home [+0.025, +0.209] away [-0.045, +0.135]) slope 0.66 [0.15, 1.17] bands FAIL  MAE 0.978  draw 0.230/0.259
+  a    1X2 LL 1.0085  total-goals LL 1.8668  P(3+) 0.555/0.558 bands ok mean ok  total 2.926/2.842 slope 0.40 [0.09, 0.70]
+       team goals: home 1.607/1.520 away 1.319/1.322 (bias CI home [-0.002, +0.175] away [-0.092, +0.079]) slope 0.76 [0.64, 0.88] bands ok  MAE 0.906  draw 0.232/0.259
+       1X2 gain vs base +0.0748 [+0.0491, +0.0986]
+  b    1X2 LL 1.0082  total-goals LL 1.8679  P(3+) 0.562/0.558 bands ok mean ok  total 2.955/2.842 slope 0.40 [0.08, 0.70]
+       team goals: home 1.603/1.520 away 1.352/1.322 (bias CI home [-0.006, +0.171] away [-0.058, +0.113]) slope 0.78 [0.65, 0.90] bands ok  MAE 0.909  draw 0.231/0.259
+       1X2 gain vs base +0.0751 [+0.0497, +0.0983]  1X2 LL minus v1(a) -0.0003 [-0.0021, +0.0015] (non-inferiority 0.003: ok)  total-goals LL gain vs a -0.0010 [-0.0024, +0.0003]
+       VERDICT FAIL (failed: tot_slope, team_bias, team_slope)
+  c    1X2 LL 1.0091  total-goals LL 1.8632  P(3+) 0.569/0.558 bands ok mean ok  total 2.978/2.842 slope 0.54 [0.14, 0.93]
+       team goals: home 1.615/1.520 away 1.363/1.322 (bias CI home [+0.007, +0.185] away [-0.046, +0.123]) slope 0.81 [0.69, 0.93] bands ok  MAE 0.909  draw 0.230/0.259
+       1X2 gain vs base +0.0742 [+0.0495, +0.0973]  1X2 LL minus v1(a) +0.0006 [-0.0019, +0.0032] (non-inferiority 0.003: FAIL)  total-goals LL gain vs a +0.0036 [-0.0013, +0.0086]
+       VERDICT CAN'T TELL (failed: tot_slope, team_bias, team_slope, wdl_noninf)
+  d    1X2 LL 0.9996  total-goals LL 1.8594  P(3+) 0.569/0.558 bands ok mean ok  total 2.974/2.842 slope 0.79 [0.29, 1.25]
+       team goals: home 1.614/1.520 away 1.360/1.322 (bias CI home [+0.006, +0.181] away [-0.049, +0.119]) slope 0.98 [0.84, 1.11] bands ok  MAE 0.902  draw 0.232/0.259
+       1X2 gain vs base +0.0837 [+0.0608, +0.1044]  1X2 LL minus v1(a) -0.0089 [-0.0193, +0.0011] (non-inferiority 0.003: ok)  total-goals LL gain vs a +0.0074 [-0.0017, +0.0171]
+       VERDICT CAN'T TELL (failed: tot_slope, team_bias)
+  1X2 LL(c) - LL(d) = +0.0095 [+0.0003, +0.0191] (positive = xG ratings better)
+  total LL(c) - LL(d) = +0.0038 [-0.0025, +0.0108] (positive = xG ratings better)
+
+=== EPL [fresh] seasons 2026-27..2026-27  matches 140
+  base 1X2 LL 1.0893  total-goals LL 1.8788  P(3+) 0.580/0.486 bands FAIL mean FAIL  total 2.972/2.750 slope -2.18 [-22.78, 18.87]
+       team goals: home 1.607/1.557 away 1.364/1.193 (bias CI home [-0.147, +0.268] away [-0.060, +0.374]) slope 1.46 [0.09, 2.84] bands ok  MAE 0.979  draw 0.250/0.300
+  a    1X2 LL 1.0302  total-goals LL 1.8620  P(3+) 0.521/0.486 bands ok mean FAIL  total 2.775/2.750 slope 0.73 [-0.03, 1.48]
+       team goals: home 1.524/1.557 away 1.251/1.193 (bias CI home [-0.228, +0.176] away [-0.167, +0.251]) slope 0.78 [0.56, 1.06] bands ok  MAE 0.915  draw 0.260/0.300
+       1X2 gain vs base +0.0591 [+0.0099, +0.1110]
+  b    1X2 LL 1.0297  total-goals LL 1.8639  P(3+) 0.530/0.486 bands ok mean FAIL  total 2.814/2.750 slope 0.72 [-0.03, 1.46]
+       team goals: home 1.526/1.557 away 1.289/1.193 (bias CI home [-0.227, +0.178] away [-0.128, +0.290]) slope 0.80 [0.57, 1.09] bands ok  MAE 0.920  draw 0.259/0.300
+       1X2 gain vs base +0.0597 [+0.0125, +0.1113]  1X2 LL minus v1(a) -0.0005 [-0.0044, +0.0030] (non-inferiority 0.003: FAIL)  total-goals LL gain vs a -0.0019 [-0.0066, +0.0030]
+       VERDICT FAIL (failed: p3_mean, tot_slope, team_bias, team_slope, wdl_noninf)
+  c    1X2 LL 1.0315  total-goals LL 1.8622  P(3+) 0.544/0.486 bands ok mean FAIL  total 2.863/2.750 slope 1.14 [-0.18, 2.38]
+       team goals: home 1.553/1.557 away 1.310/1.193 (bias CI home [-0.201, +0.209] away [-0.102, +0.307]) slope 0.84 [0.61, 1.12] bands ok  MAE 0.923  draw 0.255/0.300
+       1X2 gain vs base +0.0578 [+0.0129, +0.1075]  1X2 LL minus v1(a) +0.0014 [-0.0054, +0.0078] (non-inferiority 0.003: FAIL)  total-goals LL gain vs a -0.0002 [-0.0189, +0.0191]
+       VERDICT FAIL (failed: p3_mean, team_bias, team_slope, wdl_noninf)
+  d    1X2 LL 1.0357  total-goals LL 1.8556  P(3+) 0.547/0.486 bands ok mean FAIL  total 2.875/2.750 slope 2.10 [0.85, 3.62]
+       team goals: home 1.564/1.557 away 1.311/1.193 (bias CI home [-0.189, +0.224] away [-0.117, +0.317]) slope 0.99 [0.77, 1.28] bands ok  MAE 0.920  draw 0.257/0.300
+       1X2 gain vs base +0.0536 [+0.0210, +0.0922]  1X2 LL minus v1(a) +0.0055 [-0.0234, +0.0312] (non-inferiority 0.003: FAIL)  total-goals LL gain vs a +0.0065 [-0.0149, +0.0299]
+       VERDICT FAIL (failed: p3_mean, tot_slope, team_bias, wdl_noninf)
+
+=== MLS [main] seasons 2019..2026  matches 3605
+  base 1X2 LL 1.0578  total-goals LL 1.9621  P(3+) 0.582/0.587 bands ok mean ok  total 2.951/2.986 slope 0.64 [-0.06, 1.32]
+       team goals: home 1.731/1.721 away 1.219/1.265 (bias CI home [-0.032, +0.052] away [-0.084, -0.007]) slope 0.88 [0.78, 0.98] bands ok  MAE 0.971  draw 0.252/0.254
+  a    1X2 LL 1.0439  total-goals LL 1.9475  P(3+) 0.539/0.587 bands FAIL mean FAIL  total 2.849/2.986 slope 0.63 [0.43, 0.84]
+       team goals: home 1.720/1.721 away 1.128/1.265 (bias CI home [-0.042, +0.038] away [-0.174, -0.098]) slope 0.80 [0.73, 0.87] bands FAIL  MAE 0.946  draw 0.250/0.254
+       1X2 gain vs base +0.0138 [+0.0075, +0.0201]
+  b    1X2 LL 1.0415  total-goals LL 1.9442  P(3+) 0.562/0.587 bands FAIL mean FAIL  total 2.949/2.986 slope 0.62 [0.43, 0.83]
+       team goals: home 1.720/1.721 away 1.228/1.265 (bias CI home [-0.042, +0.038] away [-0.075, +0.002]) slope 0.88 [0.80, 0.97] bands FAIL  MAE 0.953  draw 0.248/0.254
+       1X2 gain vs base +0.0163 [+0.0101, +0.0221]  1X2 LL minus v1(a) -0.0024 [-0.0043, -0.0005] (non-inferiority 0.003: ok)  total-goals LL gain vs a +0.0034 [+0.0012, +0.0056]
+       VERDICT FAIL (failed: p3_bands, p3_mean, tot_slope, team_bands)
+  c    1X2 LL 1.0413  total-goals LL 1.9425  P(3+) 0.563/0.587 bands FAIL mean FAIL  total 2.950/2.986 slope 0.76 [0.53, 1.01]
+       team goals: home 1.721/1.721 away 1.229/1.265 (bias CI home [-0.041, +0.040] away [-0.074, +0.003]) slope 0.92 [0.84, 1.01] bands ok  MAE 0.953  draw 0.248/0.254
+       1X2 gain vs base +0.0164 [+0.0103, +0.0223]  1X2 LL minus v1(a) -0.0026 [-0.0045, -0.0006] (non-inferiority 0.003: ok)  total-goals LL gain vs a +0.0050 [+0.0025, +0.0079]
+       VERDICT FAIL (failed: p3_bands, p3_mean, tot_slope)
+  P(3+) bands base: 0.5-0.6 n2838 0.575/0.581; 0.6-0.7 n767 0.605/0.610
+  team-goal bands base: 1.0-1.2 n1789 1.173/1.211; 1.2-1.4 n1816 1.265/1.317; 1.6-1.9 n3605 1.731/1.721
+  P(3+) bands a: 0.3-0.4 n52 0.385/0.462 (n<100); 0.4-0.5 n925 0.466/0.543 FAIL; 0.5-0.6 n2008 0.547/0.584 FAIL; 0.6-0.7 n586 0.631/0.671; 0.7-0.8 n34 0.725/0.706 (n<100)
+  team-goal bands a: 0.0-0.8 n86 0.757/0.721 (n<100); 0.8-1.0 n822 0.924/1.100 FAIL; 1.0-1.2 n1592 1.102/1.233 FAIL; 1.2-1.4 n1260 1.295/1.395 FAIL; 1.4-1.6 n1071 1.500/1.550; 1.6-1.9 n1499 1.740/1.803; 1.9-2.3 n767 2.040/1.892 FAIL; 2.3-up n113 2.468/2.336
+  P(3+) bands b: 0.3-0.4 n19 0.389/0.421 (n<100); 0.4-0.5 n580 0.468/0.545 FAIL; 0.5-0.6 n2017 0.552/0.574; 0.6-0.7 n927 0.635/0.638; 0.7-0.8 n61 0.728/0.705 (n<100); 0.8-0.9 n1 0.806/1.000 (n<100)
+  team-goal bands b: 0.0-0.8 n26 0.776/0.654 (n<100); 0.8-1.0 n424 0.934/1.024; 1.0-1.2 n1315 1.110/1.160; 1.2-1.4 n1543 1.297/1.310; 1.4-1.6 n1415 1.499/1.536; 1.6-1.9 n1614 1.739/1.789; 1.9-2.3 n771 2.040/1.903 FAIL; 2.3-up n102 2.466/2.324
+  P(3+) bands c: 0.4-0.5 n426 0.477/0.549 FAIL; 0.5-0.6 n2325 0.554/0.570; 0.6-0.7 n820 0.630/0.651; 0.7-0.8 n34 0.721/0.676 (n<100)
+  team-goal bands c: 0.0-0.8 n10 0.784/0.600 (n<100); 0.8-1.0 n370 0.936/0.995; 1.0-1.2 n1358 1.110/1.146; 1.2-1.4 n1535 1.296/1.319; 1.4-1.6 n1410 1.499/1.526; 1.6-1.9 n1697 1.737/1.781; 1.9-2.3 n746 2.034/1.932; 2.3-up n84 2.446/2.333 (n<100)
+  by season a total pred/obs: 2019 2.98/3.04  2020 2.88/2.88  2021 2.76/2.79  2022 2.77/2.96  2023 2.78/2.76  2024 2.83/3.15  2025 2.87/3.00  2026 2.94/3.25
+  by season a 1X2 gain vs base: 2019 +0.021  2020 +0.014  2021 +0.025  2022 +0.001  2023 +0.005  2024 +0.006  2025 +0.023  2026 +0.016
+  by season b total pred/obs: 2019 3.08/3.04  2020 2.99/2.88  2021 2.84/2.79  2022 2.84/2.96  2023 2.84/2.76  2024 2.91/3.15  2025 3.00/3.00  2026 3.11/3.25
+  by season b 1X2 gain vs base: 2019 +0.022  2020 +0.018  2021 +0.025  2022 +0.002  2023 +0.004  2024 +0.013  2025 +0.030  2026 +0.017
+  by season c total pred/obs: 2019 3.07/3.04  2020 3.01/2.88  2021 2.85/2.79  2022 2.85/2.96  2023 2.84/2.76  2024 2.91/3.15  2025 3.00/3.00  2026 3.11/3.25
+  by season c 1X2 gain vs base: 2019 +0.022  2020 +0.018  2021 +0.025  2022 +0.002  2023 +0.004  2024 +0.013  2025 +0.031  2026 +0.017
+
+=== MLS [xg] seasons 2024..2026  matches 1513
+  base 1X2 LL 1.0717  total-goals LL 2.0031  P(3+) 0.586/0.613 bands ok mean FAIL  total 2.970/3.132 slope 0.81 [-0.16, 1.84]
+       team goals: home 1.711/1.740 away 1.259/1.393 (bias CI home [-0.096, +0.035] away [-0.191, -0.073]) slope 0.75 [0.56, 0.95] bands FAIL  MAE 1.005  draw 0.263/0.250
+  a    1X2 LL 1.0565  total-goals LL 1.9857  P(3+) 0.546/0.613 bands FAIL mean FAIL  total 2.879/3.132 slope 0.73 [0.42, 1.04]
+       team goals: home 1.715/1.740 away 1.165/1.393 (bias CI home [-0.089, +0.036] away [-0.283, -0.170]) slope 0.77 [0.63, 0.90] bands FAIL  MAE 0.976  draw 0.255/0.250
+       1X2 gain vs base +0.0151 [+0.0045, +0.0257]
+  b    1X2 LL 1.0515  total-goals LL 1.9778  P(3+) 0.575/0.613 bands FAIL mean FAIL  total 3.008/3.132 slope 0.70 [0.39, 0.99]
+       team goals: home 1.715/1.740 away 1.293/1.393 (bias CI home [-0.089, +0.036] away [-0.157, -0.039]) slope 0.88 [0.72, 1.03] bands FAIL  MAE 0.982  draw 0.253/0.250
+       1X2 gain vs base +0.0202 [+0.0104, +0.0300]  1X2 LL minus v1(a) -0.0050 [-0.0088, -0.0012] (non-inferiority 0.003: ok)  total-goals LL gain vs a +0.0079 [+0.0041, +0.0117]
+       VERDICT FAIL (failed: p3_bands, p3_mean, tot_slope, team_bands, team_bias)
+  c    1X2 LL 1.0513  total-goals LL 1.9763  P(3+) 0.576/0.613 bands FAIL mean FAIL  total 3.007/3.132 slope 0.86 [0.49, 1.22]
+       team goals: home 1.715/1.740 away 1.293/1.393 (bias CI home [-0.090, +0.036] away [-0.158, -0.040]) slope 0.92 [0.76, 1.08] bands ok  MAE 0.982  draw 0.252/0.250
+       1X2 gain vs base +0.0204 [+0.0105, +0.0304]  1X2 LL minus v1(a) -0.0053 [-0.0090, -0.0014] (non-inferiority 0.003: ok)  total-goals LL gain vs a +0.0094 [+0.0050, +0.0137]
+       VERDICT FAIL (failed: p3_bands, p3_mean, team_bias)
+  d    1X2 LL 1.0496  total-goals LL 1.9760  P(3+) 0.575/0.613 bands FAIL mean FAIL  total 2.995/3.132 slope 1.20 [0.73, 1.71]
+       team goals: home 1.707/1.740 away 1.289/1.393 (bias CI home [-0.098, +0.028] away [-0.160, -0.045]) slope 1.05 [0.87, 1.23] bands FAIL  MAE 0.983  draw 0.254/0.250
+       1X2 gain vs base +0.0220 [+0.0144, +0.0296]  1X2 LL minus v1(a) -0.0069 [-0.0135, -0.0005] (non-inferiority 0.003: ok)  total-goals LL gain vs a +0.0097 [+0.0024, +0.0174]
+       VERDICT FAIL (failed: p3_bands, p3_mean, tot_slope, team_bands, team_bias)
+  1X2 LL(c) - LL(d) = +0.0016 [-0.0034, +0.0071] (positive = xG ratings better)
+  total LL(c) - LL(d) = +0.0003 [-0.0045, +0.0051] (positive = xG ratings better)
+
+=== LaLiga [main] seasons 2016-17..2025-26  matches 3800
+  base 1X2 LL 1.0672  total-goals LL 1.8810  P(3+) 0.482/0.480 bands ok mean ok  total 2.625/2.618 slope 0.55 [0.01, 1.10]
+       team goals: home 1.495/1.486 away 1.129/1.133 (bias CI home [-0.027, +0.050] away [-0.037, +0.031]) slope 0.91 [0.77, 1.05] bands FAIL  MAE 0.927  draw 0.261/0.262
+  a    1X2 LL 0.9834  total-goals LL 1.8495  P(3+) 0.472/0.480 bands FAIL mean ok  total 2.592/2.618 slope 0.77 [0.64, 0.89]
+       team goals: home 1.479/1.486 away 1.113/1.133 (bias CI home [-0.043, +0.031] away [-0.052, +0.014]) slope 0.89 [0.83, 0.95] bands FAIL  MAE 0.864  draw 0.255/0.262
+       1X2 gain vs base +0.0838 [+0.0715, +0.0952]
+  b    1X2 LL 0.9835  total-goals LL 1.8496  P(3+) 0.473/0.480 bands FAIL mean ok  total 2.597/2.618 slope 0.77 [0.64, 0.89]
+       team goals: home 1.478/1.486 away 1.118/1.133 (bias CI home [-0.043, +0.030] away [-0.047, +0.020]) slope 0.89 [0.83, 0.95] bands FAIL  MAE 0.864  draw 0.254/0.262
+       1X2 gain vs base +0.0838 [+0.0714, +0.0950]  1X2 LL minus v1(a) +0.0001 [-0.0001, +0.0003] (non-inferiority 0.003: ok)  total-goals LL gain vs a -0.0001 [-0.0003, +0.0000]
+       VERDICT FAIL (failed: p3_bands, tot_slope, team_bands)
+  c    1X2 LL 0.9829  total-goals LL 1.8459  P(3+) 0.479/0.480 bands ok mean ok  total 2.608/2.618 slope 1.02 [0.86, 1.18]
+       team goals: home 1.485/1.486 away 1.123/1.133 (bias CI home [-0.037, +0.037] away [-0.042, +0.024]) slope 0.95 [0.89, 1.01] bands ok  MAE 0.863  draw 0.251/0.262
+       1X2 gain vs base +0.0843 [+0.0720, +0.0956]  1X2 LL minus v1(a) -0.0005 [-0.0014, +0.0003] (non-inferiority 0.003: ok)  total-goals LL gain vs a +0.0036 [+0.0002, +0.0074]
+       VERDICT PASS
+  P(3+) bands base: 0.4-0.5 n2560 0.465/0.470; 0.5-0.6 n1240 0.517/0.502
+  team-goal bands base: 1.0-1.2 n3780 1.129/1.133; 1.2-1.4 n281 1.371/1.445; 1.4-1.6 n3051 1.487/1.492; 1.6-1.9 n488 1.610/1.455 FAIL
+  P(3+) bands a: 0.1-0.2 n3 0.183/0.333 (n<100); 0.2-0.3 n168 0.273/0.357 FAIL; 0.3-0.4 n920 0.356/0.399 FAIL; 0.4-0.5 n1312 0.450/0.454; 0.5-0.6 n876 0.544/0.518; 0.6-0.7 n357 0.641/0.639; 0.7-0.8 n136 0.742/0.735; 0.8-0.9 n27 0.828/0.704 (n<100); 0.9-1.0 n1 0.929/1.000 (n<100)
+  team-goal bands a: 0.0-0.8 n923 0.683/0.803 FAIL; 0.8-1.0 n1389 0.908/0.940; 1.0-1.2 n1526 1.101/1.122; 1.2-1.4 n1251 1.293/1.287; 1.4-1.6 n938 1.495/1.496; 1.6-1.9 n758 1.730/1.720; 1.9-2.3 n471 2.079/2.030; 2.3-up n344 2.813/2.669
+  P(3+) bands b: 0.1-0.2 n2 0.181/0.500 (n<100); 0.2-0.3 n160 0.273/0.344 FAIL; 0.3-0.4 n918 0.356/0.400 FAIL; 0.4-0.5 n1312 0.450/0.457; 0.5-0.6 n882 0.544/0.512; 0.6-0.7 n360 0.641/0.636; 0.7-0.8 n138 0.742/0.739; 0.8-0.9 n27 0.828/0.704 (n<100); 0.9-1.0 n1 0.929/1.000 (n<100)
+  team-goal bands b: 0.0-0.8 n898 0.684/0.798 FAIL; 0.8-1.0 n1383 0.908/0.946; 1.0-1.2 n1525 1.101/1.118; 1.2-1.4 n1277 1.293/1.279; 1.4-1.6 n943 1.495/1.493; 1.6-1.9 n756 1.729/1.722; 1.9-2.3 n474 2.077/2.030; 2.3-up n344 2.808/2.660
+  P(3+) bands c: 0.2-0.3 n1 0.293/0.000 (n<100); 0.3-0.4 n659 0.371/0.385; 0.4-0.5 n1864 0.451/0.439; 0.5-0.6 n939 0.541/0.551; 0.6-0.7 n244 0.645/0.668; 0.7-0.8 n81 0.737/0.778 (n<100); 0.8-0.9 n11 0.823/0.727 (n<100); 0.9-1.0 n1 0.902/1.000 (n<100)
+  team-goal bands c: 0.0-0.8 n765 0.696/0.759; 0.8-1.0 n1342 0.911/0.937; 1.0-1.2 n1558 1.099/1.082; 1.2-1.4 n1383 1.292/1.312; 1.4-1.6 n982 1.492/1.442; 1.6-1.9 n811 1.729/1.757; 1.9-2.3 n437 2.069/2.041; 2.3-up n322 2.750/2.727
+  by season a total pred/obs: 2016-17 2.72/2.94  2017-18 2.70/2.69  2018-19 2.67/2.59  2019-20 2.62/2.48  2020-21 2.51/2.51  2021-22 2.55/2.50  2022-23 2.48/2.51  2023-24 2.52/2.64  2024-25 2.55/2.62  2025-26 2.59/2.69
+  by season a 1X2 gain vs base: 2016-17 +0.137  2017-18 +0.071  2018-19 +0.064  2019-20 +0.067  2020-21 +0.082  2021-22 +0.072  2022-23 +0.065  2023-24 +0.112  2024-25 +0.097  2025-26 +0.071
+  by season b total pred/obs: 2016-17 2.72/2.94  2017-18 2.71/2.69  2018-19 2.68/2.59  2019-20 2.63/2.48  2020-21 2.52/2.51  2021-22 2.55/2.50  2022-23 2.48/2.51  2023-24 2.53/2.64  2024-25 2.56/2.62  2025-26 2.60/2.69
+  by season b 1X2 gain vs base: 2016-17 +0.137  2017-18 +0.071  2018-19 +0.064  2019-20 +0.067  2020-21 +0.082  2021-22 +0.072  2022-23 +0.064  2023-24 +0.112  2024-25 +0.097  2025-26 +0.071
+  by season c total pred/obs: 2016-17 2.75/2.94  2017-18 2.75/2.69  2018-19 2.70/2.59  2019-20 2.63/2.48  2020-21 2.52/2.51  2021-22 2.52/2.50  2022-23 2.49/2.51  2023-24 2.55/2.64  2024-25 2.58/2.62  2025-26 2.61/2.69
+  by season c 1X2 gain vs base: 2016-17 +0.136  2017-18 +0.074  2018-19 +0.064  2019-20 +0.066  2020-21 +0.083  2021-22 +0.072  2022-23 +0.066  2023-24 +0.114  2024-25 +0.098  2025-26 +0.071
+
+=== LaLiga [xg] seasons 2024-25..2025-26  matches 760
+  base 1X2 LL 1.0600  total-goals LL 1.8221  P(3+) 0.473/0.493 bands ok mean ok  total 2.595/2.657 slope 1.51 [-1.41, 4.29]
+       team goals: home 1.475/1.513 away 1.121/1.143 (bias CI home [-0.114, +0.033] away [-0.092, +0.044]) slope 1.05 [0.74, 1.34] bands ok  MAE 0.882  draw 0.261/0.250
+  a    1X2 LL 0.9757  total-goals LL 1.8021  P(3+) 0.468/0.493 bands ok mean FAIL  total 2.573/2.657 slope 0.80 [0.54, 1.07]
+       team goals: home 1.463/1.513 away 1.110/1.143 (bias CI home [-0.116, +0.017] away [-0.101, +0.030]) slope 0.95 [0.81, 1.07] bands FAIL  MAE 0.812  draw 0.250/0.250
+       1X2 gain vs base +0.0843 [+0.0582, +0.1097]
+  b    1X2 LL 0.9760  total-goals LL 1.8022  P(3+) 0.470/0.493 bands ok mean FAIL  total 2.578/2.657 slope 0.80 [0.54, 1.07]
+       team goals: home 1.462/1.513 away 1.116/1.143 (bias CI home [-0.118, +0.016] away [-0.095, +0.037]) slope 0.95 [0.81, 1.08] bands FAIL  MAE 0.813  draw 0.250/0.250
+       1X2 gain vs base +0.0841 [+0.0580, +0.1091]  1X2 LL minus v1(a) +0.0003 [-0.0001, +0.0006] (non-inferiority 0.003: ok)  total-goals LL gain vs a -0.0001 [-0.0003, +0.0002]
+       VERDICT FAIL (failed: p3_mean, team_bands, team_bias)
+  c    1X2 LL 0.9755  total-goals LL 1.7978  P(3+) 0.476/0.493 bands ok mean ok  total 2.592/2.657 slope 1.14 [0.78, 1.50]
+       team goals: home 1.470/1.513 away 1.122/1.143 (bias CI home [-0.110, +0.023] away [-0.088, +0.042]) slope 1.02 [0.87, 1.16] bands ok  MAE 0.811  draw 0.247/0.250
+       1X2 gain vs base +0.0846 [+0.0587, +0.1101]  1X2 LL minus v1(a) -0.0002 [-0.0019, +0.0016] (non-inferiority 0.003: ok)  total-goals LL gain vs a +0.0043 [-0.0030, +0.0118]
+       VERDICT PASS
+  d    1X2 LL 0.9783  total-goals LL 1.8003  P(3+) 0.467/0.493 bands FAIL mean FAIL  total 2.551/2.657 slope 1.57 [1.10, 2.05]
+       team goals: home 1.448/1.513 away 1.103/1.143 (bias CI home [-0.134, +0.005] away [-0.107, +0.021]) slope 1.26 [1.07, 1.43] bands FAIL  MAE 0.811  draw 0.254/0.250
+       1X2 gain vs base +0.0818 [+0.0604, +0.1030]  1X2 LL minus v1(a) +0.0026 [-0.0066, +0.0115] (non-inferiority 0.003: FAIL)  total-goals LL gain vs a +0.0018 [-0.0106, +0.0144]
+       VERDICT FAIL (failed: p3_bands, p3_mean, tot_slope, team_bands, team_bias, team_slope, wdl_noninf)
+  1X2 LL(c) - LL(d) = -0.0028 [-0.0116, +0.0060] (positive = xG ratings better)
+  total LL(c) - LL(d) = -0.0025 [-0.0086, +0.0034] (positive = xG ratings better)
+
+=== Bundesliga [main] seasons 2016-17..2025-26  matches 3060
+  base 1X2 LL 1.0713  total-goals LL 1.9533  P(3+) 0.587/0.598 bands FAIL mean ok  total 3.043/3.096 slope 0.61 [0.17, 1.04]
+       team goals: home 1.702/1.722 away 1.340/1.374 (bias CI home [-0.076, +0.030] away [-0.078, +0.011]) slope 0.88 [0.69, 1.07] bands ok  MAE 1.056  draw 0.246/0.249
+  a    1X2 LL 0.9979  total-goals LL 1.9288  P(3+) 0.572/0.598 bands FAIL mean FAIL  total 3.015/3.096 slope 0.73 [0.61, 0.86]
+       team goals: home 1.705/1.722 away 1.310/1.374 (bias CI home [-0.069, +0.031] away [-0.107, -0.021]) slope 0.90 [0.84, 0.96] bands FAIL  MAE 0.979  draw 0.249/0.249
+       1X2 gain vs base +0.0733 [+0.0597, +0.0869]
+  b    1X2 LL 0.9971  total-goals LL 1.9283  P(3+) 0.579/0.598 bands FAIL mean ok  total 3.048/3.096 slope 0.73 [0.60, 0.86]
+       team goals: home 1.703/1.722 away 1.345/1.374 (bias CI home [-0.071, +0.030] away [-0.073, +0.013]) slope 0.92 [0.85, 0.98] bands FAIL  MAE 0.981  draw 0.247/0.249
+       1X2 gain vs base +0.0741 [+0.0610, +0.0875]  1X2 LL minus v1(a) -0.0008 [-0.0017, +0.0001] (non-inferiority 0.003: ok)  total-goals LL gain vs a +0.0005 [-0.0003, +0.0013]
+       VERDICT FAIL (failed: p3_bands, tot_slope, team_bands)
+  c    1X2 LL 0.9960  total-goals LL 1.9242  P(3+) 0.582/0.598 bands ok mean ok  total 3.045/3.096 slope 0.98 [0.80, 1.15]
+       team goals: home 1.702/1.722 away 1.344/1.374 (bias CI home [-0.072, +0.028] away [-0.074, +0.013]) slope 0.97 [0.90, 1.04] bands ok  MAE 0.979  draw 0.246/0.249
+       1X2 gain vs base +0.0752 [+0.0622, +0.0885]  1X2 LL minus v1(a) -0.0019 [-0.0031, -0.0006] (non-inferiority 0.003: ok)  total-goals LL gain vs a +0.0046 [+0.0013, +0.0078]
+       VERDICT PASS
+  P(3+) bands base: 0.5-0.6 n1575 0.565/0.598 FAIL; 0.6-0.7 n1485 0.611/0.598
+  team-goal bands base: 1.0-1.2 n45 1.198/1.244 (n<100); 1.2-1.4 n1890 1.295/1.378; 1.4-1.6 n1396 1.455/1.438; 1.6-1.9 n2789 1.713/1.724
+  P(3+) bands a: 0.2-0.3 n8 0.263/0.500 (n<100); 0.3-0.4 n131 0.366/0.481 FAIL; 0.4-0.5 n568 0.458/0.500; 0.5-0.6 n1184 0.552/0.590 FAIL; 0.6-0.7 n846 0.643/0.642; 0.7-0.8 n280 0.738/0.729; 0.8-0.9 n39 0.829/0.769 (n<100); 0.9-1.0 n4 0.921/1.000 (n<100)
+  team-goal bands a: 0.0-0.8 n272 0.688/0.768; 0.8-1.0 n673 0.909/1.042 FAIL; 1.0-1.2 n998 1.105/1.191; 1.2-1.4 n1085 1.298/1.326; 1.4-1.6 n949 1.495/1.562; 1.6-1.9 n931 1.739/1.731; 1.9-2.3 n680 2.077/2.082; 2.3-up n532 2.756/2.680
+  P(3+) bands b: 0.2-0.3 n7 0.278/0.429 (n<100); 0.3-0.4 n100 0.368/0.470 FAIL; 0.4-0.5 n529 0.458/0.493; 0.5-0.6 n1167 0.553/0.584 FAIL; 0.6-0.7 n912 0.643/0.644; 0.7-0.8 n298 0.738/0.718; 0.8-0.9 n44 0.829/0.773 (n<100); 0.9-1.0 n3 0.927/1.000 (n<100)
+  team-goal bands b: 0.0-0.8 n213 0.689/0.770; 0.8-1.0 n627 0.913/1.014 FAIL; 1.0-1.2 n973 1.107/1.165; 1.2-1.4 n1133 1.300/1.320; 1.4-1.6 n989 1.498/1.535; 1.6-1.9 n949 1.740/1.718; 1.9-2.3 n704 2.077/2.080; 2.3-up n532 2.749/2.692
+  P(3+) bands c: 0.3-0.4 n8 0.394/0.750 (n<100); 0.4-0.5 n417 0.470/0.492; 0.5-0.6 n1490 0.554/0.564; 0.6-0.7 n930 0.640/0.660; 0.7-0.8 n193 0.736/0.756; 0.8-0.9 n21 0.828/0.810 (n<100); 0.9-1.0 n1 0.910/1.000 (n<100)
+  team-goal bands c: 0.0-0.8 n175 0.693/0.800; 0.8-1.0 n596 0.917/0.973; 1.0-1.2 n979 1.108/1.127; 1.2-1.4 n1146 1.299/1.342; 1.4-1.6 n1016 1.495/1.497; 1.6-1.9 n1022 1.739/1.759; 1.9-2.3 n682 2.074/2.091; 2.3-up n504 2.712/2.714
+  by season a total pred/obs: 2016-17 2.74/2.87  2017-18 2.83/2.79  2018-19 2.91/3.18  2019-20 3.11/3.21  2020-21 3.05/3.03  2021-22 3.05/3.12  2022-23 3.11/3.17  2023-24 3.19/3.22  2024-25 3.14/3.13  2025-26 3.03/3.24
+  by season a 1X2 gain vs base: 2016-17 +0.045  2017-18 +0.052  2018-19 +0.086  2019-20 +0.084  2020-21 +0.077  2021-22 +0.066  2022-23 +0.056  2023-24 +0.094  2024-25 +0.075  2025-26 +0.099
+  by season b total pred/obs: 2016-17 2.76/2.87  2017-18 2.85/2.79  2018-19 2.93/3.18  2019-20 3.14/3.21  2020-21 3.09/3.03  2021-22 3.09/3.12  2022-23 3.14/3.17  2023-24 3.23/3.22  2024-25 3.18/3.13  2025-26 3.07/3.24
+  by season b 1X2 gain vs base: 2016-17 +0.046  2017-18 +0.052  2018-19 +0.086  2019-20 +0.087  2020-21 +0.077  2021-22 +0.065  2022-23 +0.055  2023-24 +0.095  2024-25 +0.078  2025-26 +0.099
+  by season c total pred/obs: 2016-17 2.79/2.87  2017-18 2.83/2.79  2018-19 2.92/3.18  2019-20 3.09/3.21  2020-21 3.11/3.03  2021-22 3.10/3.12  2022-23 3.12/3.17  2023-24 3.19/3.22  2024-25 3.18/3.13  2025-26 3.12/3.24
+  by season c 1X2 gain vs base: 2016-17 +0.047  2017-18 +0.053  2018-19 +0.088  2019-20 +0.088  2020-21 +0.079  2021-22 +0.065  2022-23 +0.056  2023-24 +0.096  2024-25 +0.080  2025-26 +0.101
+
+=== Bundesliga [xg] seasons 2024-25..2025-26  matches 612
+  base 1X2 LL 1.0824  total-goals LL 2.0207  P(3+) 0.612/0.618 bands ok mean ok  total 3.185/3.185 slope -9.75 [-20.66, 0.43]
+       team goals: home 1.776/1.706 away 1.409/1.479 (bias CI home [-0.047, +0.188] away [-0.165, +0.025]) slope 0.56 [0.12, 0.98] bands ok  MAE 1.089  draw 0.251/0.250
+  a    1X2 LL 0.9954  total-goals LL 1.9496  P(3+) 0.585/0.618 bands FAIL mean FAIL  total 3.085/3.185 slope 0.85 [0.62, 1.09]
+       team goals: home 1.732/1.706 away 1.354/1.479 (bias CI home [-0.092, +0.143] away [-0.217, -0.036]) slope 0.91 [0.78, 1.06] bands FAIL  MAE 0.993  draw 0.246/0.250
+       1X2 gain vs base +0.0870 [+0.0514, +0.1220]
+  b    1X2 LL 0.9938  total-goals LL 1.9485  P(3+) 0.594/0.618 bands ok mean FAIL  total 3.127/3.185 slope 0.86 [0.62, 1.10]
+       team goals: home 1.729/1.706 away 1.398/1.479 (bias CI home [-0.094, +0.140] away [-0.174, +0.007]) slope 0.94 [0.80, 1.09] bands FAIL  MAE 0.993  draw 0.245/0.250
+       1X2 gain vs base +0.0886 [+0.0548, +0.1230]  1X2 LL minus v1(a) -0.0016 [-0.0044, +0.0008] (non-inferiority 0.003: ok)  total-goals LL gain vs a +0.0011 [-0.0010, +0.0031]
+       VERDICT FAIL (failed: p3_mean, team_bands, team_bias)
+  c    1X2 LL 0.9920  total-goals LL 1.9491  P(3+) 0.605/0.618 bands ok mean ok  total 3.152/3.185 slope 1.21 [0.87, 1.55]
+       team goals: home 1.743/1.706 away 1.409/1.479 (bias CI home [-0.079, +0.154] away [-0.163, +0.019]) slope 1.00 [0.86, 1.14] bands ok  MAE 0.995  draw 0.242/0.250
+       1X2 gain vs base +0.0905 [+0.0564, +0.1244]  1X2 LL minus v1(a) -0.0035 [-0.0072, +0.0003] (non-inferiority 0.003: ok)  total-goals LL gain vs a +0.0005 [-0.0093, +0.0093]
+       VERDICT CAN'T TELL (failed: tot_slope, team_bias)
+  d    1X2 LL 0.9856  total-goals LL 1.9570  P(3+) 0.598/0.618 bands ok mean FAIL  total 3.105/3.185 slope 1.74 [1.28, 2.23]
+       team goals: home 1.715/1.706 away 1.389/1.479 (bias CI home [-0.103, +0.124] away [-0.183, +0.001]) slope 1.20 [1.03, 1.38] bands ok  MAE 0.997  draw 0.247/0.250
+       1X2 gain vs base +0.0968 [+0.0698, +0.1243]  1X2 LL minus v1(a) -0.0098 [-0.0229, +0.0023] (non-inferiority 0.003: ok)  total-goals LL gain vs a -0.0074 [-0.0243, +0.0078]
+       VERDICT FAIL (failed: p3_mean, tot_slope, team_bias, team_slope)
+  1X2 LL(c) - LL(d) = +0.0064 [-0.0043, +0.0171] (positive = xG ratings better)
+  total LL(c) - LL(d) = -0.0078 [-0.0168, +0.0004] (positive = xG ratings better)
+
+=== SerieA [main] seasons 2016-17..2025-26  matches 3800
+  base 1X2 LL 1.0791  total-goals LL 1.8956  P(3+) 0.530/0.526 bands ok mean ok  total 2.767/2.744 slope 0.58 [0.17, 1.01]
+       team goals: home 1.510/1.482 away 1.257/1.262 (bias CI home [-0.012, +0.068] away [-0.040, +0.031]) slope 0.81 [0.64, 0.99] bands ok  MAE 0.970  draw 0.255/0.255
+  a    1X2 LL 0.9694  total-goals LL 1.8767  P(3+) 0.509/0.526 bands FAIL mean ok  total 2.729/2.744 slope 0.57 [0.43, 0.70]
+       team goals: home 1.500/1.482 away 1.229/1.262 (bias CI home [-0.019, +0.056] away [-0.066, +0.000]) slope 0.90 [0.84, 0.95] bands FAIL  MAE 0.887  draw 0.249/0.255
+       1X2 gain vs base +0.1097 [+0.0979, +0.1216]
+  b    1X2 LL 0.9695  total-goals LL 1.8766  P(3+) 0.514/0.526 bands FAIL mean ok  total 2.750/2.744 slope 0.56 [0.42, 0.70]
+       team goals: home 1.498/1.482 away 1.252/1.262 (bias CI home [-0.021, +0.054] away [-0.043, +0.024]) slope 0.91 [0.85, 0.97] bands FAIL  MAE 0.888  draw 0.248/0.255
+       1X2 gain vs base +0.1096 [+0.0979, +0.1215]  1X2 LL minus v1(a) +0.0001 [-0.0005, +0.0006] (non-inferiority 0.003: ok)  total-goals LL gain vs a +0.0001 [-0.0004, +0.0006]
+       VERDICT FAIL (failed: p3_bands, tot_slope, team_bands)
+  c    1X2 LL 0.9691  total-goals LL 1.8708  P(3+) 0.517/0.526 bands ok mean ok  total 2.757/2.744 slope 0.76 [0.59, 0.94]
+       team goals: home 1.502/1.482 away 1.255/1.262 (bias CI home [-0.018, +0.058] away [-0.039, +0.027]) slope 0.96 [0.90, 1.01] bands FAIL  MAE 0.885  draw 0.247/0.255
+       1X2 gain vs base +0.1100 [+0.0985, +0.1217]  1X2 LL minus v1(a) -0.0003 [-0.0011, +0.0005] (non-inferiority 0.003: ok)  total-goals LL gain vs a +0.0059 [+0.0033, +0.0083]
+       VERDICT FAIL (failed: tot_slope, team_bands)
+  P(3+) bands base: 0.4-0.5 n879 0.481/0.488; 0.5-0.6 n2921 0.544/0.538
+  team-goal bands base: 1.0-1.2 n884 1.177/1.239; 1.2-1.4 n3287 1.291/1.274; 1.4-1.6 n3336 1.523/1.506; 1.6-1.9 n93 1.602/1.258 (n<100)
+  P(3+) bands a: 0.2-0.3 n38 0.281/0.421 (n<100); 0.3-0.4 n418 0.367/0.452 FAIL; 0.4-0.5 n1327 0.455/0.499 FAIL; 0.5-0.6 n1404 0.546/0.541; 0.6-0.7 n536 0.638/0.606; 0.7-0.8 n74 0.730/0.635 (n<100); 0.8-0.9 n3 0.828/0.667 (n<100)
+  team-goal bands a: 0.0-0.8 n708 0.685/0.730; 0.8-1.0 n1186 0.903/0.960; 1.0-1.2 n1391 1.100/1.093; 1.2-1.4 n1227 1.295/1.328; 1.4-1.6 n950 1.494/1.562; 1.6-1.9 n1056 1.739/1.732; 1.9-2.3 n716 2.075/1.990; 2.3-up n366 2.603/2.415 FAIL
+  P(3+) bands b: 0.2-0.3 n28 0.280/0.357 (n<100); 0.3-0.4 n392 0.367/0.444 FAIL; 0.4-0.5 n1286 0.456/0.497 FAIL; 0.5-0.6 n1434 0.547/0.539; 0.6-0.7 n575 0.638/0.607; 0.7-0.8 n81 0.728/0.642 (n<100); 0.8-0.9 n4 0.824/0.750 (n<100)
+  team-goal bands b: 0.0-0.8 n630 0.689/0.711; 0.8-1.0 n1149 0.903/0.949; 1.0-1.2 n1410 1.101/1.084; 1.2-1.4 n1260 1.296/1.299; 1.4-1.6 n980 1.494/1.546; 1.6-1.9 n1071 1.739/1.735; 1.9-2.3 n743 2.075/2.001; 2.3-up n357 2.596/2.417 FAIL
+  P(3+) bands c: 0.3-0.4 n154 0.376/0.416; 0.4-0.5 n1471 0.459/0.472; 0.5-0.6 n1700 0.545/0.557; 0.6-0.7 n436 0.634/0.619; 0.7-0.8 n37 0.724/0.622 (n<100); 0.8-0.9 n2 0.817/0.500 (n<100)
+  team-goal bands c: 0.0-0.8 n539 0.700/0.690; 0.8-1.0 n1148 0.905/0.925; 1.0-1.2 n1448 1.102/1.077; 1.2-1.4 n1323 1.298/1.289; 1.4-1.6 n986 1.496/1.548; 1.6-1.9 n1086 1.739/1.716; 1.9-2.3 n735 2.071/2.082; 2.3-up n335 2.580/2.409 FAIL
+  by season a total pred/obs: 2016-17 2.66/2.96  2017-18 2.78/2.68  2018-19 2.69/2.68  2019-20 2.76/3.04  2020-21 2.94/3.06  2021-22 2.95/2.87  2022-23 2.81/2.56  2023-24 2.64/2.61  2024-25 2.57/2.56  2025-26 2.50/2.43
+  by season a 1X2 gain vs base: 2016-17 +0.121  2017-18 +0.156  2018-19 +0.116  2019-20 +0.085  2020-21 +0.125  2021-22 +0.099  2022-23 +0.085  2023-24 +0.098  2024-25 +0.119  2025-26 +0.093
+  by season b total pred/obs: 2016-17 2.67/2.96  2017-18 2.79/2.68  2018-19 2.71/2.68  2019-20 2.78/3.04  2020-21 2.97/3.06  2021-22 2.98/2.87  2022-23 2.84/2.56  2023-24 2.66/2.61  2024-25 2.59/2.56  2025-26 2.51/2.43
+  by season b 1X2 gain vs base: 2016-17 +0.120  2017-18 +0.156  2018-19 +0.116  2019-20 +0.086  2020-21 +0.125  2021-22 +0.100  2022-23 +0.084  2023-24 +0.097  2024-25 +0.119  2025-26 +0.093
+  by season c total pred/obs: 2016-17 2.68/2.96  2017-18 2.80/2.68  2018-19 2.72/2.68  2019-20 2.78/3.04  2020-21 2.95/3.06  2021-22 3.00/2.87  2022-23 2.84/2.56  2023-24 2.67/2.61  2024-25 2.61/2.56  2025-26 2.52/2.43
+  by season c 1X2 gain vs base: 2016-17 +0.123  2017-18 +0.157  2018-19 +0.116  2019-20 +0.087  2020-21 +0.125  2021-22 +0.100  2022-23 +0.084  2023-24 +0.096  2024-25 +0.117  2025-26 +0.094
+
+=== SerieA [xg] seasons 2024-25..2025-26  matches 760
+  base 1X2 LL 1.0903  total-goals LL 1.8173  P(3+) 0.480/0.470 bands ok mean ok  total 2.590/2.493 slope 0.86 [-1.52, 3.28]
+       team goals: home 1.396/1.308 away 1.194/1.186 (bias CI home [+0.002, +0.166] away [-0.064, +0.084]) slope 0.61 [0.07, 1.16] bands ok  MAE 0.921  draw 0.282/0.272
+  a    1X2 LL 0.9843  total-goals LL 1.8186  P(3+) 0.461/0.470 bands FAIL mean ok  total 2.534/2.493 slope 0.34 [0.01, 0.69]
+       team goals: home 1.370/1.308 away 1.164/1.186 (bias CI home [-0.018, +0.136] away [-0.091, +0.052]) slope 0.86 [0.74, 1.00] bands ok  MAE 0.856  draw 0.264/0.272
+       1X2 gain vs base +0.1060 [+0.0783, +0.1327]
+  b    1X2 LL 0.9843  total-goals LL 1.8190  P(3+) 0.465/0.470 bands FAIL mean ok  total 2.549/2.493 slope 0.34 [-0.00, 0.69]
+       team goals: home 1.369/1.308 away 1.180/1.186 (bias CI home [-0.020, +0.134] away [-0.074, +0.068]) slope 0.88 [0.75, 1.01] bands ok  MAE 0.857  draw 0.263/0.272
+       1X2 gain vs base +0.1059 [+0.0785, +0.1328]  1X2 LL minus v1(a) +0.0000 [-0.0008, +0.0009] (non-inferiority 0.003: ok)  total-goals LL gain vs a -0.0004 [-0.0011, +0.0004]
+       VERDICT FAIL (failed: p3_bands, tot_slope, team_bias)
+  c    1X2 LL 0.9848  total-goals LL 1.8107  P(3+) 0.470/0.470 bands ok mean ok  total 2.561/2.493 slope 0.53 [0.07, 1.02]
+       team goals: home 1.375/1.308 away 1.186/1.186 (bias CI home [-0.013, +0.141] away [-0.069, +0.074]) slope 0.94 [0.81, 1.08] bands ok  MAE 0.851  draw 0.262/0.272
+       1X2 gain vs base +0.1055 [+0.0777, +0.1321]  1X2 LL minus v1(a) +0.0005 [-0.0013, +0.0023] (non-inferiority 0.003: ok)  total-goals LL gain vs a +0.0080 [+0.0022, +0.0140]
+       VERDICT CAN'T TELL (failed: tot_slope, team_bias)
+  d    1X2 LL 0.9903  total-goals LL 1.8085  P(3+) 0.458/0.470 bands ok mean ok  total 2.511/2.493 slope 0.72 [0.11, 1.32]
+       team goals: home 1.349/1.308 away 1.161/1.186 (bias CI home [-0.040, +0.115] away [-0.093, +0.050]) slope 1.25 [1.10, 1.41] bands FAIL  MAE 0.850  draw 0.272/0.272
+       1X2 gain vs base +0.1000 [+0.0798, +0.1202]  1X2 LL minus v1(a) +0.0060 [-0.0047, +0.0164] (non-inferiority 0.003: FAIL)  total-goals LL gain vs a +0.0101 [-0.0011, +0.0216]
+       VERDICT FAIL (failed: tot_slope, team_bands, team_slope, wdl_noninf)
+  1X2 LL(c) - LL(d) = -0.0055 [-0.0152, +0.0046] (positive = xG ratings better)
+  total LL(c) - LL(d) = +0.0022 [-0.0050, +0.0093] (positive = xG ratings better)
+
+=== Ligue1 [main] seasons 2016-17..2025-26  matches 3476
+  base 1X2 LL 1.0716  total-goals LL 1.8955  P(3+) 0.503/0.518 bands ok mean ok  total 2.675/2.728 slope 0.71 [0.19, 1.26]
+       team goals: home 1.492/1.514 away 1.183/1.214 (bias CI home [-0.065, +0.021] away [-0.070, +0.006]) slope 0.92 [0.74, 1.10] bands ok  MAE 0.969  draw 0.258/0.252
+  a    1X2 LL 1.0047  total-goals LL 1.8713  P(3+) 0.493/0.518 bands FAIL mean FAIL  total 2.672/2.728 slope 0.70 [0.59, 0.82]
+       team goals: home 1.498/1.514 away 1.174/1.214 (bias CI home [-0.057, +0.027] away [-0.078, -0.004]) slope 0.90 [0.83, 0.96] bands FAIL  MAE 0.908  draw 0.254/0.252
+       1X2 gain vs base +0.0668 [+0.0554, +0.0787]
+  b    1X2 LL 1.0046  total-goals LL 1.8711  P(3+) 0.497/0.518 bands FAIL mean FAIL  total 2.687/2.728 slope 0.70 [0.58, 0.81]
+       team goals: home 1.497/1.514 away 1.190/1.214 (bias CI home [-0.059, +0.026] away [-0.062, +0.013]) slope 0.90 [0.84, 0.97] bands FAIL  MAE 0.908  draw 0.254/0.252
+       1X2 gain vs base +0.0670 [+0.0557, +0.0787]  1X2 LL minus v1(a) -0.0002 [-0.0006, +0.0003] (non-inferiority 0.003: ok)  total-goals LL gain vs a +0.0002 [-0.0003, +0.0007]
+       VERDICT FAIL (failed: p3_bands, p3_mean, tot_slope, team_bands)
+  c    1X2 LL 1.0042  total-goals LL 1.8663  P(3+) 0.498/0.518 bands FAIL mean ok  total 2.681/2.728 slope 0.96 [0.81, 1.12]
+       team goals: home 1.493/1.514 away 1.187/1.214 (bias CI home [-0.062, +0.021] away [-0.065, +0.010]) slope 0.97 [0.90, 1.04] bands ok  MAE 0.906  draw 0.252/0.252
+       1X2 gain vs base +0.0673 [+0.0561, +0.0792]  1X2 LL minus v1(a) -0.0005 [-0.0014, +0.0005] (non-inferiority 0.003: ok)  total-goals LL gain vs a +0.0050 [+0.0021, +0.0078]
+       VERDICT FAIL (failed: p3_bands)
+  P(3+) bands base: 0.4-0.5 n1707 0.479/0.501; 0.5-0.6 n1769 0.526/0.534
+  team-goal bands base: 1.0-1.2 n2059 1.119/1.158; 1.2-1.4 n1417 1.277/1.296; 1.4-1.6 n3476 1.492/1.514
+  P(3+) bands a: 0.2-0.3 n85 0.273/0.424 (n<100); 0.3-0.4 n590 0.359/0.434 FAIL; 0.4-0.5 n1187 0.452/0.468; 0.5-0.6 n1061 0.544/0.561; 0.6-0.7 n449 0.640/0.630; 0.7-0.8 n95 0.737/0.716 (n<100); 0.8-0.9 n9 0.825/0.667 (n<100)
+  team-goal bands a: 0.0-0.8 n538 0.702/0.868 FAIL; 0.8-1.0 n1218 0.909/0.936; 1.0-1.2 n1376 1.098/1.143; 1.2-1.4 n1319 1.295/1.314; 1.4-1.6 n886 1.494/1.502; 1.6-1.9 n824 1.730/1.789; 1.9-2.3 n482 2.070/2.004; 2.3-up n309 2.708/2.586
+  P(3+) bands b: 0.2-0.3 n83 0.273/0.446 (n<100); 0.3-0.4 n569 0.360/0.441 FAIL; 0.4-0.5 n1156 0.453/0.457; 0.5-0.6 n1084 0.545/0.566; 0.6-0.7 n476 0.640/0.616; 0.7-0.8 n99 0.736/0.717 (n<100); 0.8-0.9 n9 0.826/0.667 (n<100)
+  team-goal bands b: 0.0-0.8 n499 0.704/0.844 FAIL; 0.8-1.0 n1190 0.911/0.936; 1.0-1.2 n1375 1.098/1.135; 1.2-1.4 n1335 1.295/1.314; 1.4-1.6 n913 1.492/1.498; 1.6-1.9 n853 1.731/1.758; 1.9-2.3 n481 2.075/2.027; 2.3-up n306 2.706/2.582
+  P(3+) bands c: 0.2-0.3 n3 0.293/0.000 (n<100); 0.3-0.4 n357 0.373/0.451 FAIL; 0.4-0.5 n1525 0.456/0.466; 0.5-0.6 n1225 0.542/0.556; 0.6-0.7 n320 0.636/0.666; 0.7-0.8 n44 0.736/0.773 (n<100); 0.8-0.9 n2 0.810/0.500 (n<100)
+  team-goal bands c: 0.0-0.8 n424 0.708/0.804; 0.8-1.0 n1133 0.912/0.938; 1.0-1.2 n1461 1.100/1.125; 1.2-1.4 n1390 1.295/1.288; 1.4-1.6 n967 1.493/1.537; 1.6-1.9 n840 1.729/1.755; 1.9-2.3 n462 2.059/2.082; 2.3-up n275 2.657/2.625
+  by season a total pred/obs: 2016-17 2.48/2.61  2017-18 2.61/2.72  2018-19 2.65/2.56  2019-20 2.60/2.52  2020-21 2.67/2.76  2021-22 2.68/2.81  2022-23 2.76/2.81  2023-24 2.67/2.70  2024-25 2.80/2.98  2025-26 2.85/2.83
+  by season a 1X2 gain vs base: 2016-17 +0.067  2017-18 +0.099  2018-19 +0.034  2019-20 +0.057  2020-21 +0.062  2021-22 +0.067  2022-23 +0.085  2023-24 +0.052  2024-25 +0.073  2025-26 +0.066
+  by season b total pred/obs: 2016-17 2.48/2.61  2017-18 2.61/2.72  2018-19 2.65/2.56  2019-20 2.60/2.52  2020-21 2.69/2.76  2021-22 2.70/2.81  2022-23 2.79/2.81  2023-24 2.69/2.70  2024-25 2.82/2.98  2025-26 2.87/2.83
+  by season b 1X2 gain vs base: 2016-17 +0.067  2017-18 +0.099  2018-19 +0.034  2019-20 +0.058  2020-21 +0.064  2021-22 +0.067  2022-23 +0.085  2023-24 +0.054  2024-25 +0.074  2025-26 +0.066
+  by season c total pred/obs: 2016-17 2.51/2.61  2017-18 2.60/2.72  2018-19 2.63/2.56  2019-20 2.59/2.52  2020-21 2.64/2.76  2021-22 2.69/2.81  2022-23 2.80/2.81  2023-24 2.71/2.70  2024-25 2.82/2.98  2025-26 2.85/2.83
+  by season c 1X2 gain vs base: 2016-17 +0.070  2017-18 +0.100  2018-19 +0.033  2019-20 +0.056  2020-21 +0.063  2021-22 +0.068  2022-23 +0.084  2023-24 +0.055  2024-25 +0.074  2025-26 +0.066
+
+=== Ligue1 [xg] seasons 2024-25..2025-26  matches 611
+  base 1X2 LL 1.0578  total-goals LL 1.9516  P(3+) 0.543/0.542 bands ok mean ok  total 2.810/2.903 slope -5.38 [-12.80, 3.14]
+       team goals: home 1.526/1.597 away 1.284/1.306 (bias CI home [-0.188, +0.037] away [-0.132, +0.082]) slope 1.11 [0.47, 1.73] bands ok  MAE 1.035  draw 0.239/0.223
+  a    1X2 LL 0.9879  total-goals LL 1.9415  P(3+) 0.530/0.542 bands ok mean ok  total 2.823/2.903 slope 0.54 [0.21, 0.89]
+       team goals: home 1.554/1.597 away 1.268/1.306 (bias CI home [-0.157, +0.060] away [-0.145, +0.065]) slope 0.86 [0.69, 1.03] bands ok  MAE 0.984  draw 0.245/0.223
+       1X2 gain vs base +0.0698 [+0.0439, +0.0957]
+  b    1X2 LL 0.9882  total-goals LL 1.9404  P(3+) 0.536/0.542 bands ok mean ok  total 2.848/2.903 slope 0.55 [0.21, 0.90]
+       team goals: home 1.551/1.597 away 1.297/1.306 (bias CI home [-0.161, +0.056] away [-0.117, +0.095]) slope 0.87 [0.70, 1.05] bands ok  MAE 0.984  draw 0.244/0.223
+       1X2 gain vs base +0.0696 [+0.0439, +0.0952]  1X2 LL minus v1(a) +0.0002 [-0.0013, +0.0019] (non-inferiority 0.003: ok)  total-goals LL gain vs a +0.0012 [-0.0006, +0.0031]
+       VERDICT CAN'T TELL (failed: tot_slope)
+  c    1X2 LL 0.9877  total-goals LL 1.9352  P(3+) 0.536/0.542 bands ok mean ok  total 2.835/2.903 slope 0.75 [0.31, 1.22]
+       team goals: home 1.544/1.597 away 1.292/1.306 (bias CI home [-0.167, +0.048] away [-0.122, +0.088]) slope 0.94 [0.76, 1.13] bands ok  MAE 0.982  draw 0.243/0.223
+       1X2 gain vs base +0.0701 [+0.0447, +0.0955]  1X2 LL minus v1(a) -0.0002 [-0.0024, +0.0019] (non-inferiority 0.003: ok)  total-goals LL gain vs a +0.0063 [-0.0005, +0.0137]
+       VERDICT CAN'T TELL (failed: tot_slope, team_bias)
+  d    1X2 LL 0.9909  total-goals LL 1.9368  P(3+) 0.529/0.542 bands ok mean ok  total 2.797/2.903 slope 1.08 [0.41, 1.81]
+       team goals: home 1.521/1.597 away 1.276/1.306 (bias CI home [-0.188, +0.023] away [-0.136, +0.072]) slope 1.16 [0.94, 1.40] bands ok  MAE 0.982  draw 0.250/0.223
+       1X2 gain vs base +0.0668 [+0.0459, +0.0886]  1X2 LL minus v1(a) +0.0030 [-0.0070, +0.0125] (non-inferiority 0.003: FAIL)  total-goals LL gain vs a +0.0047 [-0.0095, +0.0193]
+       VERDICT CAN'T TELL (failed: team_bias, team_slope, wdl_noninf)
+  1X2 LL(c) - LL(d) = -0.0032 [-0.0121, +0.0061] (positive = xG ratings better)
+  total LL(c) - LL(d) = -0.0016 [-0.0098, +0.0068] (positive = xG ratings better)
+
+VERDICTS (main test seasons; EPL decides the page, MLS judged separately, other leagues reported):
+  EPL        b: FAIL  c: FAIL
+             xG seasons: b: FAIL  c: CAN'T TELL  d: CAN'T TELL
+  MLS        b: FAIL  c: FAIL
+             xG seasons: b: FAIL  c: FAIL  d: FAIL
+  LaLiga     b: FAIL  c: PASS
+             xG seasons: b: FAIL  c: PASS  d: FAIL
+  Bundesliga b: FAIL  c: PASS
+             xG seasons: b: FAIL  c: CAN'T TELL  d: FAIL
+  SerieA     b: FAIL  c: FAIL
+             xG seasons: b: FAIL  c: CAN'T TELL  d: FAIL
+  Ligue1     b: FAIL  c: FAIL
+             xG seasons: b: CAN'T TELL  c: CAN'T TELL  d: CAN'T TELL

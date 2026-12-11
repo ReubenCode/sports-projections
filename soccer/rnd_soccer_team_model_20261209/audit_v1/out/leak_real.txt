@@ -1,0 +1,18 @@
+EPL: cut 2022-01-15 (week of 2022-01-10); 2091 scored matches in earlier weeks, 1699 in later weeks
+   mine Elo      : earlier predictions bit-identical True; max change in later predictions 0.6364
+   mine DC       : earlier predictions bit-identical True; max change in later predictions 0.6175
+   mine DC 3+    : earlier predictions bit-identical True; max change in later predictions 0.3695
+   mine base     : earlier predictions bit-identical True; max change in later predictions 0.0759
+   study Elo pH  : earlier predictions bit-identical True; max change in later predictions 0.6110
+   study DC pH   : earlier predictions bit-identical True; max change in later predictions 0.5922
+   study DC pO   : earlier predictions bit-identical True; max change in later predictions 0.3694
+   study base pH : earlier predictions bit-identical True; max change in later predictions 0.0316
+MLS: cut 2022-07-09 (week of 2022-07-04); 1368 scored matches in earlier weeks, 2219 in later weeks
+   mine Elo      : earlier predictions bit-identical True; max change in later predictions 0.3369
+   mine DC       : earlier predictions bit-identical True; max change in later predictions 0.3140
+   mine DC 3+    : earlier predictions bit-identical True; max change in later predictions 0.2764
+   mine base     : earlier predictions bit-identical True; max change in later predictions 0.1264
+   study Elo pH  : earlier predictions bit-identical True; max change in later predictions 0.3369
+   study DC pH   : earlier predictions bit-identical True; max change in later predictions 0.3140
+   study DC pO   : earlier predictions bit-identical True; max change in later predictions 0.2764
+   study base pH : earlier predictions bit-identical True; max change in later predictions 0.0248

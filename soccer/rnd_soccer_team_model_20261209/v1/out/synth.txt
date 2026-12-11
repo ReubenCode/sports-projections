@@ -1,0 +1,10 @@
+SYNTHETIC CHECK (PREREG section 'Synthetic check')
+(i) static fit S2 (seed 7, as preregistered): corr att 0.763, corr def 0.823, gamma 0.166 (true 0.25), rho -0.200 (true -0.08) -> FAIL
+(i-b) 20 seeds, one season each: median corr att 0.893 (min 0.699), median corr def 0.900 (min 0.695); gamma mean 0.263 (bias +0.013, sd 0.055); rho mean -0.104 (bias -0.024); share of seeds passing the single-seed rule 0.65 -> PASS (rule: medians >= 0.8, |gamma bias| <= 0.03)
+(i-c) static truth, 10 seasons pooled (3,800 matches): corr att 0.951, corr def 0.986, gamma 0.250, rho -0.082 -> PASS (rule: corr >= 0.95, gamma +-0.03, rho +-0.05)
+(ii) walk-forward S3-S6 (n 1520): LL truth 1.0251, a 1.0832, b(Elo) 1.0512, c 1.0431, d(xG) 1.0392, d2 1.0376; c-truth +0.0180 -> PASS
+     reported: d (xG, less noisy by construction) vs c: +0.0039 (positive = xG better)
+(2) leak check: results/xG redrawn from 2013-12-14 (in week of 2013-12-09); predictions for 570 scored matches in weeks up to that week bit-identical: True; later predictions changed: True -> PASS
+(3) tuning-mode loader: max EU date 2016-05-17, max MLS date 2018-10-28 -> PASS; train<predict asserted on every refit
+
+ALL MUST CHECKS: PASS

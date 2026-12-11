@@ -1,0 +1,60 @@
+=== EPL n=3800
+ a LL 1.0654 Brier 0.6445 bands ok draw 0.232/0.232 3+ 0.536/0.544 bands ok mean ok MAE 1.010
+ b LL 0.9723 Brier 0.5776 dLL +0.0930 [+0.0792,+0.1074] bands ok draw 0.245/0.232
+   1X2 bands (lo, n, pred, obs, FAIL?): 0.0 n563 0.073/0.076; 0.1 n1943 0.155/0.170; 0.2 n4216 0.261/0.256; 0.3 n1456 0.342/0.353; 0.4 n1103 0.448/0.451; 0.5 n866 0.548/0.536; 0.6 n629 0.648/0.641; 0.7 n418 0.746/0.718; 0.8 n206 0.841/0.820
+ c LL 0.9697 Brier 0.5757 dLL +0.0957 [+0.0830,+0.1086] bands ok draw 0.240/0.232 3+ 0.520/0.544 bands FAIL mean FAIL MAE 0.923
+   1X2 bands (lo, n, pred, obs, FAIL?): 0.0 n402 0.072/0.085; 0.1 n1681 0.159/0.144; 0.2 n4333 0.251/0.252; 0.3 n1740 0.345/0.344; 0.4 n1272 0.450/0.457; 0.5 n905 0.546/0.527; 0.6 n613 0.648/0.679; 0.7 n329 0.745/0.766; 0.8 n125 0.845/0.872
+   3+ bands: 0.2 n64 0.273/0.297; 0.3 n414 0.364/0.437 FAIL; 0.4 n1047 0.455/0.500 FAIL; 0.5 n1482 0.549/0.574; 0.6 n690 0.637/0.610; 0.7 n94 0.731/0.713; 0.8 n9 0.817/0.556
+ LL(b)-LL(c) +0.0026 [-0.0020,+0.0072]
+ max |my p - their p| model a: mean 0.00000 max 0.0000; their LL 1.0654
+ max |my p - their p| model b: mean 0.00000 max 0.0000; their LL 0.9723
+ max |my p - their p| model c: mean 0.00000 max 0.0000; their LL 0.9697
+ 3+ c: mine 0.5196 theirs 0.5196
+=== MLS n=3605
+ a LL 1.0578 Brier 0.6378 bands ok draw 0.252/0.254 3+ 0.582/0.587 bands ok mean ok MAE 0.971
+ b LL 1.0430 Brier 0.6270 dLL +0.0148 [+0.0085,+0.0208] bands FAIL draw 0.249/0.254
+ c LL 1.0439 Brier 0.6276 dLL +0.0138 [+0.0075,+0.0200] bands FAIL draw 0.250/0.254 3+ 0.539/0.587 bands FAIL mean FAIL MAE 0.946
+   3+ bands: 0.3 n52 0.385/0.462; 0.4 n925 0.466/0.543 FAIL; 0.5 n2008 0.547/0.585 FAIL; 0.6 n585 0.631/0.670; 0.7 n35 0.725/0.686
+ d LL 1.0434 Brier 0.6275 dLL +0.0143 [+0.0095,+0.0189] bands ok draw 0.260/0.254 3+ 0.515/0.587 bands FAIL mean FAIL MAE 0.943
+ LL(b)-LL(c) -0.0010 [-0.0032,+0.0012]
+ LL(c)-LL(d) +0.0005 [-0.0040,+0.0049]
+ max |my p - their p| model a: mean 0.00000 max 0.0000; their LL 1.0578
+ max |my p - their p| model b: mean 0.00000 max 0.0000; their LL 1.0430
+ max |my p - their p| model c: mean 0.00000 max 0.0000; their LL 1.0439
+ 3+ c: mine 0.5394 theirs 0.5394
+=== LaLiga n=3800
+ a LL 1.0672 Brier 0.6447 bands ok draw 0.261/0.262 3+ 0.482/0.480 bands ok mean ok MAE 0.927
+ b LL 0.9820 Brier 0.5849 dLL +0.0852 [+0.0714,+0.0983] bands FAIL draw 0.238/0.262
+ c LL 0.9834 Brier 0.5860 dLL +0.0838 [+0.0715,+0.0952] bands FAIL draw 0.255/0.262 3+ 0.472/0.480 bands FAIL mean ok MAE 0.864
+ LL(b)-LL(c) -0.0013 [-0.0057,+0.0029]
+ max |my p - their p| model a: mean 0.00000 max 0.0000; their LL 1.0672
+ max |my p - their p| model b: mean 0.00000 max 0.0000; their LL 0.9820
+ max |my p - their p| model c: mean 0.00000 max 0.0001; their LL 0.9834
+ 3+ c: mine 0.4721 theirs 0.4721
+=== Bundesliga n=3060
+ a LL 1.0712 Brier 0.6480 bands ok draw 0.246/0.248 3+ 0.587/0.598 bands FAIL mean ok MAE 1.056
+ b LL 0.9965 Brier 0.5949 dLL +0.0747 [+0.0626,+0.0873] bands ok draw 0.241/0.248
+ c LL 0.9981 Brier 0.5960 dLL +0.0731 [+0.0595,+0.0868] bands FAIL draw 0.248/0.248 3+ 0.572/0.598 bands FAIL mean FAIL MAE 0.979
+ LL(b)-LL(c) -0.0016 [-0.0057,+0.0026]
+ max |my p - their p| model a: mean 0.00000 max 0.0000; their LL 1.0712
+ max |my p - their p| model b: mean 0.00000 max 0.0000; their LL 0.9965
+ max |my p - their p| model c: mean 0.00000 max 0.0001; their LL 0.9981
+ 3+ c: mine 0.5719 theirs 0.5719
+=== SerieA n=3800
+ a LL 1.0792 Brier 0.6536 bands ok draw 0.255/0.255 3+ 0.530/0.526 bands ok mean ok MAE 0.970
+ b LL 0.9711 Brier 0.5773 dLL +0.1081 [+0.0943,+0.1220] bands FAIL draw 0.251/0.255
+ c LL 0.9693 Brier 0.5761 dLL +0.1099 [+0.0980,+0.1218] bands ok draw 0.249/0.255 3+ 0.508/0.526 bands FAIL mean ok MAE 0.887
+ LL(b)-LL(c) +0.0018 [-0.0025,+0.0063]
+ max |my p - their p| model a: mean 0.00000 max 0.0000; their LL 1.0792
+ max |my p - their p| model b: mean 0.00000 max 0.0000; their LL 0.9711
+ max |my p - their p| model c: mean 0.00000 max 0.0001; their LL 0.9693
+ 3+ c: mine 0.5084 theirs 0.5084
+=== Ligue1 n=3477
+ a LL 1.0717 Brier 0.6483 bands ok draw 0.257/0.252 3+ 0.503/0.518 bands ok mean ok MAE 0.969
+ b LL 1.0037 Brier 0.5993 dLL +0.0679 [+0.0562,+0.0801] bands ok draw 0.271/0.252
+ c LL 1.0046 Brier 0.6003 dLL +0.0671 [+0.0555,+0.0788] bands FAIL draw 0.254/0.252 3+ 0.493/0.518 bands FAIL mean FAIL MAE 0.908
+ LL(b)-LL(c) -0.0009 [-0.0052,+0.0034]
+ max |my p - their p| model a: mean 0.00000 max 0.0000; their LL 1.0717
+ max |my p - their p| model b: mean 0.00000 max 0.0000; their LL 1.0037
+ max |my p - their p| model c: mean 0.00000 max 0.0001; their LL 1.0046
+ 3+ c: mine 0.4932 theirs 0.4932

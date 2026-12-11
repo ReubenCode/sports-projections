@@ -10,7 +10,8 @@ Failures and nulls are reported as plainly as wins.
 
 > Built with AI-assisted coding; designed, specified, reviewed and run by the author.
 
-Data is public (NHL web and stats APIs, MLB Stats API, Baseball Savant). No data files of any size are checked in apart
+Data is public (NHL web and stats APIs, MLB Stats API, Baseball Savant; for soccer, API-Football, football-data.co.uk
+results files and the American Soccer Analysis API). No data files of any size are checked in apart
 from small results tables; the fetchers below rebuild everything.
 
 ## How the studies are run
@@ -50,6 +51,8 @@ Error is RMSE or MAE against Marcel unless noted; "better" means lower error. Al
 | NHL play by minutes played in a game | `nhl/rnd_nhl_game_minutes_20261209` | 11,320 games 2017-26, each skater compared with himself. Under the preregistered controls, 5v5 xG share is about flat as minutes pile up (defensemen 52.3% at minutes 5-10, 52.7% at 20-25; forwards 50.7% to 48.2% on a small sample). The audit added a within-period clock control the study lacked: then about a 1-point decline (defensemen) is within what the data allow, and the apparent 'quieter ice late' was the end-of-period clock. No big wall; a small decline not ruled out. |
 | NHL career aging curves | `nhl/rnd_nhl_aging_20261209` | Delta method, same player in back-to-back seasons, about 1,000 forwards 2010-26, with and without a correction for players who leave the league. Scoring rate (points/60) peaks at about 23-24 and is 5% below peak by 27-28, then falls about 4-6% a year in the early 30s. Ice time peaks later (about 25-26) and holds longer (exploratory). 5v5 xG share is flat from about 22 to 27. No reliable forward vs defenseman difference. |
 | NHL shot speed vs finishing (hockey's exit velocity?) | `nhl/rnd_nhl_shot_speed_20261209` | NHL EDGE shot-speed season summaries 2021-26, 3,186 player-seasons. Harder average shooters score more than expected goals say (+0.75 goals per 100 shots per SD, raw), but most of that is shot type and location mix: +0.2 to +0.4 after controls. The single hardest shot adds nothing (+0.07). Shot speed is stable year to year (about 0.8); finishing above xG is not (0.29). Side finding: the walk-forward xG table over-rates rebounds and rush shots. Unlike baseball's expected stats, hockey xG does not use shot speed. |
+| Soccer team ratings, Premier League + MLS (two preregistered rounds) | `soccer/rnd_soccer_team_model_20261209` | Elo and Dixon-Coles attack/defence ratings vs a "home side, league average" baseline, walk-forward, test seasons 2016-17 to 2025-26 (Premier League and four other European leagues) and 2019-2026 (MLS). The ratings pass: in the v2 model, win/draw/loss log loss improves by +0.0956 [+0.0828, +0.1082] in the Premier League and +0.0164 [+0.0103, +0.0223] in MLS (MLS is close to the baseline once ratings are in). Projected goals fail both preregistered rules: v1 under-predicted 3+ goal games and spread totals too wide; v2's league scoring level and extra shrinkage fixed most of that, but the Premier League still misses one 3+ goals band (3.4 points vs 3.0 allowed) and MLS scoring rose faster than the model followed, so projected goals are not shown (v2 is a disclosed second look at the same test seasons). Elo vs Dixon-Coles: can't tell; xG vs goal ratings: mostly can't tell. No betting odds are used anywhere (dropped at load, odds endpoints refused). Subfolders: `v1/`, `v2/`, and their blind audits `audit_v1/`, `audit_v2/`. |
+| Premier League pre-match scouting reports | `soccer/scouting_reports` | Descriptive, facts only: a two-page report on each club before a fixture (form, selection and shape, ball and chances vs the league, set pieces, discipline, game flow, home/away, players by involvement), every number a fact about this season's league matches with its sample size; no forecasts or win %. Blind audit recomputed the facts from fresh API pulls with its own code: 6,219 of 6,219 checks matched across all 20 clubs, then two re-audits of the fixes (final verdict SHIP). Example: Manchester City v Chelsea, December 12, 2026 (`reports/`). |
 
 Research notes behind this work (a survey of public projection systems and the scouting-report design research) are
 available on request.
@@ -62,6 +65,9 @@ available on request.
 - `nhl/scouting_reports/` builds a two-page print opponent scouting report from public play-by-play and shift
   charts (`build_report.py --team TBL --opp CBJ --date 2026-12-07 --template P`). A sample output is in `reports/`.
   Rendering uses `render.mjs` and a headless Chrome. Every figure is a fact about this season, not a forecast.
+- `soccer/scouting_reports/` builds the Premier League two-page scouting reports (`build_scouting_reports.py --from
+  2026-12-12 --to 2026-12-14`; needs an API-Football key in `API_SPORTS_KEY`; about 3
+  calls a run). It reuses the NHL report's `render.mjs` and fonts. A sample output is in `reports/`.
 
 ## Fetching data
 
@@ -94,6 +100,9 @@ Python 3.10+; `pip install -r requirements.txt`. Node and a headless Chrome are 
   not rerun from this repository alone.
 - Documents refer to "the author"; paths in code are relative or set through `DATA_DIR` / `REPO_DATA_ROOT`.
 - Preregistration files are kept byte-identical to their hashes.
+- The soccer team-ratings study was two folders and two audit folders in the original research tree; here they sit in
+  one folder as `v1/`, `v2/`, `audit_v1/` and `audit_v2/`. Their documents still cite the original folder names.
+- API keys are read from the environment only (`API_SPORTS_KEY`); nothing is stored in the repository.
 
 ## License
 

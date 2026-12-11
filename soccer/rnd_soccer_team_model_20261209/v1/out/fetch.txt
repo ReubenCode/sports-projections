@@ -1,0 +1,70 @@
+fetch.py run 2026-12-10T01:30:27+00:00
+football-data European league files (matches per season; no outcomes read here):
+league   Bundesliga  EPL  LaLiga  Ligue1  SerieA
+season                                          
+2005-06         306  380     380     380     380
+2006-07         306  380     380     380     380
+2007-08         306  380     380     380     380
+2008-09         306  380     380     380     380
+2009-10         306  380     380     380     380
+2010-11         306  380     380     380     380
+2011-12         306  380     380     380     380
+2012-13         306  380     380     380     380
+2013-14         306  380     380     380     380
+2014-15         306  380     380     380     380
+2015-16         306  380     380     380     380
+2016-17         306  380     380     380     380
+2017-18         306  380     380     380     380
+2018-19         306  380     380     380     380
+2019-20         306  380     380     279     380
+2020-21         306  380     380     380     380
+2021-22         306  380     380     380     380
+2022-23         306  380     380     380     380
+2023-24         306  380     380     306     380
+2024-25         306  380     380     306     380
+2025-26         306  380     380     306     380
+  Understat attempts so far:
+    2026-12-09 23:28 UTC unreachable (maintenance page)
+    2026-12-10 00:29 UTC unreachable (maintenance page)
+    2026-12-10 01:30 UTC unreachable (maintenance page)
+  Understat unreachable: no European xG (model d = not tested in Europe unless a later attempt succeeds)
+ASA MLS:
+  ASA 2013: kept 323 regular-season games; dropped 15 knockout, 0 MLS-is-Back neutral-site; 0 without xG
+  ASA 2014: kept 323 regular-season games; dropped 15 knockout, 0 MLS-is-Back neutral-site; 0 without xG
+  ASA 2015: kept 340 regular-season games; dropped 17 knockout, 0 MLS-is-Back neutral-site; 0 without xG
+  ASA 2016: kept 340 regular-season games; dropped 17 knockout, 0 MLS-is-Back neutral-site; 0 without xG
+  ASA 2017: kept 374 regular-season games; dropped 17 knockout, 0 MLS-is-Back neutral-site; 0 without xG
+  ASA 2018: kept 391 regular-season games; dropped 17 knockout, 0 MLS-is-Back neutral-site; 0 without xG
+  ASA 2019: kept 408 regular-season games; dropped 13 knockout, 0 MLS-is-Back neutral-site; 0 without xG
+  ASA 2020: kept 256 regular-season games; dropped 32 knockout, 36 MLS-is-Back neutral-site; 0 without xG
+  ASA 2021: kept 459 regular-season games; dropped 13 knockout, 0 MLS-is-Back neutral-site; 0 without xG
+  ASA 2022: kept 476 regular-season games; dropped 13 knockout, 0 MLS-is-Back neutral-site; 0 without xG
+  ASA 2023: kept 493 regular-season games; dropped 28 knockout, 0 MLS-is-Back neutral-site; 0 without xG
+  ASA 2024: kept 493 regular-season games; dropped 29 knockout, 0 MLS-is-Back neutral-site; 0 without xG
+  ASA 2025: kept 510 regular-season games; dropped 30 knockout, 0 MLS-is-Back neutral-site; 0 without xG
+  ASA 2026: kept 510 regular-season games; dropped 25 knockout, 0 MLS-is-Back neutral-site; 0 without xG
+  MLS game counts per season: ASA regular season (after drops) vs football-data USA.csv (all games incl. playoffs)
+    2013: ASA 323  football-data 338
+    2014: ASA 323  football-data 338
+    2015: ASA 340  football-data 357
+    2016: ASA 340  football-data 357
+    2017: ASA 374  football-data 391
+    2018: ASA 391  football-data 408
+    2019: ASA 408  football-data 421
+    2020: ASA 256  football-data 324
+    2021: ASA 459  football-data 472
+    2022: ASA 476  football-data 489
+    2023: ASA 493  football-data 521
+    2024: ASA 493  football-data 522
+    2025: ASA 510  football-data 540
+    2026: ASA 510  football-data 535
+duplicate (league, date, home) rows: 0
+share of matches with xG by league:
+league
+Bundesliga    0.0
+EPL           0.0
+LaLiga        0.0
+Ligue1        0.0
+MLS           1.0
+SerieA        0.0
+wrote cache/matches.csv.gz: 43719 matches

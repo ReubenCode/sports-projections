@@ -1,0 +1,20 @@
+EPL: 20 current clubs, 5 departed clubs still in the file. Mean att +0.086, mean def +0.133 (study's 'vs avg' columns assume both = 0)
+     team  attack_vs_avg_pct  att_vs_league  concede_vs_avg_pct  conc_vs_league
+ Man City               53.8           41.2               -17.8           -28.1
+Liverpool               48.1           35.9                 4.4            -8.6
+  Arsenal               44.7           32.8               -32.1           -40.6
+Newcastle               28.8           18.2                16.4             1.8
+    team  concede_vs_avg_pct  conc_vs_league
+ Arsenal               -32.1           -40.6
+Man City               -17.8           -28.1
+ Everton                 2.8           -10.0
+MLS: 30 current clubs, 0 departed clubs still in the file. Mean att +0.045, mean def +0.154 (study's 'vs avg' columns assume both = 0)
+                  team  attack_vs_avg_pct  att_vs_league  concede_vs_avg_pct  conc_vs_league
+        Inter Miami CF               46.4           39.9                20.7             3.4
+Vancouver Whitecaps FC               26.0           20.4                -5.7           -19.2
+       Orlando City SC               22.4           17.0                38.4            18.6
+    Philadelphia Union               18.5           13.2                 5.4            -9.7
+                  team  concede_vs_avg_pct  conc_vs_league
+          Nashville SC               -12.2           -24.7
+Vancouver Whitecaps FC                -5.7           -19.2
+        Los Angeles FC                -4.1           -17.8

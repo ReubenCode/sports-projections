@@ -1,0 +1,8 @@
+EPL 2018-19 (football-data E0): v1 source 380 matches, API 380; joined 380; score mismatches 0; v1 rows not found in API 0; API rows not in v1 source 0
+    name map sample: {'Man United': 'Manchester United', 'Bournemouth': 'Bournemouth', 'Fulham': 'Fulham', 'Huddersfield': 'Huddersfield'}
+EPL 2024-25 (football-data E0): v1 source 380 matches, API 380; joined 380; score mismatches 0; v1 rows not found in API 0; API rows not in v1 source 0
+    name map sample: {'Man United': 'Manchester United', 'Ipswich': 'Ipswich', 'Arsenal': 'Arsenal', 'Everton': 'Everton'}
+MLS 2019 (ASA): v1 source 408 matches, API 408; joined 408; score mismatches 0; v1 rows not found in API 0; API rows not in v1 source 0
+    name map sample: {'D.C. United': 'DC United', 'Atlanta United FC': 'Atlanta United FC', 'Orlando City SC': 'Orlando City SC', 'Seattle Sounders FC': 'Seattle Sounders'}
+MLS 2025 (ASA): v1 source 510 matches, API 510; joined 510; score mismatches 0; v1 rows not found in API 0; API rows not in v1 source 0
+    name map sample: {'Portland Timbers FC': 'Portland Timbers', 'Vancouver Whitecaps FC': 'Vancouver Whitecaps', 'San Jose Earthquakes': 'San Jose Earthquakes', 'Sporting Kansas City': 'Sporting Kansas City'}

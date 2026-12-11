@@ -1,0 +1,17 @@
+EPL: ESPN player box vs ESPN team box vs football-data team shots (sample of match dates)
+  2010-11: 12 games | player shots sum = ESPN team shots in 23/24 team-games (mean abs gap 0.04); player SOT sum = team SOT 24/24 | player goals (+opp own goals) = score 12/12 | ESPN vs football-data team box (11 games joined by date, score, home name): shots equal 0/11 (mean abs gap 2.27 per team), SOT equal 0/11 (gap 2.41) | assists recorded 28 for 41 goals
+  2015-16: 13 games | player shots sum = ESPN team shots in 26/26 team-games (mean abs gap 0.00); player SOT sum = team SOT 26/26 | player goals (+opp own goals) = score 13/13 | ESPN vs football-data team box (12 games joined by date, score, home name): shots equal 11/12 (mean abs gap 0.12 per team), SOT equal 11/12 (gap 0.04) | assists recorded 12 for 24 goals
+  2020-21: 8 games | player shots sum = ESPN team shots in 14/16 team-games (mean abs gap 0.12); player SOT sum = team SOT 13/16 | player goals (+opp own goals) = score 8/8 | ESPN vs football-data team box (7 games joined by date, score, home name): shots equal 7/7 (mean abs gap 0.00 per team), SOT equal 7/7 (gap 0.00) | assists recorded 19 for 22 goals
+  2024-25: 6 games | player shots sum = ESPN team shots in 8/12 team-games (mean abs gap 0.42); player SOT sum = team SOT 8/12 | player goals (+opp own goals) = score 6/6 | ESPN vs football-data team box (6 games joined by date, score, home name): shots equal 6/6 (mean abs gap 0.00 per team), SOT equal 6/6 (gap 0.00) | assists recorded 10 for 14 goals
+
+MLS: ESPN player box vs ASA per-player per-game data (sample of match dates)
+  2014: ESPN games 14, joined to ASA 14 | per team-game: shots ESPN-players = ASA 28/28 (mean abs gap 0.00), SOT 28/28, goals 28/28; ESPN player sum = ESPN team shots 28/28 | players used: ESPN 13.7, ASA 13.7 per team-game; ASA minutes per team-game 1067 | assists ESPN 35 vs ASA primary 33
+  2019: ESPN games 14, joined to ASA 14 | per team-game: shots ESPN-players = ASA 28/28 (mean abs gap 0.00), SOT 28/28, goals 28/28; ESPN player sum = ESPN team shots 28/28 | players used: ESPN 13.8, ASA 13.8 per team-game; ASA minutes per team-game 1078 | assists ESPN 23 vs ASA primary 21
+  2024: ESPN games 27, joined to ASA 27 | per team-game: shots ESPN-players = ASA 47/54 (mean abs gap 0.17), SOT 46/54, goals 54/54; ESPN player sum = ESPN team shots 46/54 | players used: ESPN 15.7, ASA 15.7 per team-game; ASA minutes per team-game 1126 | assists ESPN 54 vs ASA primary 47
+
+ASA per-player per-game coverage (rows, games, mean minutes per team-game) by season
+  2013: 9345 player-game rows, 338 games, 1073 minutes per team-game, largest month page 1216 rows (cap 10,000)
+  2016: 9861 player-game rows, 357 games, 1069 minutes per team-game, largest month page 1557 rows (cap 10,000)
+  2020: 9689 player-game rows, 324 games, 1089 minutes per team-game, largest month page 2514 rows (cap 10,000)
+  2023: 15801 player-game rows, 521 games, 1102 minutes per team-game, largest month page 2261 rows (cap 10,000)
+  2026: 16506 player-game rows, 535 games, 1117 minutes per team-game, largest month page 2637 rows (cap 10,000)

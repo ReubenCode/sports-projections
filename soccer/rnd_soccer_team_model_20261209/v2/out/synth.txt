@@ -1,0 +1,10 @@
+SYNTHETIC CHECK (PREREG 'Synthetic check'); truth: alpha_h log 1.70, alpha_a log 1.25, att/def sd 0.25, rho -0.08
+(1) static fit (b), 10 seasons: corr att 0.965, def 0.980; alpha_h 0.347 (truth 0.333), alpha_a 0.037 (truth 0.026), rho -0.089 -> PASS (rule: corr >= 0.95, alphas +-0.03)
+(2) walk-forward S3-S8 (n 2280): true mean lam/mu 1.795/1.324; projected (a) 1.813/1.222, (b) 1.801/1.343, (c k=4) 1.799/1.341, (d) 1.785/1.333
+    1X2 LL truth 0.9662, base 1.0525, a 0.9803, b 0.9778, c 0.9792, d 0.9809 -> PASS (rule: (b) level within 0.04 of truth both sides; b < base; b, c within 0.02 of truth)
+    reported: projected-total slope a 1.06, b 1.07, c 1.68; true-mean slope 0.97
+(3) leak check: results/xG redrawn from 2014-12-13; 950 earlier predictions bit-identical: True; later predictions changed (a, b, c, d): True -> PASS
+(4) model (a) vs v1 code (dc_walk 'c'), same data and settings: max abs difference 6.00e-11 -> PASS (rule <= 1e-4)
+(5) tuning-mode loader: max EU date 2016-05-17, max MLS date 2018-10-28 -> PASS; train < predict asserted on every refit
+
+ALL MUST CHECKS: PASS

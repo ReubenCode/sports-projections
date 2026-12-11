@@ -1,0 +1,31 @@
+TUNING (rows loaded 13045; max date EU 2016-05-17, MLS 2018-10-28); half-life/prior sd fixed at v1: {'EU': (730, 0.4), 'MLS': (365, 0.2)}
+kappa grid [1, 2, 4, 8, 16, 32, 64]; criterion: mean total-goals log loss over the tuning seasons, pooled (EU) / MLS
+tuning compute 8 s
+
+EU: tuning seasons, pooled over ['EPL', 'LaLiga', 'Bundesliga', 'SerieA', 'Ligue1']
+  variant kappa  n      total-goals LL  1X2 LL   P(3+) pred/obs   projected-total slope
+  a        1   7303  1.88504         0.98534  0.492/0.504      0.71
+  b        1   7303  1.88511         0.98543  0.494/0.504      0.70
+  base     1   7303  1.91179         1.06646  0.506/0.504      0.74
+  c        1   7303  1.88511         0.98543  0.494/0.504      0.70
+  c        2   7303  1.88268         0.98524  0.496/0.504      0.76
+  c        4   7303  1.88038         0.98505  0.498/0.504      0.84
+  c        8   7303  1.87878         0.98489  0.500/0.504      0.96
+  c       16   7303  1.87847         0.98482  0.501/0.504      1.08
+  c       32   7303  1.87939         0.98482  0.503/0.504      1.16
+  c       64   7303  1.88076         0.98487  0.503/0.504      1.17
+  best kappa 16 (total LL 1.87847); within 0.0005: [8, 16]; CHOSEN kappa 8 (smallest in tie)
+
+MLS: tuning seasons, pooled over ['MLS']
+  variant kappa  n      total-goals LL  1X2 LL   P(3+) pred/obs   projected-total slope
+  a        1   1444  1.91145         1.00436  0.531/0.578      0.76
+  b        1   1444  1.90962         1.00578  0.543/0.578      0.74
+  base     1   1444  1.93472         1.01564  0.541/0.578      1.72
+  c        1   1444  1.90962         1.00578  0.543/0.578      0.74
+  c        2   1444  1.90823         1.00579  0.542/0.578      0.93
+  c        4   1444  1.90800         1.00587  0.542/0.578      1.18
+  c        8   1444  1.90872         1.00599  0.542/0.578      1.38
+  c       16   1444  1.90972         1.00611  0.542/0.578      1.42
+  c       32   1444  1.91039         1.00619  0.542/0.578      1.39
+  c       64   1444  1.91098         1.00624  0.541/0.578      1.33
+  best kappa 4 (total LL 1.90800); within 0.0005: [2, 4]; CHOSEN kappa 2 (smallest in tie)

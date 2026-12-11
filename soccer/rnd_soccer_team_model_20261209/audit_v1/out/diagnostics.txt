@@ -1,0 +1,49 @@
+1. TOTALS: is the 3+ miss a scoring bug? Recompute P(3+) for 5 random EPL matches with an independent Poisson+tau sum
+   EPL: study-style DC mean P(3+) 0.5196; plain independent-Poisson P(3+) at the same projected means 0.5196; observed 0.5439; Poisson(mean of ACTUAL totals) P(3+) 0.5388
+       mean projected total 2.778 vs actual 2.835; actual var 2.739 (Poisson would equal mean 2.835)
+   MLS: study-style DC mean P(3+) 0.5394; plain independent-Poisson P(3+) at the same projected means 0.5394; observed 0.5870; Poisson(mean of ACTUAL totals) P(3+) 0.5737
+       mean projected total 2.849 vs actual 2.986; actual var 3.069 (Poisson would equal mean 2.986)
+
+2. TOTALS: bias by league and season (pred 3+ minus obs 3+) and share of the miss that is 'level' (mean total too low)
+   EPL        bias -0.0244; seasons with pred<obs: 9/10; slope of actual on projected total 0.62; bias excl. most-biased season -0.0148
+   MLS        bias -0.0476; seasons with pred<obs: 8/8; slope of actual on projected total 0.63; bias excl. most-biased season -0.0407
+   LaLiga     bias -0.0082; seasons with pred<obs: 6/10; slope of actual on projected total 0.77; bias excl. most-biased season -0.0020
+   Bundesliga bias -0.0262; seasons with pred<obs: 9/10; slope of actual on projected total 0.73; bias excl. most-biased season -0.0208
+   SerieA     bias -0.0177; seasons with pred<obs: 8/10; slope of actual on projected total 0.56; bias excl. most-biased season -0.0071
+   Ligue1     bias -0.0247; seasons with pred<obs: 7/10; slope of actual on projected total 0.70; bias excl. most-biased season -0.0209
+
+3. NEWCOMERS (promoted / expansion clubs, first season in the league): predicted vs actual points per game, dc model
+   EPL        newcomer team-games 1140: expected pts/g 0.916 actual 0.904 (se 0.036); goals for pred 0.970 actual 0.996
+   LaLiga     newcomer team-games 1140: expected pts/g 1.023 actual 1.050 (se 0.036); goals for pred 1.010 actual 1.053
+   Bundesliga newcomer team-games 714: expected pts/g 0.938 actual 1.062 (se 0.047); goals for pred 1.092 actual 1.221
+   SerieA     newcomer team-games 1140: expected pts/g 0.905 actual 0.912 (se 0.035); goals for pred 1.001 actual 1.065
+   Ligue1     newcomer team-games 898: expected pts/g 0.986 actual 1.073 (se 0.041); goals for pred 1.033 actual 1.100
+   MLS        newcomer team-games 213: expected pts/g 1.169 actual 1.277 (se 0.094); goals for pred 1.215 actual 1.329
+   EPL matches with a newcomer (n 1080) LL a: 1.0597; others (n 2720): 1.0677
+   EPL matches with a newcomer (n 1080) LL b: 0.9368; others (n 2720): 0.9864
+   EPL matches with a newcomer (n 1080) LL c: 0.9263; others (n 2720): 0.9870
+   MLS matches with a newcomer (n 211) LL a: 1.0330; others (n 3394): 1.0593
+   MLS matches with a newcomer (n 211) LL b: 1.0167; others (n 3394): 1.0446
+   MLS matches with a newcomer (n 211) LL c: 1.0224; others (n 3394): 1.0453
+
+4. MLS by season: n, home goals, away goals, draw share, dLL of c vs a, dLL of b vs a
+   2019: n 408 home 1.79 away 1.25 draw 0.225  a 1.0263  dLL c +0.0213  dLL b +0.0177  dLL xG +0.0188
+   2020: n 256 home 1.68 away 1.19 draw 0.230  a 1.0443  dLL c +0.0145  dLL b +0.0194  dLL xG +0.0153
+   2021: n 459 home 1.64 away 1.15 draw 0.270  a 1.0576  dLL c +0.0252  dLL b +0.0256  dLL xG +0.0174
+   2022: n 476 home 1.75 away 1.21 draw 0.248  a 1.0489  dLL c +0.0014  dLL b -0.0005  dLL xG +0.0118
+   2023: n 493 home 1.69 away 1.07 draw 0.296  a 1.0568  dLL c +0.0047  dLL b +0.0065  dLL xG +0.0046
+   2024: n 493 home 1.74 away 1.41 draw 0.243  a 1.0738  dLL c +0.0061  dLL b +0.0134  dLL xG +0.0126
+   2025: n 510 home 1.64 away 1.36 draw 0.251  a 1.0761  dLL c +0.0232  dLL b +0.0204  dLL xG +0.0182
+   2026: n 510 home 1.84 away 1.41 draw 0.255  a 1.0651  dLL c +0.0158  dLL b +0.0185  dLL xG +0.0171
+   2020 games kept (non-bubble regular season): 256; per-team games range 15-23
+   2019: team games range 34-34, teams 24
+   2021: team games range 34-34, teams 27
+   2025: team games range 34-34, teams 30
+
+5. PROJECTED GOALS calibration (decile of projected team goals, pooled home+away rows), model c
+   EPL: Q1 n1520 proj 0.79 actual 0.85; Q2 n1520 proj 1.07 actual 1.12; Q3 n1520 proj 1.30 actual 1.37; Q4 n1520 proj 1.59 actual 1.59; Q5 n1520 proj 2.19 actual 2.17; slope 0.92
+       corr(projected, actual) c: 0.371; MAE c 0.923 vs baseline 1.010; RMSE c 1.180 vs baseline 1.262
+       Poisson log-lik per team-score: c -1.4719 vs baseline -1.5401
+   MLS: Q1 n1442 proj 0.96 actual 1.09; Q2 n1442 proj 1.16 actual 1.29; Q3 n1442 proj 1.38 actual 1.46; Q4 n1442 proj 1.64 actual 1.71; Q5 n1442 proj 1.99 actual 1.92; slope 0.80
+       corr(projected, actual) c: 0.244; MAE c 0.946 vs baseline 0.971; RMSE c 1.210 vs baseline 1.222
+       Poisson log-lik per team-score: c -1.5207 vs baseline -1.5298
