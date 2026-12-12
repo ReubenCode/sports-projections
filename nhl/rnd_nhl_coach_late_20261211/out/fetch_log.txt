@@ -1,0 +1,38 @@
+19851986: 1680 team-game rows, 840 games
+19861987: 1680 team-game rows, 840 games
+19871988: 1680 team-game rows, 840 games
+19881989: 1680 team-game rows, 840 games
+19891990: 1680 team-game rows, 840 games
+19901991: 1680 team-game rows, 840 games
+19911992: 1760 team-game rows, 880 games
+19921993: 2016 team-game rows, 1008 games
+19931994: 2184 team-game rows, 1092 games
+19941995: 1248 team-game rows, 624 games
+19951996: 2132 team-game rows, 1066 games
+19961997: 2132 team-game rows, 1066 games
+19971998: 2132 team-game rows, 1066 games
+19981999: 2214 team-game rows, 1107 games
+19992000: 2296 team-game rows, 1148 games
+20002001: 2460 team-game rows, 1230 games
+20012002: 2460 team-game rows, 1230 games
+20022003: 2460 team-game rows, 1230 games
+20032004: 2460 team-game rows, 1230 games
+19017 games 1985-86 .. 2003-04, 17876 right-rail files to fetch
+  1000/17876
+  2000/17876
+  3000/17876
+  4000/17876
+  5000/17876
+  6000/17876
+  7000/17876
+  8000/17876
+  9000/17876
+  10000/17876
+  11000/17876
+  12000/17876
+  13000/17876
+  14000/17876
+  15000/17876
+  16000/17876
+  17000/17876
+right-rail done

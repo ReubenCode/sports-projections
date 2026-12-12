@@ -1,0 +1,94 @@
+TRUE skill change 24->30: -11.31% (log per-60 at fixed role)
+
+--- synth A random roles, age drift 0.04, gamma -1.0 (role effect present): rows 8132, survivor pairs 6632 (24..29: 3300, same tier 2398), players 1353, range 19..37
+  S_all            W1 -21.33 [-23.4, -19.0]
+  S_stable         W1 -18.49 [-21.7, -14.9] | E +0.13 [+0.01, +0.26]
+  S_top_top        W1 -20.28 [-24.4, -15.1] | E +0.05 [-0.13, +0.28]
+  S_bottom_bottom  W1 -16.57 [-22.1, -11.4] | E +0.22 [+0.00, +0.45]
+  S_stable_toi10   W1 -12.85 [-18.8, -6.4] | E +0.40 [+0.14, +0.69]
+  S_U1             W1 -11.34 [-13.6, -9.1] | E +0.47 [+0.40, +0.55]
+  S_toigp          W1 +11.72 [+10.4, +13.4]
+  S_ptsgp          W1 -11.91 [-13.8, -9.6]
+  beta_U1_toi -1.022 [-1.081, -0.965] (true gamma -1.0)
+  labels: stable role explains little of the decline [leaning] | usage role explains some of the decline [leaning]
+  CHECK (a1) beta within 0.15 of gamma: OK; (a2) usage-adjusted W1 within 2 pts of truth: OK; (a3) role-stable closer to truth than all pairs: OK; (a4) the planted role effect moves the all-pairs W1 >= 2 pts from truth: OK
+
+--- synth B random roles, age drift 0.04, gamma 0 (no role effect): rows 8132, survivor pairs 6632 (24..29: 3300, same tier 2398), players 1353, range 19..37
+  S_all            W1 -11.30 [-13.5, -9.0]
+  S_stable         W1 -11.87 [-15.5, -8.3] | E -0.05 [-0.27, +0.18]
+  S_top_top        W1 -11.87 [-16.9, -6.9] | E -0.05 [-0.42, +0.33]
+  S_bottom_bottom  W1 -12.05 [-18.2, -7.3] | E -0.07 [-0.58, +0.32]
+  S_stable_toi10   W1 -11.43 [-16.9, -5.4] | E -0.01 [-0.49, +0.53]
+  S_U1             W1 -11.56 [-14.2, -9.1] | E -0.02 [-0.08, +0.03]
+  S_toigp          W1 +11.72 [+10.4, +13.4]
+  S_ptsgp          W1 -1.25 [-4.0, +1.9]
+  beta_U1_toi +0.028 [-0.029, +0.079] (true gamma 0.0)
+  labels: stable role explains little of the decline [leaning] | usage role explains little of the decline [sure]
+  CHECK (b1) |E role-stable| < 0.15: OK; (b2) |E usage| < 0.10: OK; (b3) all-pairs W1 within 2 pts of truth: OK
+
+--- synth C roles follow skill, gamma 0 (selection artefact only): rows 8132, survivor pairs 6632 (24..29: 3300, same tier 2374), players 1353, range 19..37
+  S_all            W1 -12.88 [-15.2, -10.6]
+  S_stable         W1 -10.99 [-14.4, -7.7] | E +0.15 [-0.05, +0.32]
+  S_top_top        W1 -11.65 [-15.8, -7.8] | E +0.10 [-0.13, +0.33]
+  S_bottom_bottom  W1 -8.83 [-15.5, -1.7] | E +0.31 [-0.22, +0.87]
+  S_stable_toi10   W1 -8.65 [-14.2, -3.1] | E +0.33 [-0.03, +0.71]
+  S_U1             W1 -12.95 [-15.2, -10.6] | E -0.00 [-0.04, +0.02]
+  S_toigp          W1 -6.16 [-7.3, -4.9]
+  S_ptsgp          W1 -17.95 [-20.4, -15.3]
+  beta_U1_toi -0.011 [-0.067, +0.040] (true gamma 0.0)
+  labels: stable role explains little of the decline [leaning] | usage role explains little of the decline [sure]
+  reported: artefact / bias vs truth: all-pairs -1.58, role-stable +0.32, usage-adjusted -1.64 pts
+
+--- synth D roles follow skill, gamma -1.0: rows 8132, survivor pairs 6632 (24..29: 3300, same tier 2374), players 1353, range 19..37
+  S_all            W1 -5.66 [-8.3, -3.1]
+  S_stable         W1 -8.49 [-11.5, -4.6] | E -0.50 [-1.33, +0.03]
+  S_top_top        W1 -8.59 [-13.0, -3.9] | E -0.52 [-1.60, +0.19]
+  S_bottom_bottom  W1 -8.41 [-15.0, +0.1] | E -0.49 [-1.86, +1.02]
+  S_stable_toi10   W1 -8.78 [-14.9, -3.3] | E -0.55 [-1.73, +0.32]
+  S_U1             W1 -11.72 [-13.7, -9.7] | E -1.07 [-2.31, -0.58]
+  S_toigp          W1 -6.16 [-7.3, -4.9]
+  S_ptsgp          W1 -11.76 [-13.8, -9.6]
+  beta_U1_toi -1.020 [-1.081, -0.955] (true gamma -1.0)
+  labels: stable holding role fixed makes the decline larger [leaning] | usage holding role fixed makes the decline larger [sure]
+  reported: artefact / bias vs truth: all-pairs +5.65, role-stable +2.82, usage-adjusted -0.41 pts
+
+--- synth E roles follow skill, gamma -0.3: rows 8132, survivor pairs 6632 (24..29: 3300, same tier 2374), players 1353, range 19..37
+  S_all            W1 -10.32 [-12.2, -8.6]
+  S_stable         W1 -9.34 [-12.4, -6.1] | E +0.09 [-0.13, +0.39]
+  S_top_top        W1 -9.53 [-13.5, -5.4] | E +0.08 [-0.21, +0.43]
+  S_bottom_bottom  W1 -7.77 [-14.9, +0.6] | E +0.25 [-0.43, +1.06]
+  S_stable_toi10   W1 -5.91 [-10.9, -0.7] | E +0.43 [-0.00, +0.93]
+  S_U1             W1 -11.86 [-13.6, -10.0] | E -0.15 [-0.21, -0.09]
+  S_toigp          W1 -6.16 [-7.3, -4.9]
+  S_ptsgp          W1 -15.66 [-17.4, -13.5]
+  beta_U1_toi -0.273 [-0.329, -0.210] (true gamma -0.3)
+  labels: stable role explains little of the decline [leaning] | usage role explains little of the decline [leaning]
+  reported: artefact / bias vs truth: all-pairs +0.99, role-stable +1.97, usage-adjusted -0.55 pts
+
+--- synth F minutes follow this season's results (luck included), gamma 0 (feedback artefact only): rows 8132, survivor pairs 6632 (24..29: 3300, same tier 2384), players 1353, range 19..37
+  S_all            W1 -12.08 [-14.1, -9.7]
+  S_stable         W1 -12.09 [-15.1, -8.4] | E -0.00 [-0.17, +0.23]
+  S_top_top        W1 -13.02 [-16.5, -9.0] | E -0.08 [-0.33, +0.16]
+  S_bottom_bottom  W1 -9.97 [-15.9, -2.9] | E +0.17 [-0.33, +0.72]
+  S_stable_toi10   W1 -13.66 [-18.0, -9.1] | E -0.13 [-0.47, +0.21]
+  S_U1             W1 -9.51 [-11.4, -7.1] | E +0.21 [+0.16, +0.29]
+  S_toigp          W1 -6.48 [-7.6, -5.1]
+  S_ptsgp          W1 -17.74 [-20.1, -14.8]
+  beta_U1_toi +0.431 [+0.385, +0.486] (true gamma 0.0)
+  labels: stable role explains little of the decline [leaning] | usage role explains some of the decline [leaning]
+  reported: artefact / bias vs truth: all-pairs -0.77, role-stable -0.78, usage-adjusted +1.80 pts
+
+--- synth G minutes follow this season's results, gamma -0.5: rows 8132, survivor pairs 6632 (24..29: 3300, same tier 2384), players 1353, range 19..37
+  S_all            W1 -8.96 [-11.4, -6.8]
+  S_stable         W1 -9.28 [-13.3, -5.7] | E -0.04 [-0.34, +0.28]
+  S_top_top        W1 -11.20 [-15.1, -6.7] | E -0.25 [-0.56, +0.21]
+  S_bottom_bottom  W1 -4.41 [-11.7, +2.7] | E +0.51 [-0.33, +1.27]
+  S_stable_toi10   W1 -9.87 [-14.4, -4.5] | E -0.10 [-0.59, +0.45]
+  S_U1             W1 -9.22 [-11.5, -7.0] | E -0.03 [-0.08, +0.01]
+  S_toigp          W1 -6.48 [-7.6, -5.1]
+  S_ptsgp          W1 -14.93 [-17.4, -12.5]
+  beta_U1_toi -0.044 [-0.113, +0.021] (true gamma -0.5)
+  labels: stable role explains little of the decline [leaning] | usage role explains little of the decline [sure]
+  reported: artefact / bias vs truth: all-pairs +2.35, role-stable +2.03, usage-adjusted +2.09 pts
+
+SYNTH MUST-CHECKS: ALL OK

@@ -1,0 +1,19 @@
+TRUE W1 (24->30) for the declining metric: -7.69%; LQ falls -5.82% over the same window
+
+--- (a) beta 0.6: pairs 22478, range 19..36
+  beta_hat 0.593 [+0.537, +0.649] | raw W1 -11.64 [-12.59, -10.86] | adjusted W1 -8.46 [-9.42, -7.61] | true -7.69
+  CHECK beta within 0.1: OK; adjusted within 1.5 of truth: OK; raw further from truth than adjusted: OK
+
+--- (b) beta 0: pairs 22544, range 19..36
+  beta_hat -0.013 [-0.073, +0.048] | raw W1 -8.68 [-9.60, -7.91] | adjusted W1 -8.75 [-9.69, -7.97] | true -7.69
+  CHECK adjusted within 1.0 of raw: OK
+
+--- (c) flat FA: pairs 22419, range 19..36
+  beta_hat 0.018 [+0.006, +0.029] | raw W1 +0.08 [-0.14, +0.26] | adjusted W1 +0.18 [-0.04, +0.42] | true 0.00
+  CHECK Q1 label on flat FA = holds: holds OK
+
+--- (d) endogenous, beta 0 (reported): pairs 22421, range 19..36
+  beta_hat 0.017 [-0.024, +0.072] | raw W1 -7.59 [-8.45, -6.56] | adjusted W1 -7.50 [-8.32, -6.49] | true -7.69
+  reported: the adjustment moves W1 from -7.59 to -7.50 although linemates have no effect (true -7.69): over-correction +0.19 points
+
+SYNTH MUST-CHECKS: ALL OK

@@ -1,0 +1,171 @@
+19851986: 840 games, 1680 team-games, 21 teams, games per team [80], coach missing on 0, dates 1985-10-10 .. 1986-04-06
+19861987: 840 games, 1680 team-games, 21 teams, games per team [80], coach missing on 0, dates 1986-10-09 .. 1987-04-05
+19871988: 840 games, 1680 team-games, 21 teams, games per team [80], coach missing on 0, dates 1987-10-08 .. 1988-04-03
+19881989: 840 games, 1680 team-games, 21 teams, games per team [80], coach missing on 0, dates 1988-10-06 .. 1989-04-02
+19891990: 840 games, 1680 team-games, 21 teams, games per team [80], coach missing on 0, dates 1989-10-05 .. 1990-04-01
+19901991: 840 games, 1680 team-games, 21 teams, games per team [80], coach missing on 0, dates 1990-10-04 .. 1991-03-31
+19911992: 880 games, 1760 team-games, 22 teams, games per team [80], coach missing on 0, dates 1991-10-03 .. 1992-04-16
+19921993: 1008 games, 2016 team-games, 24 teams, games per team [84], coach missing on 0, dates 1992-10-06 .. 1993-04-16
+19931994: 1092 games, 2184 team-games, 26 teams, games per team [84], coach missing on 0, dates 1993-10-05 .. 1994-04-14
+19941995: 624 games, 1248 team-games, 26 teams, games per team [48], coach missing on 0, dates 1995-01-20 .. 1995-05-03
+19951996: 1066 games, 2132 team-games, 26 teams, games per team [82], coach missing on 0, dates 1995-10-06 .. 1996-04-14
+19961997: 1066 games, 2132 team-games, 26 teams, games per team [82], coach missing on 0, dates 1996-10-04 .. 1997-04-13
+19971998: 1066 games, 2132 team-games, 26 teams, games per team [82], coach missing on 0, dates 1997-10-01 .. 1998-04-19
+19981999: 1107 games, 2214 team-games, 27 teams, games per team [82], coach missing on 0, dates 1998-10-09 .. 1999-04-18
+19992000: 1148 games, 2296 team-games, 28 teams, games per team [82], coach missing on 0, dates 1999-10-01 .. 2000-04-09
+20002001: 1230 games, 2460 team-games, 30 teams, games per team [82], coach missing on 0, dates 2000-10-04 .. 2001-04-08
+20012002: 1230 games, 2460 team-games, 30 teams, games per team [82], coach missing on 0, dates 2001-10-03 .. 2002-04-14
+20022003: 1230 games, 2460 team-games, 30 teams, games per team [82], coach missing on 0, dates 2002-10-09 .. 2003-04-06
+20032004: 1230 games, 2460 team-games, 30 teams, games per team [82], coach missing on 0, dates 2003-10-08 .. 2004-04-04
+
+raw spellings that normalize to one name: {}
+all normalized coach names 1985-86 .. 2003-04 (142): al arbour, al macneil, al sims, alain vigneault, alpo suhonen, andre savard, andy murray, barry long, barry melrose, barry smith/dave lewis, barry trotz, bill barber, bill dineen, bill stewart, bob berry, bob gainey, bob hartley, bob johnson, bob mccammon, bob murdoch, bob plager, bob pulford, bobby francis, brad park, brian sutter, bruce cassidy, bryan murray, bryan trottier, butch goring, cap raeder, claude julien, colin campbell, craig hartsburg, craig mactavish, craig patrick, craig ramsay, curt fraser, dan maloney, darryl sutter, dave allison, dave chambers, dave king, dave lewis, dave tippett, dirk graham, don hay, don waddell, doug carpenter, doug maclean, doug risebrough, duane sutter, ed olczyk, eddie johnston, gene ubriaco, george armstrong, george burnett, george kingston, gerard gallant, glen hanlon, glen sather, glen sonmor, greg gilbert, guy charron, harry neale, herb brooks, ivan hlinka, jack evans, jacques demers, jacques laperriere, jacques lemaire, jacques martin, jean perron, jim schoenfeld, jim wiley, jimmy roberts, joel quenneville, john brophy, john cunniff, john ferguson, john muckler, john paddock, john torchetti, john tortorella, ken hitchcock, kevin constantine, kevin lowe, larry pleau, larry robinson, lindy ruff, lorne henning, lorne molleken, marc crawford, mario tremblay, michel bergeron, michel therrien, mike babcock, mike keenan, mike kitchen, mike milbury, mike murphy, mike o connell, mike sullivan, nick beverley, pat burns, pat quinn, paul holmgren, paul maurice, peter laviolette, phil esposito, pierre creamer, pierre mcguire, pierre page, rick bowness, rick dudley, rick kehoe, rick ley, rick paterson, rick wilson, robbie ftorek, roger neilson, rogie vachon, ron lapointe, ron low, ron smith, ron wilson, scotty bowman, steve kasper, steve ludzik, steve stirling, ted green, ted nolan, ted sator, terry crisp, terry murray, terry o reilly, terry simpson, tom mcvie, tom renney, tom watt, tom webster, tony granato, wayne cashman
+same surname, different normalized name (checked by hand): {"murray": ["andy murray", "bryan murray", "terry murray"], "lewis": ["barry smith/dave lewis", "dave lewis"], "sutter": ["brian sutter", "darryl sutter", "duane sutter"], "wilson": ["rick wilson", "ron wilson"]}
+
+candidate changes 98: fill-ins (regular coach returned) 1, mid-season changes 97
+
+19851986:
+  BUF after game 43/80 (1986-01-15, new coach from 1986-01-17): Jim Schoenfeld (43 g) -> Scotty Bowman  [in test]
+  DET after game 35/80 (1985-12-29, new coach from 1985-12-31): Harry Neale (35 g) -> Brad Park  [in test]
+  WIN after game 66/80 (1986-03-03, new coach from 1986-03-05): Barry Long (66 g) -> John Ferguson  [fewer than 20 games after]
+
+19861987:
+  NYR after game 19/80 (1986-11-19, new coach from 1986-11-21): Ted Sator (19 g) -> Phil Esposito  [fewer than 20 games before]
+  NYR after game 48/80 (1987-01-23, new coach from 1987-01-26): Tom Webster (18 g) -> Phil Esposito  FILL-IN inside phil esposito
+  BOS after game 13/80 (1986-11-05, new coach from 1986-11-08): Butch Goring (13 g) -> Terry O'Reilly  [fewer than 20 games before]
+  BUF after game 12/80 (1986-11-02, new coach from 1986-11-05): Scotty Bowman (12 g) -> Craig Ramsay  [fewer than 20 games before]
+  BUF after game 33/80 (1986-12-20, new coach from 1986-12-23): Craig Ramsay (21 g) -> Ted Sator  [in test]
+  LAK after game 42/80 (1987-01-08, new coach from 1987-01-10): Pat Quinn (42 g) -> Mike Murphy  [in test]
+  MNS after game 78/80 (1987-03-30, new coach from 1987-04-01): Lorne Henning (78 g) -> Glen Sonmor  [fewer than 20 games after]
+
+19871988:
+  NJD after game 50/80 (1988-01-25, new coach from 1988-01-28): Doug Carpenter (50 g) -> Jim Schoenfeld  [in test]
+  LAK after game 27/80 (1987-12-05, new coach from 1987-12-06): Mike Murphy (27 g) -> Rogie Vachon  [in test]
+  LAK after game 28/80 (1987-12-06, new coach from 1987-12-09): Rogie Vachon (1 g) -> Robbie Ftorek  [outgoing coach coached fewer than 20 games before the change]
+  QUE after game 24/80 (1987-12-03, new coach from 1987-12-05): Andre Savard (24 g) -> Ron Lapointe  [in test]
+  HFD after game 54/80 (1988-02-06, new coach from 1988-02-07): Jack Evans (54 g) -> Larry Pleau  [in test]
+
+19881989:
+  NYI after game 27/80 (1988-12-06, new coach from 1988-12-09): Terry Simpson (27 g) -> Al Arbour  [in test]
+  NYR after game 78/80 (1989-03-29, new coach from 1989-04-01): Michel Bergeron (78 g) -> Phil Esposito  [fewer than 20 games after]
+  TOR after game 33/80 (1988-12-17, new coach from 1988-12-19): John Brophy (33 g) -> George Armstrong  [in test]
+  QUE after game 33/80 (1988-12-15, new coach from 1988-12-17): Ron Lapointe (33 g) -> Jean Perron  [in test]
+  WIN after game 52/80 (1989-02-05, new coach from 1989-02-09): Dan Maloney (52 g) -> Rick Bowness  [in test]
+
+19891990:
+  NJD after game 14/80 (1989-11-04, new coach from 1989-11-08): Jim Schoenfeld (14 g) -> John Cunniff  [fewer than 20 games before]
+  PIT after game 26/80 (1989-12-02, new coach from 1989-12-06): Gene Ubriaco (26 g) -> Craig Patrick  [in test]
+  WSH after game 46/80 (1990-01-13, new coach from 1990-01-16): Bryan Murray (46 g) -> Terry Murray  [in test]
+
+19901991:
+  NJD after game 67/80 (1991-03-03, new coach from 1991-03-05): John Cunniff (67 g) -> Tom McVie  [fewer than 20 games after]
+  TOR after game 11/80 (1990-10-25, new coach from 1990-10-27): Doug Carpenter (11 g) -> Tom Watt  [fewer than 20 games before]
+  VAN after game 54/80 (1991-01-31, new coach from 1991-02-02): Bob McCammon (54 g) -> Pat Quinn  [in test]
+
+19911992:
+  PHI after game 24/80 (1991-12-02, new coach from 1991-12-05): Paul Holmgren (24 g) -> Bill Dineen  [in test]
+  BUF after game 28/80 (1991-12-11, new coach from 1991-12-13): Rick Dudley (28 g) -> John Muckler  [in test]
+  CGY after game 64/80 (1992-03-01, new coach from 1992-03-03): Doug Risebrough (64 g) -> Guy Charron  [fewer than 20 games after]
+  QUE after game 18/80 (1991-11-16, new coach from 1991-11-18): Dave Chambers (18 g) -> Pierre Page  [fewer than 20 games before]
+
+19921993:
+  NYR after game 40/84 (1993-01-02, new coach from 1993-01-04): Roger Neilson (40 g) -> Ron Smith  [in test]
+  STL after game 11/84 (1992-10-29, new coach from 1992-10-31): Bob Plager (11 g) -> Bob Berry  [fewer than 20 games before]
+
+19931994:
+  WSH after game 47/84 (1994-01-25, new coach from 1994-01-27): Terry Murray (47 g) -> Jim Schoenfeld  [in test]
+  EDM after game 24/84 (1993-11-24, new coach from 1993-11-27): Ted Green (24 g) -> Glen Sather  [in test]
+  HFD after game 17/84 (1993-11-13, new coach from 1993-11-17): Paul Holmgren (17 g) -> Pierre McGuire  [fewer than 20 games before]
+
+19941995:
+  EDM after game 35/48 (1995-04-05, new coach from 1995-04-07): George Burnett (35 g) -> Ron Low  [fewer than 20 games after]
+  LAK after game 41/48 (1995-04-19, new coach from 1995-04-21): Barry Melrose (41 g) -> Rogie Vachon  [fewer than 20 games after]
+  WIN after game 33/48 (1995-04-01, new coach from 1995-04-05): John Paddock (33 g) -> Terry Simpson  [fewer than 20 games after]
+
+19951996:
+  MTL after game  4/82 (1995-10-14, new coach from 1995-10-20): Jacques Demers (4 g) -> Jacques Laperriere  [fewer than 20 games before]
+  MTL after game  5/82 (1995-10-20, new coach from 1995-10-21): Jacques Laperriere (1 g) -> Mario Tremblay  [fewer than 20 games before]
+  OTT after game 19/82 (1995-11-19, new coach from 1995-11-22): Rick Bowness (19 g) -> Dave Allison  [fewer than 20 games before]
+  OTT after game 44/82 (1996-01-22, new coach from 1996-01-24): Dave Allison (25 g) -> Jacques Martin  [in test]
+  TOR after game 65/82 (1996-03-03, new coach from 1996-03-06): Pat Burns (65 g) -> Nick Beverley  [fewer than 20 games after]
+  VAN after game 76/82 (1996-03-27, new coach from 1996-03-29): Rick Ley (76 g) -> Pat Quinn  [fewer than 20 games after]
+  DAL after game 39/82 (1996-01-08, new coach from 1996-01-10): Bob Gainey (39 g) -> Ken Hitchcock  [in test]
+  SJS after game 25/82 (1995-12-01, new coach from 1995-12-02): Kevin Constantine (25 g) -> Jim Wiley  [in test]
+  HFD after game 12/82 (1995-11-05, new coach from 1995-11-07): Paul Holmgren (12 g) -> Paul Maurice  [fewer than 20 games before]
+
+19961997:
+  NYI after game 46/82 (1997-01-22, new coach from 1997-01-24): Mike Milbury (46 g) -> Rick Bowness  [in test]
+  PIT after game 62/82 (1997-03-01, new coach from 1997-03-04): Eddie Johnston (62 g) -> Craig Patrick  [in test]
+  STL after game 33/82 (1996-12-17, new coach from 1996-12-19): Mike Keenan (33 g) -> Jimmy Roberts  [in test]
+  STL after game 42/82 (1997-01-05, new coach from 1997-01-07): Jimmy Roberts (9 g) -> Joel Quenneville  [outgoing coach coached fewer than 20 games before the change]
+
+19971998:
+  NYI after game 63/82 (1998-03-10, new coach from 1998-03-12): Rick Bowness (63 g) -> Mike Milbury  [fewer than 20 games after]
+  NYR after game 57/82 (1998-02-07, new coach from 1998-02-26): Colin Campbell (57 g) -> John Muckler  [in test]
+  PHI after game 61/82 (1998-03-08, new coach from 1998-03-10): Wayne Cashman (61 g) -> Roger Neilson  [in test]
+  FLA after game 23/82 (1997-11-23, new coach from 1997-11-26): Doug MacLean (23 g) -> Bryan Murray  [in test]
+  TBL after game 11/82 (1997-10-24, new coach from 1997-10-26): Terry Crisp (11 g) -> Rick Paterson  [fewer than 20 games before]
+  TBL after game 17/82 (1997-11-11, new coach from 1997-11-14): Rick Paterson (6 g) -> Jacques Demers  [fewer than 20 games before]
+  VAN after game 19/82 (1997-11-12, new coach from 1997-11-14): Tom Renney (19 g) -> Mike Keenan  [fewer than 20 games before]
+
+19981999:
+  NYI after game 45/82 (1999-01-20, new coach from 1999-01-21): Mike Milbury (45 g) -> Bill Stewart  [in test]
+  CHI after game 59/82 (1999-02-21, new coach from 1999-02-24): Dirk Graham (59 g) -> Lorne Molleken  [in test]
+  DET after game  5/82 (1998-10-21, new coach from 1998-10-23): Barry Smith/Dave Lewis (5 g) -> Scotty Bowman  [fewer than 20 games before]
+  VAN after game 45/82 (1999-01-19, new coach from 1999-01-28): Mike Keenan (45 g) -> Marc Crawford  [in test]
+
+19992000:
+  NJD after game 74/82 (2000-03-21, new coach from 2000-03-24): Robbie Ftorek (74 g) -> Larry Robinson  [fewer than 20 games after]
+  NYR after game 78/82 (2000-03-27, new coach from 2000-04-01): John Muckler (78 g) -> John Tortorella  [fewer than 20 games after]
+  PIT after game 25/82 (1999-12-07, new coach from 1999-12-09): Kevin Constantine (25 g) -> Herb Brooks  [in test]
+  CHI after game 24/82 (1999-11-30, new coach from 1999-12-03): Lorne Molleken (24 g) -> Bob Pulford  [in test]
+
+20002001:
+  NYI after game 65/82 (2001-03-03, new coach from 2001-03-05): Butch Goring (65 g) -> Lorne Henning  [fewer than 20 games after]
+  PHI after game 28/82 (2000-12-08, new coach from 2000-12-10): Craig Ramsay (28 g) -> Bill Barber  [in test]
+  BOS after game  8/82 (2000-10-20, new coach from 2000-10-26): Pat Burns (8 g) -> Mike Keenan  [fewer than 20 games before]
+  MTL after game 20/82 (2000-11-18, new coach from 2000-11-21): Alain Vigneault (20 g) -> Michel Therrien  [in test]
+  FLA after game 36/82 (2000-12-27, new coach from 2000-12-29): Terry Murray (36 g) -> Duane Sutter  [in test]
+  TBL after game 39/82 (2001-01-04, new coach from 2001-01-07): Steve Ludzik (39 g) -> John Tortorella  [in test]
+  CGY after game 68/82 (2001-03-11, new coach from 2001-03-14): Don Hay (68 g) -> Greg Gilbert  [fewer than 20 games after]
+  ANA after game 33/82 (2000-12-13, new coach from 2000-12-15): Craig Hartsburg (33 g) -> Guy Charron  [in test]
+
+20012002:
+  NJD after game 51/82 (2002-01-26, new coach from 2002-01-29): Larry Robinson (51 g) -> Kevin Constantine  [in test]
+  PIT after game  4/82 (2001-10-14, new coach from 2001-10-16): Ivan Hlinka (4 g) -> Rick Kehoe  [fewer than 20 games before]
+  OTT after game 80/82 (2002-04-09, new coach from 2002-04-11): Jacques Martin (80 g) -> Roger Neilson  [fewer than 20 games after]
+  FLA after game 26/82 (2001-12-01, new coach from 2001-12-05): Duane Sutter (26 g) -> Mike Keenan  [in test]
+  DAL after game 50/82 (2002-01-23, new coach from 2002-01-25): Ken Hitchcock (50 g) -> Rick Wilson  [in test]
+
+20022003:
+  NYR after game 54/82 (2003-01-28, new coach from 2003-01-30): Bryan Trottier (54 g) -> Glen Sather  [in test]
+  BOS after game 73/82 (2003-03-18, new coach from 2003-03-21): Robbie Ftorek (73 g) -> Mike O'Connell  [fewer than 20 games after]
+  MTL after game 46/82 (2003-01-16, new coach from 2003-01-18): Michel Therrien (46 g) -> Claude Julien  [in test]
+  ATL after game 33/82 (2002-12-23, new coach from 2002-12-27): Curt Fraser (33 g) -> Don Waddell  [in test]
+  ATL after game 43/82 (2003-01-13, new coach from 2003-01-15): Don Waddell (10 g) -> Bob Hartley  [outgoing coach coached fewer than 20 games before the change]
+  CGY after game 25/82 (2002-12-01, new coach from 2002-12-03): Greg Gilbert (25 g) -> Al MacNeil  [in test]
+  CGY after game 36/82 (2002-12-27, new coach from 2002-12-29): Al MacNeil (11 g) -> Darryl Sutter  [outgoing coach coached fewer than 20 games before the change]
+  COL after game 31/82 (2002-12-16, new coach from 2002-12-19): Bob Hartley (31 g) -> Tony Granato  [in test]
+  SJS after game 24/82 (2002-11-30, new coach from 2002-12-03): Darryl Sutter (24 g) -> Cap Raeder  [in test]
+  SJS after game 25/82 (2002-12-03, new coach from 2002-12-06): Cap Raeder (1 g) -> Ron Wilson  [outgoing coach coached fewer than 20 games before the change]
+  CBJ after game 40/82 (2003-01-06, new coach from 2003-01-08): Dave King (40 g) -> Doug MacLean  [in test]
+
+20032004:
+  NYR after game 62/82 (2004-02-23, new coach from 2004-02-26): Glen Sather (62 g) -> Tom Renney  [in test]
+  CAR after game 30/82 (2003-12-14, new coach from 2003-12-18): Paul Maurice (30 g) -> Peter Laviolette  [in test]
+  FLA after game 15/82 (2003-11-08, new coach from 2003-11-11): Mike Keenan (15 g) -> Rick Dudley  [fewer than 20 games before]
+  FLA after game 55/82 (2004-02-04, new coach from 2004-02-10): Rick Dudley (40 g) -> John Torchetti  [in test]
+  WSH after game 28/82 (2003-12-08, new coach from 2003-12-11): Bruce Cassidy (28 g) -> Glen Hanlon  [in test]
+  STL after game 61/82 (2004-02-22, new coach from 2004-02-26): Joel Quenneville (61 g) -> Mike Kitchen  [in test]
+  PHX after game 62/82 (2004-02-23, new coach from 2004-02-25): Bobby Francis (62 g) -> Rick Bowness  [in test]
+  CBJ after game 37/82 (2003-12-31, new coach from 2004-01-02): Doug MacLean (37 g) -> Gerard Gallant  [in test]
+
+=== eligibility for the N = 20 test (game numbers only)
+status of the mid-season changes: {'in test': 56, 'fewer than 20 games after': 17, 'fewer than 20 games before': 19, 'outgoing coach coached fewer than 20 games before the change': 5}
+in test: 56; early (games 20-41): 32; late (games 42+): 24
+late changes by game of change: [42, 43, 44, 45, 45, 46, 46, 46, 47, 50, 50, 51, 52, 54, 54, 54, 55, 57, 59, 61, 61, 62, 62, 62]
+late changes whose after window ends at or before game 74 (k + 20 <= 74): 16; ends at game 75 or later: 8
+in test per season: {'19851986': 2, '19861987': 2, '19871988': 4, '19881989': 4, '19891990': 2, '19901991': 1, '19911992': 2, '19921993': 1, '19931994': 2, '19951996': 3, '19961997': 3, '19971998': 3, '19981999': 3, '19992000': 2, '20002001': 5, '20012002': 3, '20022003': 7, '20032004': 7}
+late per season: {'19851986': 1, '19861987': 1, '19871988': 2, '19881989': 1, '19891990': 1, '19901991': 1, '19931994': 1, '19951996': 1, '19961997': 2, '19971998': 2, '19981999': 3, '20012002': 2, '20022003': 2, '20032004': 4}
+  1985-86..1998-99 (no OT-loss point): in test 32, early 16, late 16
+  1999-00..2003-04 (OT-loss point, 4-on-4 OT): in test 24, early 16, late 8

@@ -1,0 +1,80 @@
+PREREG sha256 1f8b28a47335f5f4b27f094e28337a52c473d3319964cef39e6e56ada3ddb870
+1985-86 .. 2003-04: mid-season changes (fill-ins removed) 97; in the N = 20 test 56; excluded {'fewer than 20 games after (in season / played so far)': 17, 'fewer than 20 games before': 19, 'outgoing coach coached fewer than 20 games before the change': 5}
+control pool: 18266 team positions from 476 team-seasons (1985-86 .. 2003-04)
+
+=== PRIMARY (prereg): same-season controls, K = 5, N = 20, 1985-86 .. 2003-04
+-- primary
+   points %           early (games 20-41) n= 32  +1.69 [ -2.45,  +5.92] | late (games 42+) n= 24  -0.85 [ -5.42,  +3.79] | late - early  -2.54 [ -8.49,  +3.77]
+   goal diff / game   early (games 20-41) n= 32  +0.07 [ -0.20,  +0.35] | late (games 42+) n= 24  -0.03 [ -0.31,  +0.24] | late - early  -0.11 [ -0.48,  +0.29]
+      match quality early: changes before-window pts% 35.5, season pts% 37.3 | controls 38.5, 40.3 | raw change: changes +11.33, controls +9.64 | mean z-distance 0.55 | controls that changed coach in their after window 11.2%
+      match quality late : changes before-window pts% 39.2, season pts% 45.1 | controls 42.1, 45.7 | raw change: changes +6.87, controls +7.73 | mean z-distance 0.47 | controls that changed coach in their after window 8.3%
+
+PASS RULE: late - early (points %) CI lower bound > 0 AND late gap CI lower bound > 0 -> FAIL
+   late - early -2.54 [-8.49, +3.77]; late -0.85 [-5.42, +3.79] (n 24); early +1.69 [-2.45, +5.92] (n 32)
+   minimum detectable difference (2.8 x bootstrap SE of the difference): points % 8.81, goal diff / game 0.55
+
+=== SENSITIVITIES (prereg; none changes the verdict)
+-- 12/10 primary spec: cross-season pool 1985-2004, +-5 games
+   points %           early (games 20-41) n= 32  +3.53 [ -0.95,  +7.89] | late (games 42+) n= 24  -1.25 [ -5.15,  +2.60] | late - early  -4.78 [-10.78,  +0.93]
+   goal diff / game   early (games 20-41) n= 32  +0.19 [ -0.04,  +0.44] | late (games 42+) n= 24  +0.00 [ -0.29,  +0.30] | late - early  -0.19 [ -0.57,  +0.20]
+      match quality early: changes before-window pts% 35.5, season pts% 37.3 | controls 35.8, 37.3 | raw change: changes +11.33, controls +7.80 | mean z-distance 0.06 | controls that changed coach in their after window 8.8%
+      match quality late : changes before-window pts% 39.2, season pts% 45.1 | controls 39.5, 45.1 | raw change: changes +6.87, controls +8.12 | mean z-distance 0.08 | controls that changed coach in their after window 8.3%
+-- same-season, K = 10
+   points %           early (games 20-41) n= 32  +1.45 [ -2.46,  +5.59] | late (games 42+) n= 24  +0.25 [ -3.69,  +4.23] | late - early  -1.20 [ -6.81,  +4.60]
+   goal diff / game   early (games 20-41) n= 32  +0.10 [ -0.15,  +0.37] | late (games 42+) n= 24  +0.01 [ -0.25,  +0.26] | late - early  -0.09 [ -0.46,  +0.28]
+      match quality early: changes before-window pts% 35.5, season pts% 37.3 | controls 40.4, 42.4 | raw change: changes +11.33, controls +9.88 | mean z-distance 0.87 | controls that changed coach in their after window 9.1%
+      match quality late : changes before-window pts% 39.2, season pts% 45.1 | controls 43.1, 46.0 | raw change: changes +6.87, controls +6.62 | mean z-distance 0.71 | controls that changed coach in their after window 7.1%
+-- same-season, strict pool (same coach through the after window)
+   points %           early (games 20-41) n= 32  +0.69 [ -3.69,  +5.27] | late (games 42+) n= 24  -1.85 [ -6.04,  +2.67] | late - early  -2.54 [ -8.52,  +3.72]
+   goal diff / game   early (games 20-41) n= 32  +0.02 [ -0.27,  +0.30] | late (games 42+) n= 24  -0.07 [ -0.32,  +0.18] | late - early  -0.09 [ -0.46,  +0.29]
+      match quality early: changes before-window pts% 35.5, season pts% 37.3 | controls 39.0, 40.7 | raw change: changes +11.33, controls +10.64 | mean z-distance 0.60 | controls that changed coach in their after window 0.0%
+      match quality late : changes before-window pts% 39.2, season pts% 45.1 | controls 42.3, 45.6 | raw change: changes +6.87, controls +8.73 | mean z-distance 0.51 | controls that changed coach in their after window 0.0%
+
+=== MECHANISM (descriptive): late changes whose after window ends by game 74 vs at game 75 or later
+   after window ends by game 74 (k + 20 <= 74): points % n= 16  -0.44 [ -5.25,  +4.41] | goal diff / game n= 16  -0.12 [ -0.47,  +0.23]
+   after window ends at game 75+ (k + 20 >= 75): points % n=  8  -1.69 [-10.63,  +7.25] | goal diff / game n=  8  +0.14 [ -0.31,  +0.59]
+
+=== ERA SPLIT inside 1985-2004 (descriptive; points scale differs between the two eras, controls are same-season)
+   1985-86..1998-99 (no OT-loss point): early n= 16  +1.72 [ -4.19,  +8.00] | late n= 16  -2.09 [ -7.25,  +3.60]
+   1999-00..2003-04 (OT-loss point): early n= 16  +1.66 [ -3.63,  +7.19] | late n=  8  +1.63 [ -7.19,  +9.25]
+
+=== SECONDARY: overall bounce beyond control, 1985-86 .. 2003-04 (all in-test changes; B = 10,000 as in 12/10)
+-- same-season controls (primary spec)
+   points %                   n= 56  beyond control  +0.60 [ -2.44,  +3.80]
+       changes: before 37.10 -> after 46.52 (change +9.42) | matched controls: before 40.04 -> after 48.87 (change +8.82)
+       match quality: changes pre-window pts% 37.1, season pts% 40.6 | controls 40.0, 42.6 | mean z-distance 0.52 | controls that changed coach inside their after window 10.0%
+   goal diff / game           n= 56  beyond control  +0.03 [ -0.16,  +0.22]
+       changes: before -0.77 -> after -0.30 (change +0.47) | matched controls: before -0.59 -> after -0.15 (change +0.44)
+       match quality: changes pre-window pts% 37.1, season pts% 40.6 | controls 40.0, 42.6 | mean z-distance 0.52 | controls that changed coach inside their after window 10.0%
+-- 12/10 primary spec (cross-season)
+   points %                   n= 56  beyond control  +1.48 [ -1.55,  +4.58]
+       changes: before 37.10 -> after 46.52 (change +9.42) | matched controls: before 37.39 -> after 45.33 (change +7.94)
+       match quality: changes pre-window pts% 37.1, season pts% 40.6 | controls 37.4, 40.6 | mean z-distance 0.07 | controls that changed coach inside their after window 8.6%
+   goal diff / game           n= 56  beyond control  +0.11 [ -0.08,  +0.29]
+       changes: before -0.77 -> after -0.30 (change +0.47) | matched controls: before -0.72 -> after -0.36 (change +0.36)
+       match quality: changes pre-window pts% 37.1, season pts% 40.6 | controls 37.4, 40.6 | mean z-distance 0.07 | controls that changed coach inside their after window 8.6%
+   (12/10, 2005-26, cross-season spec: points % +4.65 [+1.46, +7.81], goal diff +0.29 [+0.12, +0.46], n 63)
+
+=== DISCOVERY DATA 2005-26 (already used to find the lead; descriptive)
+-- 2005-26, same-season controls (this test's primary spec)
+   points %           early (games 20-41) n= 42  +1.93 [ -2.16,  +6.05] | late (games 42+) n= 21 +12.38 [ +8.17, +16.38] | late - early +10.45 [ +4.48, +16.20]
+   goal diff / game   early (games 20-41) n= 42  +0.18 [ -0.02,  +0.38] | late (games 42+) n= 21  +0.69 [ +0.46,  +0.94] | late - early  +0.51 [ +0.21,  +0.82]
+      match quality early: changes before-window pts% 43.2, season pts% 44.8 | controls 45.4, 46.6 | raw change: changes +9.46, controls +7.54 | mean z-distance 0.46 | controls that changed coach in their after window 9.0%
+      match quality late : changes before-window pts% 41.3, season pts% 49.8 | controls 43.8, 49.7 | raw change: changes +22.38, controls +10.00 | mean z-distance 0.45 | controls that changed coach in their after window 4.8%
+-- 2005-26, 12/10 primary spec (reproduces +11.83 / +1.06)
+   points %           early (games 20-41) n= 42  +1.06 [ -2.76,  +4.91] | late (games 42+) n= 21 +11.83 [ +7.40, +15.91] | late - early +10.77 [ +4.92, +16.25]
+   goal diff / game   early (games 20-41) n= 42  +0.08 [ -0.11,  +0.27] | late (games 42+) n= 21  +0.71 [ +0.45,  +0.95] | late - early  +0.64 [ +0.32,  +0.93]
+      match quality early: changes before-window pts% 43.2, season pts% 44.8 | controls 43.3, 44.8 | raw change: changes +9.46, controls +8.40 | mean z-distance 0.04 | controls that changed coach in their after window 5.7%
+      match quality late : changes before-window pts% 41.3, season pts% 49.8 | controls 41.5, 50.0 | raw change: changes +22.38, controls +10.55 | mean z-distance 0.07 | controls that changed coach in their after window 7.6%
+
+=== COMBINED 1985-2026 (INCLUDES THE DISCOVERY DATA; each era matched within itself; descriptive)
+-- combined, same-season controls
+   points %           early (games 20-41) n= 74  +1.82 [ -0.99,  +4.85] | late (games 42+) n= 45  +5.32 [ +1.76,  +8.90] | late - early  +3.50 [ -1.06,  +8.05]
+   goal diff / game   early (games 20-41) n= 74  +0.13 [ -0.02,  +0.30] | late (games 42+) n= 45  +0.30 [ +0.10,  +0.51] | late - early  +0.17 [ -0.10,  +0.44]
+-- combined, 12/10 primary spec (cross-season within each era)
+   points %           early (games 20-41) n= 74  +2.13 [ -0.67,  +5.05] | late (games 42+) n= 45  +4.86 [ +1.54,  +8.22] | late - early  +2.73 [ -1.80,  +7.19]
+   goal diff / game   early (games 20-41) n= 74  +0.13 [ -0.02,  +0.28] | late (games 42+) n= 45  +0.33 [ +0.12,  +0.55] | late - early  +0.21 [ -0.06,  +0.48]
+
+=== PLACEBO (validity): 200 sets of fake "changes" at no-change positions with the same slump and game number (1985-2004 pool), same-season matching; late - early difference of points %
+   placebo late - early: mean +1.77, 95% of sets in [-5.26, +9.21]; share of sets >= the real difference: 0.900
+   placebo late-group gap: mean +0.04, 95% of sets in [-4.58, +4.88]

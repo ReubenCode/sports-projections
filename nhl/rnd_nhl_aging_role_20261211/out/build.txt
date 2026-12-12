@@ -1,0 +1,25 @@
+xG scale per season: {2017: 1.003, 2018: 1.031, 2019: 1.012, 2020: 1.014, 2021: 0.989, 2022: 0.925, 2023: 0.964, 2024: 0.975, 2025: 0.936, 2026: 0.985}
+season 2017: games ok 1271 of 1271, opponent pair rows 428626
+season 2018: games ok 1271 of 1271, opponent pair rows 434154
+season 2019: games ok 1082 of 1082, opponent pair rows 403598
+season 2020: games ok 868 of 868, opponent pair rows 131372
+season 2021: games ok 1312 of 1312, opponent pair rows 474008
+season 2022: games ok 1312 of 1312, opponent pair rows 456914
+season 2023: games ok 1312 of 1312, opponent pair rows 453572
+season 2024: games ok 1255 of 1312, opponent pair rows 440422
+season 2025: games ok 1312 of 1312, opponent pair rows 458184
+status: {'ok': 10995, 'no_shifts': 57}
+dropped by season: {'2024': 57}
+player-seasons: 8321  without age/position in the season file: 0 (kept as opponents / for team ranks with the pbp position; dropped from the analysis table)
+tier: top-tier players per (season, team, group): {('D', 4): 284, ('F', 6): 284}
+games used by season: {2017: 1271, 2018: 1271, 2019: 1082, 2020: 868, 2021: 1312, 2022: 1312, 2023: 1312, 2024: 1255, 2025: 1312}
+5v5 person-minutes by season: {2017: 614776, 2018: 616902, 2019: 519438, 2020: 421605, 2021: 637376, 2022: 632952, 2023: 633795, 2024: 616467, 2025: 638402}
+individual 5v5 goals (total, check vs 12/11 build 44029): 44029
+qualified (>= 250 5v5 min) player-seasons by group: {'D': 2153, 'F': 3925}
+qualified seasons by group x tier: {('D', 'bottom'): 995, ('D', 'none'): 43, ('D', 'top'): 1115, ('F', 'bottom'): 2241, ('F', 'none'): 10, ('F', 'top'): 1674}
+qualified seasons by group x tier5: {('D', 'bottom'): 997, ('D', 'none'): 43, ('D', 'top'): 1113, ('F', 'bottom'): 2247, ('F', 'none'): 10, ('F', 'top'): 1668}
+tier vs tier5 agreement among qualified with both defined: 0.908
+qoc_toi qualified: n 6078 mean 1.0232 sd 0.0271 min 0.934 max 1.0934
+opponent share of 5v5 seconds (qoc_sec / (5 * toi5 * 60)), qualified, median: 1.0
+cross-check vs ../agent-a2d3ec63f7e19d360/nhl/rnd_nhl_aging_for_against_20261211/cache/tier.pkl: rows 8321 vs 8321, joined 8321; max |diff| toi_all 0.000000, toi5 0.000000, gp 0, pts5 0.0
+wrote cache/role.pkl

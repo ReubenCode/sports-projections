@@ -1,0 +1,20 @@
+
+Tier A F: qualified seasons 3925, survivor pairs 2895 (players 646), phantoms 551
+  pairs with first-season age 24..29: 1510; tier defined both seasons: 1505; same tier: 1267 (top-top 630, bottom-bottom 637); changed: 238 (top->bottom 126, bottom->top 112)
+  survivor pairs by age (all / same tier): 19:33/22 20:67/51 21:135/108 22:198/165 23:251/199 24:269/223 25:270/220 26:273/230 27:260/220 28:242/211 29:196/163 30:176/149 31:152/129 32:119/101 33:97/84 34:69/58 35:45/39 36:27/25 37:16/13
+  players with a same-tier pair at 24..29: 448
+
+Tier A D: qualified seasons 2153, survivor pairs 1572 (players 371), phantoms 324
+  pairs with first-season age 24..29: 823; tier defined both seasons: 802; same tier: 649 (top-top 411, bottom-bottom 238); changed: 153 (top->bottom 79, bottom->top 74)
+  survivor pairs by age (all / same tier): 19:12/7 20:31/23 21:60/43 22:92/71 23:122/96 24:138/108 25:137/113 26:141/112 27:146/105 28:140/108 29:121/103 30:112/86 31:92/69 32:73/53 33:60/38 34:42/33 35:26/19 36:15/9 37:12/8
+  players with a same-tier pair at 24..29: 241
+
+Tier B F: qualified seasons 6899, survivor pairs 5305 (players 997), phantoms 1070
+  pairs with first-season age 24..29: 2688; tier defined both seasons: 2175; same tier: 1832 (top-top 1060, bottom-bottom 772); changed: 343 (top->bottom 175, bottom->top 168)
+  survivor pairs by age (all / same tier): 19:76/51 20:159/115 21:258/183 22:365/259 23:463/313 24:488/337 25:481/316 26:479/317 27:463/324 28:420/301 29:357/237 30:324/214 31:273/191 32:217/148 33:166/116 34:129/88 35:93/60 36:58/43 37:36/22
+  players with a same-tier pair at 24..29: 635
+
+Tier B D: qualified seasons 3733, survivor pairs 2861 (players 551), phantoms 608
+  pairs with first-season age 24..29: 1466; tier defined both seasons: 1185; same tier: 971 (top-top 677, bottom-bottom 294); changed: 214 (top->bottom 101, bottom->top 113)
+  survivor pairs by age (all / same tier): 19:26/16 20:63/44 21:115/81 22:184/133 23:232/169 24:255/166 25:259/175 26:268/184 27:247/156 28:228/147 29:209/143 30:192/120 31:156/99 32:126/80 33:102/67 34:79/54 35:57/36 36:37/21 37:26/18
+  players with a same-tier pair at 24..29: 342

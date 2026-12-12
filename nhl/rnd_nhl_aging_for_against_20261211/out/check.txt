@@ -1,0 +1,11 @@
+5v5 person-minutes by season: {2017: 614776, 2018: 616902, 2019: 519438, 2020: 421605, 2021: 637376, 2022: 632952, 2023: 633795, 2024: 616467, 2025: 638402}
+(aging out/build.txt prints the same line; compared by hand in RESULTS)
+  A_pts60 F S: ages 19..36 vs ref 19..36, max |difference| 0.0048
+  A_pts60 F IMP: ages 19..36 vs ref 19..36, max |difference| 0.0047
+  A_pts60 D S: ages 20..35 vs ref 20..35, max |difference| 0.0046
+  A_pts60 D IMP: ages 20..35 vs ref 20..35, max |difference| 0.0045
+  A_xgs F S: ages 19..36 vs ref 19..36, max |difference| 0.0044
+  A_xgs F IMP: ages 19..36 vs ref 19..36, max |difference| 0.0048
+  A_xgs D S: ages 20..35 vs ref 20..35, max |difference| 0.0050
+  A_xgs D IMP: ages 20..35 vs ref 20..35, max |difference| 0.0040
+BUILD CHECK: OK (max 0.0050, tolerance 0.1)

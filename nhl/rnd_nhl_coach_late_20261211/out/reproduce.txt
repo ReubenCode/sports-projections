@@ -1,0 +1,6 @@
+discovery 2005-26: 63 changes in the N = 20 test (12/10: 63)
+-- 12/10 primary spec (cross-season pool, +-5 games), 2005-26 (must reproduce +11.83 / +1.06)
+   points %           early (games 20-41) n= 42  +1.06 [ -2.76,  +4.91] | late (games 42+) n= 21 +11.83 [ +7.40, +15.91] | late - early +10.77 [ +4.92, +16.25]
+   goal diff / game   early (games 20-41) n= 42  +0.08 [ -0.11,  +0.27] | late (games 42+) n= 21  +0.71 [ +0.45,  +0.95] | late - early  +0.64 [ +0.32,  +0.93]
+      match quality early: changes before-window pts% 43.2, season pts% 44.8 | controls 43.3, 44.8 | raw change: changes +9.46, controls +8.40 | mean z-distance 0.04 | controls that changed coach in their after window 5.7%
+      match quality late : changes before-window pts% 41.3, season pts% 49.8 | controls 41.5, 50.0 | raw change: changes +22.38, controls +10.55 | mean z-distance 0.07 | controls that changed coach in their after window 7.6%

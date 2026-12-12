@@ -1,0 +1,46 @@
+xG scale per season: {2017: 1.003, 2018: 1.031, 2019: 1.012, 2020: 1.014, 2021: 0.989, 2022: 0.925, 2023: 0.964, 2024: 0.975, 2025: 0.936, 2026: 0.985}
+season 2017: games ok 1271 of 1271, pair rows 453764
+season 2018: games ok 1271 of 1271, pair rows 460540
+season 2019: games ok 1082 of 1082, pair rows 427990
+season 2020: games ok 868 of 868, pair rows 156902
+season 2021: games ok 1312 of 1312, pair rows 504046
+season 2022: games ok 1312 of 1312, pair rows 485156
+season 2023: games ok 1312 of 1312, pair rows 479610
+season 2024: games ok 1255 of 1312, pair rows 467342
+season 2025: games ok 1312 of 1312, pair rows 485722
+status: {'ok': 10995, 'no_shifts': 57}
+dropped by season: {'2024': 57}
+player-seasons: 8321  without age/position in the season file: 0 (kept as teammates/opponents with the pbp position; dropped from the analysis table)
+games used by season: {2017: 1271, 2018: 1271, 2019: 1082, 2020: 868, 2021: 1312, 2022: 1312, 2023: 1312, 2024: 1255, 2025: 1312}
+5v5 person-minutes by season: {2017: 614776, 2018: 616902, 2019: 519438, 2020: 421605, 2021: 637376, 2022: 632952, 2023: 633795, 2024: 616467, 2025: 638402}
+league FF = FA, CF = CA, GF = GA (sums over all skaters): 3702720 3702720 5027110 5027110 220145 220145
+xGF = xGA check (league): 218730.0 218730.0
+individual 5v5 goals: 44029  on-ice GF / 5: 44029.0
+qualified (>= 250 5v5 min) player-seasons by group: {'D': 2153, 'F': 3925}
+teammate share of 5v5 seconds (LQ_sec / (4 * toi5 * 60)), qualified, median: 1.0  opponents (QOC_sec / (5 * toi5 * 60)): 1.0
+  LQ_PTS_K250        qualified: n 6078, mean 0.998, sd 0.103, min 0.707, max 1.470
+  LQ_PTS_K1000       qualified: n 6078, mean 1.004, sd 0.056, min 0.834, max 1.254
+  LQ_FF_K250         qualified: n 6078, mean 0.998, sd 0.049, min 0.863, max 1.181
+  LQ_FF_K1000        qualified: n 6078, mean 1.000, sd 0.027, min 0.926, max 1.108
+  LQ_FA_K250         qualified: n 6078, mean 1.003, sd 0.042, min 0.851, max 1.196
+  LQ_FA_K1000        qualified: n 6078, mean 1.001, sd 0.023, min 0.916, max 1.111
+  LQ_CF_K250         qualified: n 6078, mean 0.998, sd 0.050, min 0.869, max 1.193
+  LQ_CF_K1000        qualified: n 6078, mean 1.000, sd 0.028, min 0.930, max 1.117
+  LQ_CA_K250         qualified: n 6078, mean 1.002, sd 0.042, min 0.835, max 1.151
+  LQ_CA_K1000        qualified: n 6078, mean 1.001, sd 0.023, min 0.905, max 1.085
+  QOC_PTS_K250       qualified: n 6078, mean 1.010, sd 0.025, min 0.906, max 1.131
+  QOC_PTS_K1000      qualified: n 6078, mean 1.012, sd 0.014, min 0.953, max 1.077
+  QOC_FF_K250        qualified: n 6078, mean 1.003, sd 0.008, min 0.961, max 1.041
+  QOC_FF_K1000       qualified: n 6078, mean 1.003, sd 0.005, min 0.979, max 1.027
+  QOC_FA_K250        qualified: n 6078, mean 1.000, sd 0.005, min 0.975, max 1.027
+  QOC_FA_K1000       qualified: n 6078, mean 1.000, sd 0.003, min 0.986, max 1.015
+  QOC_CF_K250        qualified: n 6078, mean 1.003, sd 0.009, min 0.962, max 1.045
+  QOC_CF_K1000       qualified: n 6078, mean 1.003, sd 0.005, min 0.980, max 1.026
+  QOC_CA_K250        qualified: n 6078, mean 0.999, sd 0.006, min 0.969, max 1.032
+  QOC_CA_K1000       qualified: n 6078, mean 0.999, sd 0.004, min 0.983, max 1.017
+  LQ_prev_PTS        qualified: n 5408, mean 1.019, sd 0.094, min 0.757, max 1.456
+  LQ_prev_FF         qualified: n 5408, mean 1.005, sd 0.042, min 0.889, max 1.166
+  LQ_prev_FA         qualified: n 5408, mean 0.998, sd 0.034, min 0.862, max 1.132
+  LQ_prev_CF         qualified: n 5408, mean 1.005, sd 0.043, min 0.889, max 1.177
+  LQ_prev_CA         qualified: n 5408, mean 0.998, sd 0.035, min 0.836, max 1.111
+wrote cache/tier.pkl

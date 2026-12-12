@@ -1,0 +1,46 @@
+1986-87: 21 teams, single-coach 16; multi-coach:
+    BOS: Butch Goring 13 g -> Terry O'Reilly 67 g
+    BUF: Scotty Bowman 12 g -> Craig Ramsay 21 g -> Ted Sator 47 g
+    LAK: Pat Quinn 42 g -> Mike Murphy 38 g
+    MNS: Lorne Henning 78 g -> Glen Sonmor 2 g
+    NYR: Ted Sator 19 g -> Tom Webster 18 g -> Phil Esposito 43 g
+1989-90: 21 teams, single-coach 18; multi-coach:
+    NJD: Jim Schoenfeld 14 g -> John Cunniff 66 g
+    PIT: Gene Ubriaco 26 g -> Craig Patrick 54 g
+    WSH: Bryan Murray 46 g -> Terry Murray 34 g
+1991-92: 22 teams, single-coach 18; multi-coach:
+    BUF: Rick Dudley 28 g -> John Muckler 52 g
+    CGY: Doug Risebrough 64 g -> Guy Charron 16 g
+    PHI: Paul Holmgren 24 g -> Bill Dineen 56 g
+    QUE: Dave Chambers 18 g -> Pierre Pagé 62 g
+1995-96: 26 teams, single-coach 19; multi-coach:
+    DAL: Bob Gainey 39 g -> Ken Hitchcock 43 g
+    HAR: Paul Holmgren 12 g -> Paul Maurice 70 g
+    MTL: Jacques Demers 4 g -> Jacques Laperrière 1 g -> Mario Tremblay 77 g
+    OTT: Rick Bowness 19 g -> Dave Allison 25 g -> Jacques Martin 38 g
+    SJS: Kevin Constantine 25 g -> Jim Wiley 57 g
+    TOR: Pat Burns 65 g -> Nick Beverley 17 g
+    VAN: Rick Ley 76 g -> Pat Quinn 6 g
+1998-99: 27 teams, single-coach 23; multi-coach:
+    CHI: Dirk Graham 59 g -> Lorne Molleken 23 g
+    DET: Dave Lewis 5 g -> Barry Smith 5 g -> Scotty Bowman 77 g
+    NYI: Mike Milbury 45 g -> Bill Stewart 37 g
+    VAN: Mike Keenan 45 g -> Marc Crawford 37 g
+2000-01: 30 teams, single-coach 22; multi-coach:
+    BOS: Pat Burns 8 g -> Mike Keenan 74 g
+    CGY: Don Hay 68 g -> Greg Gilbert 14 g
+    FLA: Terry Murray 36 g -> Duane Sutter 46 g
+    MDA: Craig Hartsburg 33 g -> Guy Charron 49 g
+    MTL: Alain Vigneault 20 g -> Michel Therrien 62 g
+    NYI: Butch Goring 65 g -> Lorne Henning 17 g
+    PHI: Craig Ramsay 28 g -> Bill Barber 54 g
+    TBL: Steve Ludzik 39 g -> John Tortorella 43 g
+2002-03: 30 teams, single-coach 22; multi-coach:
+    ATL: Curt Fraser 33 g -> Don Waddell 10 g -> Bob Hartley 39 g
+    BOS: Robbie Ftorek 73 g -> Mike O'Connell 9 g
+    CBJ: Dave King 40 g -> Doug MacLean 42 g
+    CGY: Greg Gilbert 25 g -> Al MacNeil 11 g -> Darryl Sutter 46 g
+    COL: Bob Hartley 31 g -> Tony Granato 51 g
+    MTL: Michel Therrien 46 g -> Claude Julien 36 g
+    NYR: Bryan Trottier 54 g -> Glen Sather 28 g
+    SJS: Darryl Sutter 24 g -> Cap Raeder 1 g -> Ron Wilson 57 g
