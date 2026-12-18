@@ -1,0 +1,76 @@
+== 1. not frozen: run and labels
+  run: EXIT REFUSING: the prereg is not frozen (no player page opened):
+  - no freeze record PREREG.sha256 in /tmp/tmp.EOYWjjTy6r/repo/nhl/rnd_draft_undrafted_20261218 (PREREG s6 step 4 not done)
+  labels: EXIT REFUSING: the prereg is not frozen (no player page opened):
+  - no freeze record PREREG.sha256 in /tmp/tmp.EOYWjjTy6r/repo/nhl/rnd_draft_undrafted_20261218 (PREREG s6 step 4 not done)
+== 2. record listing a name twice, committed
+  run: EXIT REFUSING: the prereg is not frozen (no player page opened):
+  - undrafted.py: listed twice in PREREG.sha256
+  - label_map_undrafted.json: missing
+  - labels/labels_raw.md: missing
+== 3. record missing one frozen file (page_ratings CSV), committed
+  labels: EXIT REFUSING: the prereg is not frozen (no player page opened):
+  - ../rnd_draft_20261217/page_ratings_2005_2026.csv: not listed in PREREG.sha256
+== 4. correct record committed, no label map yet: labels passes, run refuses
+  labels: PASSED GUARD + READ-ONCE CHECK -> would now read data (stubbed, nothing read)
+  run: EXIT REFUSING: the prereg is not frozen (no player page opened):
+  - label_map_undrafted.json: missing
+  - labels/labels_raw.md: missing
+== 5. frozen_dev.json edited after the freeze (uncommitted)
+  labels: EXIT REFUSING: the prereg is not frozen (no player page opened):
+  - ../rnd_draft_20261217/frozen/frozen_dev.json: sha256 differs from PREREG.sha256
+  - not committed / changed: M nhl/rnd_draft_20261217/frozen/frozen_dev.json
+== 6. undrafted.py edited and the edit committed (record not updated)
+  labels: EXIT REFUSING: the prereg is not frozen (no player page opened):
+  - undrafted.py: sha256 differs from PREREG.sha256
+== 7. snapshot manifest line altered, record re-hashed and committed, real data check (REAL_CHECK=1)
+  labels: EXIT REFUSING: ~/rnd_data_backup/nhl_undrafted_20261218 does not match DATA_MANIFEST.txt (6f42d72f5070... vs 0f42d72f5070..., 718 files)
+== 8. real manifests, real data check (REAL_CHECK=1): labels
+  labels: PASSED GUARD + READ-ONCE CHECK -> would now read data (stubbed, nothing read)
+== 9. label map entries that must be refused BEFORE any marker (review L1)
+   map {"BAR League": "Sweden J20"}
+  run: EXIT REFUSING: label map (no marker written, no data read):
+  - BAR League -> Sweden J20: not in the unmapped list of labels/labels_raw.md
+   map {"FOO League": "No Such Group"}
+  run: EXIT REFUSING: label map (no marker written, no data read):
+  - FOO League -> No Such Group: target is not an existing league group
+   map {"WC-B": "Sweden J20"}
+  run: EXIT REFUSING: label map (no marker written, no data read):
+  - WC-B -> Sweden J20: international event labels stay unmapped
+   map {"OHL": "WHL"}
+  run: EXIT REFUSING: label map (no marker written, no data read):
+  - OHL -> WHL: label already has a group in the frozen map
+   map {"High-MN": "Sweden J20"}
+  run: EXIT REFUSING: label map (no marker written, no data read):
+  - High-MN -> Sweden J20: label already has a group in the frozen map
+   run/ after these: (none)
+== 10. valid map (listed label -> existing group) committed: run
+  run: PASSED GUARD + READ-ONCE CHECK -> would now read data (stubbed, nothing read)
+   git log -1: 1793c57 undrafted study: run/STARTED (undrafted.py; written and committed before any data is read)
+   run/: STARTED
+   origin main has the marker: undrafted study: run/STARTED (undrafted.py; written and committed before any data is read)
+== 11. run again
+  run: EXIT REFUSING: read once: ['run/STARTED'] on disk or in git history. A crash fix re-runs only with --crash-retry.
+== 12. run/STARTED deleted from disk (uncommitted)
+  run: EXIT REFUSING: read once: ['run/STARTED'] on disk or in git history. A crash fix re-runs only with --crash-retry.
+== 13. deletion committed
+  run: EXIT REFUSING: read once: ['run/STARTED'] on disk or in git history. A crash fix re-runs only with --crash-retry.
+== 14. --crash-retry when only STARTED markers ever existed (allowed: a visible second attempt)
+  run: PASSED GUARD + READ-ONCE CHECK -> would now read data (stubbed, nothing read)
+   git log -1: ee32f24 undrafted study: run/STARTED_2 (undrafted.py; written and committed before any data is read)
+== 15. an output written but not committed (run/results_raw.md), then --crash-retry
+  run: EXIT REFUSING --crash-retry: an output exists or existed (['run/results_raw.md']), or no earlier attempt.
+== 16. RESULTS_COMPUTED committed then deleted (committed), --crash-retry
+  run: EXIT REFUSING --crash-retry: an output exists or existed (['run/RESULTS_COMPUTED']), or no earlier attempt.
+== 17. a fresh clone of origin (main carries the runs) on a new branch b2 that deletes run/: run there
+  run: EXIT REFUSING: read once: ['run/STARTED', 'run/STARTED_2'] on disk or in git history. A crash fix re-runs only with --crash-retry.
+== 18. review L3 (X1/X2): new origin and clone at the commit BEFORE any run; run in a second worktree on branch b
+       (marker committed + pushed), remove that worktree and delete branch b locally, then run in the clone's main
+  run: PASSED GUARD + READ-ONCE CHECK -> would now read data (stubbed, nothing read)
+   origin branch b: f3374be
+  run: EXIT REFUSING: read once: ['run/STARTED'] on disk or in git history. A crash fix re-runs only with --crash-retry.
+== 19. origin unreachable (remote renamed away): run refuses before the read-once check
+  run: EXIT REFUSING: git fetch origin failed (read-once needs the remote history): fatal: 'origin' does not appear to be a git repository
+fatal: Could not read from remote repository.
+== 20. PREREG.sha256 history as the run lead prints it
+   809c7c5 manifest restored;54701f0 bad manifest;f57e62b freeze;d70767a missing;3f777b8 dup;

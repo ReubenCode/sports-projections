@@ -1,0 +1,162 @@
+## Jr. B SM-sarja (16 rows)
+  2004-05 | JYP U18 | 19 GP | same team same season: -
+  2005-06 | Ässät U18 | 1 GP | same team same season: -
+  2006-07 | Tappara U18 | 30 GP | same team same season: -
+  2007-08 | Ilves U18 | 26 GP | same team same season: -
+  2008-09 | Ässät U18 | 22 GP | same team same season: -
+  2009-10 | Blues U18 | 24 GP | same team same season: -
+  2009-10 | Jokerit U18 | 14 GP | same team same season: -
+  2009-10 | Ässät U18 | 20 GP | same team same season: -
+  2010-11 | KalPa U18 | 6 GP | same team same season: -
+  2010-11 | Tappara U18 | 15 GP | same team same season: -
+  2011-12 | Blues U18 | 28 GP | same team same season: -
+  2012-13 | Jokerit U18 | 1 GP | same team same season: -
+  2013-14 | Jokerit U18 | 2 GP | same team same season: -
+  2013-14 | KalPa U18 | 43 GP | same team same season: -
+  2014-15 | KalPa U18 | 2 GP | same team same season: -
+  2014-15 | Tappara U18 | 27 GP | same team same season: -
+## T1EHL U18 (15 rows)
+  2006-07 | Compuware U18 | 26 GP | same team same season: -
+  2006-07 | Team Illinois U18 | 22 GP | same team same season: -
+  2007-08 | Chicago Young Americans U18 | 26 GP | same team same season: -
+  2007-08 | Compuware U18 | 25 GP | same team same season: -
+  2007-08 | Compuware U18 | 25 GP | same team same season: -
+  2007-08 | Team Illinois U18 | 23 GP | same team same season: -
+  2008-09 | Little Caesars U18 | 46 GP | same team same season: -
+  2010-11 | Belle Tire U18 | 36 GP | same team same season: -
+  2010-11 | Buffalo Regals 18U | 39 GP | same team same season: -
+  2010-11 | Chicago Fury  U18 | 40 GP | same team same season: -
+  2011-12 | Chicago Fury  U18 | 16 GP | same team same season: -
+  2012-13 | Belle Tire U18 | 40 GP | same team same season: -
+  2012-13 | Ohio Blue Jackets U18 | 34 GP | same team same season: -
+  2012-13 | Virtua Hockey 18U | 40 GP | same team same season: -
+  2013-14 | Belle Tire U18 | 37 GP | same team same season: -
+## T1EHL U16 (7 rows)
+  2007-08 | Little Caesars U16 | 28 GP | same team same season: -
+  2007-08 | Victory Honda  U16 | 31 GP | same team same season: -
+  2010-11 | Little Caesars U16 | 22 GP | same team same season: -
+  2011-12 | Ohio Blue Jackets  U16 | 40 GP | same team same season: -
+  2011-12 | Phoenix Jr. Coyotes  U16 | 39 GP | same team same season: -
+  2011-12 | Virtua Hockey 16U | 40 GP | same team same season: -
+  2014-15 | Phoenix Jr. Coyotes  U16 | 24 GP | same team same season: -
+## MHL B (5 rows)
+  2012-13 | Yastreby Omsk U18 | 5 GP | same team same season: -
+  2013-14 | Loko-Yunior Yaroslavl | 17 GP | same team same season: -
+  2013-14 | Loko-Yunior Yaroslavl | 22 GP | same team same season: -
+  2014-15 | Loko-Yunior Yaroslavl | 19 GP | same team same season: -
+  2014-15 | Loko-Yunior Yaroslavl | 3 GP | same team same season: -
+## AH (4 rows)
+  2007-08 | Canisius | 20 GP | same team same season: -
+  2008-09 | Canisius | 37 GP | same team same season: -
+  2009-10 | Canisius | 35 GP | same team same season: -
+  2009-10 | RIT Tigers | 41 GP | same team same season: -
+## MWJHL (4 rows)
+  2005-06 | Waterloo Siskins | 48 GP | same team same season: -
+  2006-07 | Waterloo Siskins | 39 GP | same team same season: -
+  2007-08 | Owen Sound Greys | 2 GP | same team same season: -
+  2007-08 | Waterloo Siskins | 47 GP | same team same season: -
+## Jr. B SM-sarja Q (4 rows)
+  2005-06 | JYP U18 | 9 GP | same team same season: -
+  2010-11 | Jokerit U18 | 5 GP | same team same season: -
+  2011-12 | Blues U18 Akatemia | 10 GP | same team same season: -
+  2011-12 | Tappara U18 | 7 GP | same team same season: -
+## HPHL U18 (4 rows)
+  2011-12 | Compuware U18 | 26 GP | same team same season: -
+  2011-12 | Little Caesars U18 | 26 GP | same team same season: -
+  2011-12 | Little Caesars U18 | 26 GP | same team same season: -
+  2012-13 | Team Illinois U18 | 31 GP | same team same season: -
+## TV-Pucken (3 rows)
+  2006-07 | Västerbotten | 8 GP | same team same season: -
+  2006-07 | Västmanland | 8 GP | same team same season: -
+  2007-08 | Göteborg | 8 GP | same team same season: -
+## Russia2 (3 rows)
+  2007-08 | CSK VVS Samara | 16 GP | same team same season: -
+  2008-09 | HK Lipetsk | 27 GP | same team same season: -
+  2008-09 | Yermak Angarsk | 26 GP | same team same season: -
+## Jugend-BL (3 rows)
+  2011-12 | HC Landsberg U18 | 4 GP | same team same season: -
+  2011-12 | RT Bad Nauheim U18 | 11 GP | same team same season: -
+  2013-14 | Augsburger EV U18 | 27 GP | same team same season: -
+## SCTA (2 rows)
+  2004-05 | Halton Hurricanes Midget AAA | 36 GP | same team same season: -
+  2013-14 | Oakville Rangers Midget AAA | 66 GP | same team same season: -
+## SCTA U18 (2 rows)
+  2006-07 | Burlington Eagles U18 AAA | 32 GP | same team same season: -
+  2007-08 | Burlington Eagles U18 AAA | 34 GP | same team same season: -
+## CHL T1 (2 rows)
+  2010-11 | Cornwall Colts | 56 GP | same team same season: -
+  2010-11 | Nepean Raiders | 58 GP | same team same season: -
+## Norway2 (2 rows)
+  2006-07 | Lillehammer 2 | 26 GP | same team same season: -
+  2007-08 | Lillehammer 2 | 2 GP | same team same season: -
+## ETAHL (2 rows)
+  2011-12 | Central Ontario Wolves Mdgt AAA | 34 GP | same team same season: -
+  2012-13 | Central Ontario Wolves Mdgt AAA | 27 GP | same team same season: -
+## Division 3 (2 rows)
+  2011-12 | Viking HC | 16 GP | same team same season: -
+  2012-13 | Viking HC | 13 GP | same team same season: -
+## Czech3 (2 rows)
+  2008-09 | IHC Kralove Pisek | 2 GP | same team same season: -
+  2009-10 | HC Klasterec nad Ohri | 3 GP | same team same season: -
+## HCMAA (2 rows)
+  2011-12 | CBHA Rangers Midget AA | 24 GP | same team same season: -
+  2011-12 | CRAA Blue Midget AA | 26 GP | same team same season: -
+## DHL Cup (2 rows)
+  2019-20 | Bili Tygri Liberec U20 | 5 GP | same team same season: -
+  2019-20 | HC Slavia Praha U20 | 30 GP | same team same season: -
+## NPHL (1 rows)
+  2006-07 | Coeur d'Alene Lakers | 39 GP | same team same season: -
+## GMHL (1 rows)
+  2006-07 | Richmond Hill Rams | 40 GP | same team same season: -
+## CSHL (1 rows)
+  2004-05 | St. Louis Jr. Blues | 48 GP | same team same season: -
+## RAMHL (1 rows)
+  2006-07 | Lloydminster Blazers Midget AA | 36 GP | same team same season: -
+## German-5 (1 rows)
+  2004-05 | Mannheimer | 3 GP | same team same season: -
+## ON-Jr.C (1 rows)
+  2008-09 | Walkerton | 35 GP | same team same season: -
+## Sweden-4 (1 rows)
+  2009-10 | Hanhals | 1 GP | same team same season: -
+## Germany2 (1 rows)
+  2007-08 | Eispiraten Crimmitschau | 46 GP | same team same season: -
+## HPHL U16 (1 rows)
+  2013-14 | Chicago Young Americans U16 | 25 GP | same team same season: -
+## Czech U20 2 (1 rows)
+  2009-10 | HC Benatky nad Jizerou U20 | 3 GP | same team same season: -
+## Czech U18 2 (1 rows)
+  2009-10 | HC Benatky nad Jizerou U18 | 5 GP | same team same season: -
+## Jr. B2 SM-sarja (1 rows)
+  2010-11 | Tappara U17 | 1 GP | same team same season: -
+## EOJHL (1 rows)
+  2012-13 | Ottawa Jr. Canadians | 40 GP | same team same season: -
+## COJCHL (1 rows)
+  2011-12 | Georgina Ice | 36 GP | same team same season: -
+## Denmark U17 (1 rows)
+  2013-14 | Rungsted U17 | 16 GP | same team same season: -
+## Jr. B I-divisioona (1 rows)
+  2010-11 | Kiekko-Espoo U18 | 17 GP | same team same season: -
+## Jr. A Mestis (1 rows)
+  2012-13 | Blues U20 Akatemia | 10 GP | same team same season: -
+## OEMHL (1 rows)
+  2012-13 | Ottawa Jr. 67s Midget AAA | 28 GP | same team same season: -
+## KJHL (1 rows)
+  2012-13 | Norway House North Stars | 29 GP | same team same season: -
+## USPHL Elite (1 rows)
+  2014-15 | Florida Bulldogs | 3 GP | same team same season: -
+## MDHL (1 rows)
+  2015-16 | MDHL Blue | 8 GP | same team same season: -
+## MNHP (1 rows)
+  2016-17 | Sections 2&6 Seniors | 3 GP | same team same season: -
+## Czechia4 (1 rows)
+  2018-19 | HC Bohumin | 1 GP | same team same season: -
+## Latvia U18 (1 rows)
+  2012-13 | Tukums U18 | 19 GP | same team same season: -
+## Junioren-BL (1 rows)
+  2013-14 | Augsburger EV U20 | 4 GP | same team same season: -
+## DNL2 (1 rows)
+  2014-15 | Augsburger EV U19 | 20 GP | same team same season: -
+## France U20 (1 rows)
+  2019-20 | Grenoble U20 | 19 GP | same team same season: -
+## France3 (1 rows)
+  2019-20 | Vaujany | 17 GP | same team same season: -

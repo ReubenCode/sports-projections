@@ -1,0 +1,4 @@
+6f42d72f5070ab329075e141e22bee988f938f3f3f9bb1ae09b1a00b19151733  files=718  root=~/rnd_data_backup/nhl_undrafted_20261218
+40fbdb55c13d9c305c4ddc2be3000fc44b506d88ded6da7fdea0dd20c34978ae  files=4773  root=~/rnd_data_backup/nhl_draft_20261217/cache
+48c9b40f312dea451886e113d575a609206f9b5b21cfc1cfef29c351340fa990  files=95  root=~/rnd_data_backup/nhl_draft_20261217/central_scouting_raw_b
+# each: sha256 of the sorted per-file sha256 list (fetch_recon.data_manifest; equals `cd <root> && find . -type f | LC_ALL=C sort | xargs sha256sum | sha256sum`)
