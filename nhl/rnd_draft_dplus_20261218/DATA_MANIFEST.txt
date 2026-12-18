@@ -1,0 +1,2 @@
+40fbdb55c13d9c305c4ddc2be3000fc44b506d88ded6da7fdea0dd20c34978ae  files=4773  cache=~/rnd_data_backup/nhl_draft_20261217/cache
+# sha256 of the sorted per-file sha256 list (dplus.data_manifest; equals `cd cache && find . -type f | LC_ALL=C sort | xargs sha256sum | sha256sum`)

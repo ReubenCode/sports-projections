@@ -1,0 +1,39 @@
+== 1. not frozen: test
+  test: EXIT REFUSING: the prereg is not frozen (no player page opened):
+  - no freeze record PREREG.sha256 in /tmp/claude-1000/s/716720874809/scratchpad/tmp.ouTPaGmPt1/repo/nhl/rnd_draft_dplus_20261218 (PREREG s10 step 3 not done)
+== 2. record listing a name twice (L7), committed
+  test: EXIT REFUSING: the prereg is not frozen (no player page opened):
+  - dplus.py: listed twice in PREREG.sha256 (review L7)
+  - label_map_dplus.json: missing
+  - labels/labels_dplus_raw.md: missing
+== 3. correct record + label map + labels output committed: test
+  test: PASSED GUARD + READ-ONCE CHECK -> would now read player data (stubbed, nothing read)
+   git log -1: f7d6324 study A: test/STARTED (dplus.py; written and committed before any data is read)
+   test/: STARTED
+== 4. test again
+  test: EXIT REFUSING: read once (review M2): ['test/STARTED'] on disk or in git history. A crash fix re-runs only with --crash-retry (PREREG P2).
+== 5. test/STARTED deleted from disk (uncommitted deletion)
+  test: EXIT REFUSING: read once (review M2): ['test/STARTED'] on disk or in git history. A crash fix re-runs only with --crash-retry (PREREG P2).
+== 6. deletion committed
+  test: EXIT REFUSING: read once (review M2): ['test/STARTED'] on disk or in git history. A crash fix re-runs only with --crash-retry (PREREG P2).
+== 7. --crash-retry when only STARTED markers ever existed (allowed: a visible second attempt)
+  test: PASSED GUARD + READ-ONCE CHECK -> would now read player data (stubbed, nothing read)
+   git log -1: c898642 study A: test/STARTED_2 (dplus.py; written and committed before any data is read)
+== 8. an output written but not committed (test_results_raw.md), then --crash-retry
+  test: EXIT REFUSING --crash-retry: an output exists or existed (['test/test_results_raw.md']), or no earlier attempt.
+== 9. that hand-made output deleted (reviewer case D2), then test and --crash-retry. The retry passes here only because no RESULTS_COMPUTED marker exists; the script never writes an output before committing that marker (case 10)
+  test: EXIT REFUSING: read once (review M2): ['test/STARTED', 'test/STARTED_2'] on disk or in git history. A crash fix re-runs only with --crash-retry (PREREG P2).
+  test: PASSED GUARD + READ-ONCE CHECK -> would now read player data (stubbed, nothing read)
+== 10. RESULTS_COMPUTED marker committed (script commits it before writing outputs), outputs deleted, --crash-retry
+  test: EXIT REFUSING --crash-retry: an output exists or existed (['test/RESULTS_COMPUTED']), or no earlier attempt.
+== 11. forward 2022 (fake new full pull, close date moved to the past)
+  forward: PASSED GUARD + READ-ONCE CHECK -> would now read player data (stubbed, nothing read)
+   git log -1: 0527e47 study A: forward/STARTED_2022 (dplus.py; written and committed before any data is read)
+== 12. forward 2022 again
+  forward: EXIT REFUSING: read once (review M2): ['forward/STARTED_2022'] on disk or in git history. A crash fix re-runs only with --crash-retry (PREREG P2).
+== 13. forward/STARTED_2022 deleted and the deletion committed
+  forward: EXIT REFUSING: read once (review M2): ['forward/STARTED_2022'] on disk or in git history. A crash fix re-runs only with --crash-retry (PREREG P2).
+== 14. forward with a weekly (not full) pull
+  forward: EXIT REFUSING: /tmp/claude-1000/s/716720874809/scratchpad/tmp.ouTPaGmPt1/fake_backup/nhl_draft_20270503/cache/pull_state.json: needs a complete FULL pull dated on or after 2020-05-01 (got {'last_complete': '2027-05-03', 'mode': 'weekly'}) (review L6)
+== 15. PREREG.sha256 history as the test lead prints it (review L8; a re-hash after the freeze is allowed by design and shows here)
+   PREREG.sha256 history: 27b610a freeze;83e0b3e dup;

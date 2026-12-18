@@ -1,0 +1,9 @@
+# explo.py output, saved 2026-12-18 (RESULTS review F7). Exploratory, chosen after the result; not part of the call.
+# Run from a scratch folder: audit_recompute.py <worktree root> (rebuilt audit_frame.pkl; its stdout was byte-identical to audit_recompute_out.txt), then
+# ~/MLB2026_venv311/bin/python -I explo.py <study>/frozen/frozen_dplus.json. Reads the read-only 12/17 snapshot and the frozen JSON; dplus.py was not run.
+F reg, drop None n 701 AUC gain 0.0204
+F reg, drop 2018 n 587 AUC gain 0.0338
+2018 F: AUC M0 0.809 M1 0.714 slot 0.808
+NA minor pro/senior factor 0.18107471132773462
+Pilon D+1 raw FCHL 13 8 18
+D reg gain base 0.00296 with FCHL at minor-pro/senior factor 0.0022

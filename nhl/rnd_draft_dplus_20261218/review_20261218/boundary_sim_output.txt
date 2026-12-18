@@ -1,0 +1,17 @@
+# run 1: lam 0.3,0.4,0.5,1.0 (first version, without the 'real' option and the combined-rule line)
+check AUC gain (np.float64(0.04103956298626055), np.float64(0.02452254572385182))
+lam 0.3: true AUC gain ~-0.0083; PASS 0.013 FAIL 0.500 INC 0.487; cluster CI covers truth 0.833; t-int covers 0.953; cluster lo>0 0.023; t lo>0 0.003; mean width cluster 0.0395 t 0.0596
+lam 0.4: true AUC gain ~-0.0024; PASS 0.053 FAIL 0.250 INC 0.697; cluster CI covers truth 0.857; t-int covers 0.963; cluster lo>0 0.070; t lo>0 0.017; mean width cluster 0.0411 t 0.0617
+lam 0.5: true AUC gain ~+0.0046; PASS 0.083 FAIL 0.170 INC 0.747; cluster CI covers truth 0.860; t-int covers 0.960; cluster lo>0 0.103; t lo>0 0.037; mean width cluster 0.0391 t 0.0581
+lam 1.0: true AUC gain ~+0.0320; PASS 0.787 FAIL 0.000 INC 0.213; cluster CI covers truth 0.857; t-int covers 0.957; cluster lo>0 0.857; t lo>0 0.607; mean width cluster 0.0390 t 0.0581
+done
+
+# run 2: real,0.45,1.0 (this script)
+check AUC gain (np.float64(0.04103956298626055), np.float64(0.02452254572385182))
+lam real: true AUC gain ~+0.0410; PASS 0.993 FAIL 0.000 INC 0.007; cluster CI covers truth 0.857; t-int covers 0.933; cluster lo>0 1.000; t lo>0 1.000; mean width cluster 0.0205 t 0.0307
+   rule A+guard AND t-interval lower > 0: PASS 0.993
+lam 0.45: true AUC gain ~+0.0015; PASS 0.050 FAIL 0.237 INC 0.713; cluster CI covers truth 0.853; t-int covers 0.970; cluster lo>0 0.070; t lo>0 0.017; mean width cluster 0.0398 t 0.0593
+   rule A+guard AND t-interval lower > 0: PASS 0.017
+lam 1.0: true AUC gain ~+0.0332; PASS 0.797 FAIL 0.003 INC 0.200; cluster CI covers truth 0.893; t-int covers 0.970; cluster lo>0 0.867; t lo>0 0.590; mean width cluster 0.0390 t 0.0581
+   rule A+guard AND t-interval lower > 0: PASS 0.583
+done

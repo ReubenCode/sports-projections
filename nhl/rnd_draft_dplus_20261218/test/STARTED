@@ -1,0 +1,5 @@
+started 2026-12-18T18:18:13+00:00
+HEAD a572299e0a05fadf8fdc188eaa1dfcfe08ff2730
+argv dplus.py test
+PREREG.sha256 history:
+42b31543 2026-12-18 13:17:28 -0500 NHL draft study A: FREEZE (PREREG.sha256: PREREG.md, dplus.py, dev code/outputs, frozen JSON, data manifest, first-study code)

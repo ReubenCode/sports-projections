@@ -1,0 +1,36 @@
+test-class picks (last selection in 2014-19): 1281 | drafted 2014-19 and again 2020-26: 0
+all 2014-19 pick rows: 1283
+skaters with a page: 1146 (F 719 D 427 ) no page: 0
+unrated: prod missing 0 | age missing 0 | height missing 0 | weight missing 0 | no backtest rating 0 | draft-season NHLe missing (before carry) 6
+rated with H1: 1146 (F 719 D 427 )
+D+1/D+2 rows where the alias/dedupe aggregation differs from a naive sum: 10
+    (8478018, 'Anton Karlsson', 'dp1', 0.087564428460954, 0.09166909644156669)
+    (8478018, 'Anton Karlsson', 'dp2', 0.07551508753014591, 0.09027583122398927)
+    (8478089, 'Pontus Sjalin', 'dp2', 0.028825880167163566, 0.03215133642947782)
+    (8478093, 'John Nyberg', 'dp2', 0.04992676994318468, 0.05329860023797714)
+    (8478115, 'Pierre Engvall', 'dp2', 0.13404269841588368, 0.13761717037364057)
+    (8478443, 'Brandon Carlo', 'dp1', 0.08142602377555977, 0.08234711552649364)
+    (8478490, 'Jens Looke', 'dp1', 0.1107667637787415, 0.10976461679522428)
+    (8478437, 'Filip Ahl', 'dp1', 0.11113742528724853, 0.10691214798640832)
+    (8478436, 'David Kase', 'dp1', 0.07380352385412052, 0.056109134610963854)
+    (8478895, 'Lukas Jasek', 'dp1', 0.11965858846645952, 0.14143364594499783)
+
+==== F: rated 719, set aside 18 (regulars 18), primary n 701, regulars 123, y5 114, no D+1 line 0.006; D+2 pop 654
+-- 200+ in 7: AUC slot 0.8422 M0 0.8546 M1 0.8749; gain +0.0204 CI (-0.0178, +0.0468) [other seed (-0.0166, +0.0458)]; LL gain +0.0186 CI (-0.0093, +0.0438); classes + 5/6; t-int mean +0.0101 (-0.0485, +0.0688); rule -> INCONCLUSIVE
+   per class: {2014: (np.float64(0.057), np.float64(0.0526), 122, 24), 2015: (np.float64(0.0559), np.float64(0.0598), 111, 29), 2016: (np.float64(0.0238), np.float64(0.0177), 113, 15), 2017: (np.float64(0.0037), np.float64(0.0035), 115, 20), 2018: (np.float64(-0.095), np.float64(-0.0445), 114, 14), 2019: (np.float64(0.0154), np.float64(0.0211), 126, 21)}
+   no-age-step M1 gain +0.0207; M1 vs slot gain +0.0328
+   third top: n 247 regulars 65 rate 0.263 expected 0.174
+   third middle: n 246 regulars 41 rate 0.167 expected 0.209
+   third bottom: n 204 regulars 17 rate 0.083 expected 0.147
+-- 100+ in 5: AUC slot 0.8570 M0 0.8744 M1 0.9029; gain +0.0285 CI (+0.0010, +0.0513) [other seed (+0.0013, +0.0502)]; LL gain +0.0231 CI (-0.0015, +0.0499); classes + 5/6; t-int mean +0.0191 (-0.0204, +0.0586); rule -> INCONCLUSIVE
+   per class: {2014: (np.float64(0.0637), np.float64(0.0606), 122, 26), 2015: (np.float64(0.0622), np.float64(0.0749), 111, 27), 2016: (np.float64(0.0132), np.float64(0.0084), 113, 12), 2017: (np.float64(0.002), np.float64(-0.0036), 115, 21), 2018: (np.float64(-0.0335), np.float64(-0.0126), 114, 11), 2019: (np.float64(0.007), np.float64(0.0108), 126, 17)}
+
+==== D: rated 427, set aside 5 (regulars 4), primary n 422, regulars 50, y5 49, no D+1 line 0.007; D+2 pop 402
+-- 200+ in 7: AUC slot 0.8747 M0 0.8799 M1 0.8829; gain +0.0030 CI (-0.0306, +0.0247) [other seed (-0.0303, +0.0241)]; LL gain +0.0114 CI (-0.0063, +0.0247); classes + 4/6; t-int mean -0.0006 (-0.0479, +0.0466); rule -> INCONCLUSIVE
+   per class: {2014: (np.float64(-0.0127), np.float64(0.0202), 63, 4), 2015: (np.float64(0.0177), np.float64(0.0171), 72, 10), 2016: (np.float64(0.0379), np.float64(0.0301), 74, 8), 2017: (np.float64(0.0177), np.float64(0.025), 78, 9), 2018: (np.float64(0.0219), np.float64(0.0034), 69, 11), 2019: (np.float64(-0.0862), np.float64(-0.0317), 66, 8)}
+   no-age-step M1 gain +0.0034; M1 vs slot gain +0.0083
+   third top: n 174 regulars 33 rate 0.190 expected 0.150
+   third middle: n 124 regulars 11 rate 0.089 expected 0.137
+   third bottom: n 121 regulars 6 rate 0.050 expected 0.109
+-- 100+ in 5: AUC slot 0.8810 M0 0.8868 M1 0.9013; gain +0.0145 CI (+0.0064, +0.0250) [other seed (+0.0060, +0.0245)]; LL gain +0.0231 CI (+0.0161, +0.0295); classes + 6/6; t-int mean +0.0156 (+0.0052, +0.0259); rule -> PASS
+   per class: {2014: (np.float64(0.0069), np.float64(0.0203), 63, 5), 2015: (np.float64(0.0194), np.float64(0.0261), 72, 10), 2016: (np.float64(0.0188), np.float64(0.0323), 74, 9), 2017: (np.float64(0.0321), np.float64(0.032), 78, 8), 2018: (np.float64(0.0078), np.float64(0.0097), 69, 11), 2019: (np.float64(0.0083), np.float64(0.0154), 66, 6)}
