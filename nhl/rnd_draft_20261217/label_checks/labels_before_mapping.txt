@@ -1,0 +1,70 @@
+unmapped draft-season / D-1 labels, all classes 2005-2026 (label: rows):
+  Prospects Challenge: 64
+  PHC: 33
+  MNHP: 29
+  Czechia U17: 28
+  U20 Nationell: 23
+  U18 Region: 15
+  Svenska Cupen U20: 13
+  DNL U20: 11
+  DHL Cup: 11
+  U18 Nationell: 11
+  U18 AAA: 9
+  Circle K Classic: 8
+  BEAST 18U: 7
+  Belarus2: 7
+  Czechia U20 2: 7
+  US 18U Nationals: 7
+  BEAST 16U: 6
+  JPL-Pro: 6
+  US 16U Nationals: 6
+  Germany U17: 5
+  Norway U20: 4
+  EBJL: 3
+  OGQ: 3
+  NEPACK 18U: 3
+  CPSHA: 3
+  TNPHL: 3
+  WSI U17: 3
+  NBPEI: 2
+  HPHL 18U: 2
+  Ukraine: 2
+  WYC U17: 2
+  NEPACK 16U: 2
+  U20-Top: 2
+  Kazakhstan Jastar: 2
+  ETAHL U18: 2
+  International: 2
+  Austria U18i: 2
+  Norway U18: 2
+  NBPEIMU18HL: 2
+  Belarus U18: 2
+  Telus Cup: 2
+  GTHL U18: 1
+  Kazakhstan U20: 1
+  Norway U21: 1
+  NAPHL 16U: 1
+  II-divisioona: 1
+  U19 Ylempi: 1
+  Germany4: 1
+  Austria U17: 1
+  NAPrepHL U16: 1
+  PPHL 16U: 1
+  U18 NCC: 1
+  Norway U20 2: 1
+  Austria U20: 1
+  Slovakia U20 2: 1
+  Division 4: 1
+  Russia U17 2: 1
+  QCHL: 1
+  International-Jr: 1
+  Czechia U20 3: 1
+  U21-Elit: 1
+  NAT1HL 18U: 1
+  U20 Div.1: 1
+  U18 Div.1: 1
+  Latvia U17: 1
+  PPHL 18U: 1
+  EHF 18U: 1
+  THF 16U: 1
+  THF 18U: 1

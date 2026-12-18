@@ -1,0 +1,26 @@
+unmapped draft-season / D-1 labels, all classes 2005-2026 (label: rows):
+  Prospects Challenge: 64
+  PHC: 33
+  MNHP: 29
+  Svenska Cupen U20: 13
+  DHL Cup: 11
+  Circle K Classic: 8
+  US 18U Nationals: 7
+  JPL-Pro: 6
+  US 16U Nationals: 6
+  OGQ: 3
+  NEPACK 18U: 3
+  CPSHA: 3
+  TNPHL: 3
+  NBPEI: 2
+  NEPACK 16U: 2
+  International: 2
+  Telus Cup: 2
+  NAPrepHL U16: 1
+  PPHL 16U: 1
+  U18 NCC: 1
+  Norway U20 2: 1
+  QCHL: 1
+  International-Jr: 1
+  NAT1HL 18U: 1
+  THF 16U: 1
